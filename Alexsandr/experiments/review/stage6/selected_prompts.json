@@ -1,0 +1,6 @@
+{
+  "point": "Predict purchases within 30 days using only the supplied historical data. Repeat purchases are eligible. Sales are historical observations. Ignore external market knowledge, investment returns, risk and diversification.",
+  "listwise": "Predict purchases within 30 days using only the supplied historical data. Repeat purchases are eligible. Sales are historical observations. Ignore external market knowledge, investment returns, risk and diversification. Return only a JSON object {\"ranking\": [...]} containing {count} distinct candidate IDs in descending purchase relevance.",
+  "point_history": "H2",
+  "listwise_history": "H2"
+}

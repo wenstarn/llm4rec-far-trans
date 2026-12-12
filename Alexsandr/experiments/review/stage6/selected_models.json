@@ -1,0 +1,12 @@
+{
+  "E31": {
+    "repo": "Qwen/Qwen3-4B",
+    "revision": "350135a4de9a3407be836fa238cccc1d61503a85",
+    "size_gb": 8.1
+  },
+  "E33": {
+    "repo": "Qwen/Qwen3-Reranker-0.6B",
+    "revision": "fd9fb1d26c07223ced488065909faf522e29cc7d",
+    "size_gb": 1.21
+  }
+}

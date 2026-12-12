@@ -1,0 +1,9 @@
+method,mean_ndcg_at_10,source,final_minus_comparator,final_relative_to_comparator_pct
+E29-generated-tfidf,0.5321461468978652,local_official_evaluator,,
+E29-original-tfidf,0.5296890516355106,local_official_evaluator,0.0024570952623546027,0.46387503286463583
+latest_buy,0.5017324973355878,official_reference,0.030413649562277434,6.061726063945788
+latest_buy_or_sell,0.4875304836369749,official_reference,,
+llmrec_encoder,0.3536965659266998,official_reference,,
+original_text_cbf,0.34986846531765775,official_reference,,
+popularity,0.21638089490466908,official_reference,,
+cbf,0.19189156453440592,official_reference,,

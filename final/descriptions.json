@@ -1,0 +1,2881 @@
+{
+  "namespace": "2129ed6f16d7a5b53e87add683c9add42cc8bff87a7ce89f0b4d95849f468294",
+  "rows": {
+    "76e0fa9b5352601133f6d1cbf36d0c38875deb3701f5626f61c3ddb955f3621e": {
+      "description": "Ball is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Packaging, and its recorded market is XDUB.",
+      "fallback": false
+    },
+    "87a764594752d41c24716e3b50c418db1fb7c5449427e9c6c0e878e4d545ab91": {
+      "description": "Teva Pharmaceutical Industries is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Pharmaceutical Preparation and Biotechnology, and its recorded market is XNYS.",
+      "fallback": false
+    },
+    "07e65343817411d5e7c8f4d9191e1cdac4255fca5c0a268dc1be5e4580222455": {
+      "description": "{\"category\": \"MTF\", \"industry\": \"unknown\", \"market\": \"MTAA\", \"name\": \"UBS (Irl) Fund Solutions plc - MSCI ACWI SF UCITS ETF (hedged to EUR) A-acc | ACWIE\", \"sector\": \"unknown\", \"subcategory\": \"Equity\"}",
+      "fallback": true
+    },
+    "eb2b15552426282d1778b7aa89c266c8796e315df641ab6f4bb39d264eb9b028": {
+      "description": "The asset name is Jpmorgan Chase & Co. The category is Stock. The market is XNYS.",
+      "fallback": false
+    },
+    "efc3ab48d7a48f1951f3147dc05e2a9059e0c78ccdd98fa3a3b56510766dc234": {
+      "description": "UBS (Lux) Key Selection SICAV - Global Equities (USD) (EUR) P-acc is a MTF in the Equity subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "7ca77091e04e017b4f2485fbaaccfe0e7bae21a3f9f61e48ae8fa7a891f4bbbd": {
+      "description": "The asset name is CNL CAPITAL EKES-AIFM. The category is Stock. The sector is Financial Services. The industry is Asset Management. The market is XATH.",
+      "fallback": false
+    },
+    "c2a44eb1ecb424a110700a992a235a0abce55f458eab73d87625c038e924d5fd": {
+      "description": "Mercedes Benz International Finance BV 0.875% 09/04/2024 is a Bond in the Corporate subcategory. Its market is XETR.",
+      "fallback": false
+    },
+    "4006d14ed055f7776515393c63b6aa96833431374f58c0df0bef44b77e089c75": {
+      "description": "The asset name is VARVARESSOS S.A. EUROPEAN SPINNING MILLS (CR). The category is Stock. The sector is Consumer Cyclical. The industry is Textile Manufacturing. The market is XATH.",
+      "fallback": false
+    },
+    "e6c1fa3914943b164a5c2ecd2ef6e7bbe626798eaee55f8b45e454d9d3d05e1d": {
+      "description": "Jaguar Land Rover is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Motor Vehicle Production, and its recorded market is XETR.",
+      "fallback": false
+    },
+    "355f86491d96a604034b65a59430964cc40a7d08eccf79245ff9d5d93c75b769": {
+      "description": "AT&T Inc is a Stock in the Communication Services sector, its industry is Telecom Services, and its recorded market is XNYS.",
+      "fallback": false
+    },
+    "7a7d4a3923c63c586824ce31ceec7ef59047c558edd187242e006ce4a3ee1d93": {
+      "description": "The Coca-Cola Company is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Food and Beverage Production, and its recorded market is XNYS.",
+      "fallback": false
+    },
+    "a5203681a873a2a9e88e95b10536ea84c5c740a4ff120b950d3af6fe24d4c49e": {
+      "description": "HELLENIC REPUBLIC GGB 1,875 01/24/52 is a Bond in the Government subcategory. Its sector is Sovereign, and its recorded market is HDAT.",
+      "fallback": false
+    },
+    "17dcbceadc11e3f3c688d1e976086f0cc1bde00aa46e27a12e753f74cd27c2cd": {
+      "description": "Amundi Funds II - Pioneer Strategic Income A USD MGI D is a MTF in the Other subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "0dbec8752b76f792c8d2b0d0c83e07a3eb79d37d030432fdece12d10b712d52e": {
+      "description": "{\"category\": \"Stock\", \"industry\": \"unknown\", \"market\": \"XATH\", \"name\": \"NIREFS S.A. (CR)\", \"sector\": \"unknown\", \"subcategory\": \"unknown\"}",
+      "fallback": true
+    },
+    "2cbc1672ae6fc742cb56e95d226c60d7c09c2b992260a06aa11dc22534228187": {
+      "description": "Amundi Funds - Global Equity Sustainable Income A2 EUR QTI (D) is a MTF in the Equity subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "ff4c9202060e320366ced5ea668a96da6e9966ab555868f26c73d6489e77561a": {
+      "description": "Invesco Funds SICAV - Invesco Euro Corporate Bond Fund A Accumulation EUR is a MTF in the Bond subcategory. Its market is CCLX.",
+      "fallback": false
+    },
+    "e1b7ddb88eecbf8946054e9a87bfe3b2e2601707b35d4d405823bec44b3c96eb": {
+      "description": "The asset name is G.E. DIMITRIOU S.A.(CR). The category is Stock. The market is XATH.",
+      "fallback": false
+    },
+    "2757bce7f33e7b5371dc88b3467ad8a87408de0804935be878ff3640cb87b6fc": {
+      "description": "Franklin Multi-Asset Conservative Fund A USD Accumulation is a MTF in the Other subcategory. Its market is XASM.",
+      "fallback": false
+    },
+    "cf4d7fc8792941715e562b5d299db7371ad48e67fc970a68e41e088565e48241": {
+      "description": "ALPHA SERVICES AND HOLDINGS S.A. is a Stock in the Large Cap subcategory. Its sector is Financial Services, its industry is Banks - Regional, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "e5b24d9d4989b97a492367bd554b580e423ea7d11bd6d782ee23fd393fd680e9": {
+      "description": "MIGSEBI BlackRock Global Funds - Euro Bond Fund is a MTF in the Equity subcategory. Its market is CCLX.",
+      "fallback": false
+    },
+    "b49fba62a3aefb8ce27d06e0d54b249f013de60aafa7feb728b3f9c6e3e5deb9": {
+      "description": "Cisco Systems Inc is a Stock in the Technology sector, its industry is Communication Equipment, and its recorded market is XNYS.",
+      "fallback": false
+    },
+    "a23d057d65ad0f4663a5821455a6a706dcb85e5c3703ee0c1583e482e650d514": {
+      "description": "The asset name is Repsol SA. The category is Stock. The sector is Energy. The industry is Oil & Gas Integrated. The market is XMAD.",
+      "fallback": false
+    },
+    "1efea8cc284ff1eb8bae186bf61bf69f93954985dd6bc3ea22126e9c52821b05": {
+      "description": "UBS (Lux) Bond Fund - Global Flexible (CAD hedged) P-acc is a MTF in the Bond subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "415f6ea98c77f628e9b5c58eb72c00bc3fa6709b72f1e8847de7ef38cf375e1a": {
+      "description": "EPSILON NET S.A. (CR) is a Stock in the Technology sector, its industry is Software - Application, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "f97d920173c8b3c6e9daf4666671a0f8930e10a73851f570530873fdd64b70dc": {
+      "description": "Invesco Funds SICAV - Invesco Balanced-Risk Allocation Fund A Accumulation EUR is a MTF in the Other subcategory. Its market is CCLX.",
+      "fallback": false
+    },
+    "2154a37d7d923d94b9cd82e95346bbfc619f183d1def12c1700a0a86f520c610": {
+      "description": "MLS INNOVATION INC is a Stock in the Technology sector, its industry is Software - Application, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "cad31a6d7c96531124d894f55ff00c379f84b20657560d3530d33f5619aa91a9": {
+      "description": "BANK OF GREECE (CR) is a Stock in the Financial Services sector, its industry is Banks - Regional, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "7f13227b2f2a74943162772f1e60af773f8aaaa9cc937250fe77c5100cbceec0": {
+      "description": "TITAN GLOBAL FINANCE PLC TITKGA 0 06/30/27 is a Bond in the Corporate subcategory. Its market is XDUB.",
+      "fallback": false
+    },
+    "e52f848448377cb3a967658fd12722eef25513e756115669d6fb980462347e13": {
+      "description": "The asset name is INTRACOM S.A. HOLDINGS (CR). The category is Stock. The market is XATH.",
+      "fallback": false
+    },
+    "aef5653e8cb4cebd8e22435c5b7c7db428fa8b3337567420227a94e14c6a2d76": {
+      "description": "{\"category\": \"Stock\", \"industry\": \"unknown\", \"market\": \"XATH\", \"name\": \"KORRES NATURAL PRODUCTS (CR)\", \"sector\": \"unknown\", \"subcategory\": \"unknown\"}",
+      "fallback": true
+    },
+    "38bec2523240bea6bb917919c32a2fe2c8f959f13118520279f4666e8f5a967f": {
+      "description": "{\"category\": \"Stock\", \"industry\": \"unknown\", \"market\": \"XATH\", \"name\": \"INTERTECH S.A. (CR)\", \"sector\": \"unknown\", \"subcategory\": \"unknown\"}",
+      "fallback": true
+    },
+    "941f2488332acd35ca8bec0e2b6005718ce25e9c15ca78ae5cb646927299dfdf": {
+      "description": "European Investment Bank (EIB) is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Banks, and its recorded market is XLUX.",
+      "fallback": false
+    },
+    "b7cba88f2ff5df902d5404ae9425ae913298d646f26d186624010a65867859dc": {
+      "description": "Sumitomo Mitsui FG is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Holding Companies, and its recorded market is XNYS.",
+      "fallback": false
+    },
+    "667d8acf7032893c791b112b616825ab62c324e48638f302f7e2a4a535716544": {
+      "description": "Greece is a Bond in the Government subcategory. Its sector is Sovereign, and its recorded market is HDAT.",
+      "fallback": false
+    },
+    "0911ec07bbb2186c1485726fe265f2601165048d72a58a6daefb75ba0d0576b5": {
+      "description": "FAGE International is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Food and Beverage Production, and its recorded market is XLUX.",
+      "fallback": false
+    },
+    "3ea3b5be04e6857404cbdd54ec519c4a54e152b0c906e59149e5d94ccb6bbeab": {
+      "description": "HSBC Global Investment Funds - Euroland Value EC is a MTF in the Equity subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "411ef69dacefff6237eac7a1a2fcc24a5228294da249c5ee22f8edcb73b0c6c1": {
+      "description": "Diageo is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Food and Beverage Production, and its recorded market is XNYS.",
+      "fallback": false
+    },
+    "fe3a7350e50be31b2e362448506378261eb3141ed6eae404c8965b12e7eb291a": {
+      "description": "{\"category\": \"Stock\", \"industry\": \"Information Technology Services\", \"market\": \"XATH\", \"name\": \"EUROCONSULTANTS S.A. (CR)\", \"sector\": \"Technology\", \"subcategory\": \"unknown\"}",
+      "fallback": true
+    },
+    "52fc2e2b91c7466dae28b69b13cfbd90e48971462a4d751da27b1de8944b0c10": {
+      "description": "{\"category\": \"Stock\", \"industry\": \"unknown\", \"market\": \"XATH\", \"name\": \"GEKE S.A. (CB)\", \"sector\": \"unknown\", \"subcategory\": \"unknown\"}",
+      "fallback": true
+    },
+    "366c08e1492c7aaf3578a590e30a461e3b9610550cbc13af4bc7f3e2eaea1be7": {
+      "description": "AVAX S.A. (CR) is a Stock in the Industrials sector, its industry is Engineering & Construction, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "e54bcf3a0bda758f1a8b9a28ae5d8028a2c1d57da17cbd069c919f0574827f5d": {
+      "description": "GREEK ORGANISATION OF FOOTBALL PROGNOSTICS S.A. is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Hotels and Lodging, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "544590469b007780df6b77583e4d807da35730b4ff0678c60031cc38ff5b2ee3": {
+      "description": "VARANGIS AVEPE S.A. is a Stock in the Consumer Cyclical sector. Its industry is Furnishings, Fixtures & Appliances, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "a40d053961b3fd1ac6750d0afe79eaada617349b5669e87d81eabcc9063571bb": {
+      "description": "{\"category\": \"Stock\", \"industry\": \"Apparel Manufacturing\", \"market\": \"XATH\", \"name\": \"DUROS S.A. (CR)\", \"sector\": \"Consumer Cyclical\", \"subcategory\": \"unknown\"}",
+      "fallback": true
+    },
+    "84edf4768df0c23d8102f6c8554c28745b7f50bb1aa17414c9599ad6daef6b21": {
+      "description": "The asset name is AXA SA. The category is Stock. The sector is Financial Services. The industry is Insurance - Diversified. The market is XPAR.",
+      "fallback": false
+    },
+    "b4dcaa4d8321d31e5e011d0f76127b189ac81a4676be4d206982234873763ac6": {
+      "description": "The asset name is R ENERGY ONE. The category is Stock. The sector is Utilities. The industry is Utilities - Renewable. The market is XCYS.",
+      "fallback": false
+    },
+    "bca4e809f5bcc53d985c7a170b74ec969bb8f1e56c6f16b3ab6a13a33a1d1523": {
+      "description": "ELVAL HALCOR HELLENIC COPPER AND ALUMINIUM INDUSTR is a Stock in the Industrials sector, its industry is Metal Fabrication, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "4112af1cc5b584e476e39abc1d782e8fdd23ec8d84d44aade30e7999b4df2f82": {
+      "description": "The asset name is TotalEnergies SE. The category is Stock. The sector is Energy. The industry is Oil & Gas Integrated. The market is XPAR.",
+      "fallback": false
+    },
+    "c0e7637dee91de27f1f2d491a7280c93a30e8deaeea9a23aaba4ba07e1a62ca1": {
+      "description": "Netflix Inc is a Stock in the Communication Services sector, its industry is Entertainment, and its recorded market is XNYS.",
+      "fallback": false
+    },
+    "1e4bd018df6d80d7e90900dea54a33e7777420ad5381f53fc8174f9de52627b9": {
+      "description": "Corporacion Andina de Fomento (CAF) is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Banks, and its recorded market is XLON.",
+      "fallback": false
+    },
+    "7f5bcc5de67b372d55f688ffba7f658ce00eb5499c4e3cd7e5422fdad679b89f": {
+      "description": "The asset name is ELGEKA S.A. (CR). The category is Stock. The sector is Consumer Defensive. The industry is Food Distribution. The market is XATH.",
+      "fallback": false
+    },
+    "6360ba6705c52fcf60f289a2a832723159009e81df88c0a91ecfecd03fd6e68f": {
+      "description": "BITROS HOLDING S.A.(CR) is a Stock in the Industrials sector, its industry is Metal Fabrication, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "dc72efd6a9a8cac2cdb92d51b92557584751344795f76ea5ac85971c83f088eb": {
+      "description": "BNPIMUC BNP Paribas InstiCash USD is a MTF in the Bond subcategory. Its market is CCLX.",
+      "fallback": false
+    },
+    "c0576dfa1fbbf47ff3aa60847f0f9b1af07a359ccd239e7fd542393ffdcbdd31": {
+      "description": "EUROPEAN INVESTMENT BANK EIB 0,05 10/13/34 is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Banks, and its recorded market is XETR.",
+      "fallback": false
+    },
+    "269f033d5d6f5d37ade8b7cca4c0ea7bd01004a07c77117297d53220dd6d2967": {
+      "description": "Toyota Motor Credit is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Other Financial Institutions, and its recorded market is XETR.",
+      "fallback": false
+    },
+    "89d27cdc9efbdd70593fea6c86b2fc18dba8682a8df81fd24219712a3fb9d5a0": {
+      "description": "NESTLE HOLDINGS INC NESNVX 2,375 11/17/22 is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Food and Beverage Production, and its recorded market is XLON.",
+      "fallback": false
+    },
+    "de271e1b0a559d3085c35ce3e634221b98a0eb9fcd507527d3a72fabbd2a9823": {
+      "description": "Xtrackers MSCI World Information Technology UCITS ETF 1C | XDWT is a MTF in the Equity subcategory. Its market is XETR.",
+      "fallback": false
+    },
+    "189bb027889e85aada04937ece25e9407a7146f52798855540299895af60d10e": {
+      "description": "Bonos Comunidad de Madrid, 0.997% 30/09/2024 is a Bond in the Government subcategory. Its market is XBER.",
+      "fallback": false
+    },
+    "dc29832062ab538bad053d1b1a35757342a4afb0a9409b6a7c671bccc7bc126c": {
+      "description": "{\"category\": \"MTF\", \"industry\": \"unknown\", \"market\": \"XLUX\", \"name\": \"JPMorgan Funds - EUR Money Market VNAV Fund A (acc) - EUR\", \"sector\": \"unknown\", \"subcategory\": \"Money Market\"}",
+      "fallback": true
+    },
+    "3025ac0a9c0f5ed9f71f7565d867946893d84c3eb8e8a89567f9f32e2180874c": {
+      "description": "PROODEFTIKH TECHNICAL COMPANY S.A. (CR) is a Stock in the Industrials sector, its industry is Engineering & Construction, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "a01a5a22a0f79c4a43639e762b0107765dd6a9021857e8e1646b53971e8096f5": {
+      "description": "iShares MSCI Europe SRI UCITS ETF EUR (Acc) | IESE is a MTF in the Equity subcategory. Its market is XETR.",
+      "fallback": false
+    },
+    "51c4cc7e6c49cb8feba3be9831d1a330f8355d5dc5d9814231c22abdc9abbb87": {
+      "description": "REVOIL S.A. (CR) is a Stock in the Energy sector, its industry is Oil & Gas Refining & Marketing, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "b0f7a205eeb7b880dc189094bbffdb0ff4167cc2817168031c79692eee5a93c2": {
+      "description": "ELTON S.A.(CR) is a Stock in the Basic Materials sector, its industry is Chemicals, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "9b78b97b1264d2e403153455c3470081a4836d62a1763c65ad4ea29ee25d636a": {
+      "description": "US TREASURY N/B T 2,250 11/15/24 is a Bond in the Government subcategory. Its sector is Sovereign, and its recorded market is XBER.",
+      "fallback": false
+    },
+    "f6cd84bde7d9d60596af844065efea167dfb06ab4143151516bf32516f4ea727": {
+      "description": "OTE PLC is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Communication Services, and its recorded market is XLUX.",
+      "fallback": false
+    },
+    "1e471ec59049b75eb9829d5c56a008b7a35319011b0518346e48c6144cd94fee": {
+      "description": "ANEK LINES S.A. (PR, issue '96) is a Stock in the Industrials sector, its industry is Marine Shipping, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "f6e0c3b215686453b326b5a47fa2409a1f112e6e623b37b37ec8b84ac02c2b52": {
+      "description": "DHLOS STRATEGIC INVESTMENTS is a MTF in the Balanced subcategory. Its market is AEDAK.",
+      "fallback": false
+    },
+    "888c32df5780a963dc3b5fa7a8b99cc33ee4cbec624359b920ee508aec3771ba": {
+      "description": "TPA S.A. (CR) is a Stock in the Industrials sector, its industry is Marine Shipping, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "2faf2df78da62a8396659ccea67fcda974432e5e173f8adc00bb1b96de6bded3": {
+      "description": "The asset name is Peugeot S.A. The category is Stock. The market is ALXP.",
+      "fallback": false
+    },
+    "1b8e85eb63c4609dedb3589619b17ceeba5c60dee07f581b1133f55b3290cc45": {
+      "description": "BNP Paribas Equity Germany NOK 2 is a MTF in the Equity subcategory. Its market is CCLX.",
+      "fallback": false
+    },
+    "7db8836291573235e108b537f2d666fb6d1a857319a81cf103cd59eb4ea855b1": {
+      "description": "BNP Paribas Funds Target Risk BalancedClassicR is a MTF in the Other subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "a237e706660461e03ea4967751007b1eccc47715d2791f1cd6107cdfde165607": {
+      "description": "BlackRock Global Funds - Global Equity Income Fund A2 is a MTF in the Equity subcategory. Its market is CCLX.",
+      "fallback": false
+    },
+    "d52d78cbf6e6525ff856b7106ebaf92baf98992d79c27d58c07be22b08c28df0": {
+      "description": "MERMEREN KOMBINAT A.D. PRILEP(GDR) is a Stock in the Basic Materials sector. Its industry is Other Industrial Metals & Mining, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "9ce6eb4ac5984073ad629c14321a9fdf3961287abb0c134fe1f147a4f8f74ae3": {
+      "description": "Pictet - SmartCity R dy EUR is a MTF in the Equity subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "632ee68123a92cb1f61d4fb6d204d6f77c18d8b68249a423cbf46a5df7851aa8": {
+      "description": "BGF Emerging Markets Fund A2 EUR is a MTF in the Equity subcategory. Its market is CCLX.",
+      "fallback": false
+    },
+    "567be3d5982f758e059ad73aad45fd08fb214903d3ee68bed2e1963c7ce0f130": {
+      "description": "The asset name is NAFPAKTOS TEXTILE INDUSTRY S.A. (CB). The category is Stock. The market is XATH.",
+      "fallback": false
+    },
+    "9560aa846f1e3d27532f57b53b0557737b340e77480836783d78f1be8d08537e": {
+      "description": "PICTET-MULTI ASST GL OP-RDME is a MTF in the Bond subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "8c4410c1a8ce833bdf4335141043c26b7581902f4d18a1bd5d66dc4890b39042": {
+      "description": "BUNDESREPUB DEUTSCHLAND DBR 2 08/15/23 is a Bond in the Government subcategory. Its sector is Sovereign, and its recorded market is XETR.",
+      "fallback": false
+    },
+    "110dc744c06c5a64c076edac939cc3704ada5f6ca461817cc95ec73bdac3c05e": {
+      "description": "UBS (Lux) Key Selection SICAV - Multi Strategy Alternatives (EUR) P-acc is a MTF in the Other subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "af6f9e460d8c258742296ecf5c37d063e27bc377027bcbd30c9fe92de126e9df": {
+      "description": "TORONTO-DOMINION BANK TD 1,8 07/13/21 is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Banks, and its recorded market is XNYS.",
+      "fallback": false
+    },
+    "cc55a586b8e6044e5244c7bd55c84fb4a220825149a93831c2e1b3cd2fdeb719": {
+      "description": "Legg Mason ClearBridge US Aggressive Growth Fund Class A US$ Accumulating is a MTF in the Equity subcategory. Its market is XASM.",
+      "fallback": false
+    },
+    "a7f8987dbb7b48631621e7f3fd7ce0cb813118acdcd85a9a2ef4246d3c1015d7": {
+      "description": "SCHRODER IS-GL CR IN-AIEURH is a MTF in the Equity subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "ad3c8f2bc3df555308d738c8e7de03bee77ba6156bcec9ad22a04af1324e30c6": {
+      "description": "The asset name is VARVARESSOS S.A. EUROPEAN SPINNING MILLS (CB). The category is Stock. The market is XATH.",
+      "fallback": false
+    },
+    "71b41853c0ca394bbd3935b335405e55a5714396d13c3f7a516caf4f8e08b355": {
+      "description": "BNP Paribas Funds Commodities Classic H EUR Capitalisation is a MTF in the Other subcategory. Its market is CCLX.",
+      "fallback": false
+    },
+    "6e634d93a45bbc67f353a61f2353e9cf506ec744d6512e91027e73318ceca17c": {
+      "description": "The asset name is PAPERPACK PRINTING BOX MANUFACTURING. The category is Stock. The market is XATH.",
+      "fallback": false
+    },
+    "368d68fcd07d21b25bd9b2bda270f28e41909b783dcf97f38f765db9700b6544": {
+      "description": "Boeing Co is a Stock in the Industrials sector, its industry is Aerospace & Defense, and its recorded market is XNYS.",
+      "fallback": false
+    },
+    "26a8ce3ead8d665bff496f52c532ce429f415bc19c622ff1b8a64aa5a8f15f70": {
+      "description": "PARSTCA Parvest Money Market Euro is a MTF in the Bond subcategory. Its market is CCLX.",
+      "fallback": false
+    },
+    "72317bf0eb0987a6dc39d59dbc961c8f01e42367ab413509fb14bbf42583fd5d": {
+      "description": "ΕΛΒΑΛΧΑΛΚΟΡ ΕΛΛΗΝΙΚΗ ΒΙΟΜΗΧΑΝΙΑ ΧΑΛΚΟΥ ΚΑΙ ΑΛΟΥΜΙΝ is a Stock, its market is XATH.",
+      "fallback": false
+    },
+    "8d8a5230de10a9f4de02c1fbf37d87593fb140612a64c059a3e0cb100d6fc22e": {
+      "description": "NBG INTERNAT- INCOME PLUS-A is a MTF in the Bond subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "940cfe151dad44a43b99384820aa562c29a495ec62174d0fe296ad1441d347ca": {
+      "description": "iShares Core MSCI Europe UCITS ETF EUR (Acc) | IMAE is a MTF in the Equity subcategory. Its market is XLON.",
+      "fallback": false
+    },
+    "5fa9680ada7adbaa1526770915ba8b6913fec9b293226de58251cdc0eaf92a85": {
+      "description": "JUMBO S.A. (CR) is a Stock in the Large Cap subcategory. Its sector is Consumer Cyclical, its industry is Specialty Retail, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "684397726f962c0b6e824ba4a81ce9f0d7f88e2e130bef7b56edd13cf3d4c929": {
+      "description": "Hyundai Capital Services is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Leasing and Rental, and its recorded market is XASX.",
+      "fallback": false
+    },
+    "de179ec4cf33cbe09cb74cb734598aec6bf226cae5a73c4feeac31b8fa7d6fe0": {
+      "description": "Intralot Inc. is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Gambling business, and its recorded market is XLUX.",
+      "fallback": false
+    },
+    "a0a2914c5263a24f9d72a0b18c2a1868d48247ff63209f4e6bb27fcbb3fb55ed": {
+      "description": "Caterpillar Inc is a Stock in the Industrials sector, its industry is Farm & Heavy Construction Machinery, and its recorded market is XNYS.",
+      "fallback": false
+    },
+    "e3cc09da9becdf30cbbfca2a21ce49a80736eb81276a89085b8e6f66cf1ad702": {
+      "description": "DPB FLOAT PERP Deutsche Postbank Funding Trust I is a Bond in the Corporate subcategory. Its market is XETR.",
+      "fallback": false
+    },
+    "8df6a0f1bffe3eee9dbc0f164ff372a7085d2de57aabdef2e33fe8047d526419": {
+      "description": "HeidelbergCement is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Building Materials, and its recorded market is XETR.",
+      "fallback": false
+    },
+    "d75b8eee9c859442806ccf085a59ed7a68521be10c06fbf50a59f616d9d47e0c": {
+      "description": "Goldman Sachs Global Currency Plus Portfolio is a MTF in the Other subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "21ebb959477c8e5b62c12c6ebdce268778d7db1330c79c4bcccfaa0e1d4015ac": {
+      "description": "Amundi ETF MSCI Emerging Markets Asia UCITS ETF EUR is a MTF in the Other subcategory. Its market is XPAR.",
+      "fallback": false
+    },
+    "cb79979db58cde3356f2b16af4e06041b16651c33cee8d4831e49eff325a6cd8": {
+      "description": "{\"category\": \"MTF\", \"industry\": \"unknown\", \"market\": \"XLUX\", \"name\": \"Franklin Euro Short Term Money Market Fund A\", \"sector\": \"unknown\", \"subcategory\": \"Money Market\"}",
+      "fallback": true
+    },
+    "b697aba2295355bf17210fd34c384660427a10a838c2cc65a4e43351f8a7eee7": {
+      "description": "KFW is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Banks, and its recorded market is XBER.",
+      "fallback": false
+    },
+    "7808afb6d6f054c5626388582063def67cf9a15798e85055daa1730111d155c6": {
+      "description": "The asset name is Orange SA. The category is Stock. The sector is Communication Services. The industry is Telecom Services. The market is ALXP.",
+      "fallback": false
+    },
+    "3f207115f74a355b9912f59d71f98a731c52b442bba90e972a041e1935c6faf2": {
+      "description": "Gazprom Neft is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Oil and Gas Extraction and Refining, and its recorded market is XETR.",
+      "fallback": false
+    },
+    "c4f7272d69be8aa8c140424c18571e75c62dcd2e4f6b776e30fc3a935c781502": {
+      "description": "MIGSDRI BlackRock Global Funds - US Dollar Reserve is a MTF in the Bond subcategory. Its market is CCLX.",
+      "fallback": false
+    },
+    "d7f014a3ba14575e5bc5efcb888f34c520a8f8d9ba3a9cc517f9e12e0751dcfc": {
+      "description": "The asset name is FLEXOPACK S.A. (CR). The category is Stock. The sector is Consumer Cyclical. The industry is Packaging & Containers. The market is XATH.",
+      "fallback": false
+    },
+    "51dc45372abfdbe560d38c112c8e2cab00fd70e0ecf03b2fa17e4abc43b3d6dd": {
+      "description": "DELOS USD-INTERNATIONAL BD is a MTF in the Bond subcategory. Its market is AEDAK.",
+      "fallback": false
+    },
+    "d629d13470652a570416aad38cb2ede276a5f2b8bbd813deefffb98b1545fd69": {
+      "description": "TERNA ENERGY FINANCE S.A is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Power, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "3b25d6c28f2b54db339f6a46f7d19d1597b3e46955b07258e6808a0870775bd3": {
+      "description": "The asset name is NIO Inc. The category is Stock. The sector is Consumer Cyclical. The industry is Auto Manufacturers. The market is XNYS.",
+      "fallback": false
+    },
+    "1ddba7981f100e68b3cd74fc78137dbe60f4dd253dff333649a98460890efc89": {
+      "description": "The asset name is WOOL INDUSTRY TRIA ALFA S.A. (CR). The category is Stock. The sector is Consumer Cyclical. The industry is Textile Manufacturing. The market is XATH.",
+      "fallback": false
+    },
+    "7154f4ebd5735fb882a59733ee85e31355291323c1554a813e3698aaffe3cd5f": {
+      "description": "The Goldman Sachs Group Inc is a Stock in the Financial Services sector, its industry is Capital Markets, and its recorded market is XNYS.",
+      "fallback": false
+    },
+    "e7af0fb0597525bd14fced0cd8f5a70b6631b605787ae47ed574ebd64ed5f1f9": {
+      "description": "abrdn Physical Platinum Shares ETF is a MTF in the Other subcategory. Its market is XNYS.",
+      "fallback": false
+    },
+    "6cda4f8946f9f648555eabf487f1273e76c21b224a272115912621eeb37fed91": {
+      "description": "ASML Holding NV is a Stock in the Technology sector, its industry is Semiconductor Equipment & Materials, and its recorded market is ALXA.",
+      "fallback": false
+    },
+    "7a2456c2bae27ca018eb4f2a12a3af833b0ba5fb8531a4c7efb6c3eb677c653c": {
+      "description": "iShares STOXX Europe 600 Travel & Leisure UCITS ETF (DE) | EXV9 is a MTF in the Equity subcategory. Its market is XETR.",
+      "fallback": false
+    },
+    "daad2d47a4ca577d3888915b9100bd0a3f77c5e71a9e65d427c0b20548366fee": {
+      "description": "Schroder International Selection Fund Global High Yield A Distribution USD MV is a MTF in the Bond subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "a4d00a3c1bbc831939906621446e70e4e0c92f5b0055e0767393addc913a3da7": {
+      "description": "Nestle S.A. is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Food and Beverage Production, and its recorded market is XLON.",
+      "fallback": false
+    },
+    "e6639be169df36afb6270414fb7144fab315cfa72e76149b8f3a5bf5bb39bb05": {
+      "description": "Agence Francaise de Developpement is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Banks, and its recorded market is XPAR.",
+      "fallback": false
+    },
+    "06e78a3dea28e99e9fee165c2d549dbe9c0e45681e0c4aa2e0de2ac11ae76235": {
+      "description": "Telecom Italia (TIM) is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Communication Services, and its recorded market is XLUX.",
+      "fallback": false
+    },
+    "ae759d3fceace2b795de41c75ede1b77eb7a230406a8049fc65364966fe43746": {
+      "description": "iShares Core EURO STOXX 50 UCITS ETF (DE) | EXW1 is a MTF in the Equity subcategory. Its market is XETR.",
+      "fallback": false
+    },
+    "3caffcd189f5a810a18dd309392ded6c66e9d8784369d6859f0a5148133223f9": {
+      "description": "WisdomTree WTI Crude Oil ETF is a MTF in the Other subcategory. Its market is XLON.",
+      "fallback": false
+    },
+    "236ebfd6c1963186fb0aee7b37db5fc4849238b2a0b4e5c9a195621e9ce54680": {
+      "description": "The asset name is Twitter Inc. The category is Stock. The market is XNAS.",
+      "fallback": false
+    },
+    "3efc1c3b0c8e2c8ab2e4ce97b4c22136558c4bf4a4330d14d5ccc7f1c5b0413c": {
+      "description": "UBS Lux Equity Fund - Global Sustainable Innovators is a MTF in the Equity subcategory. Its market is CCLX.",
+      "fallback": false
+    },
+    "e310dc616c0a6626e0ac62aa518b84fe27a034f7c5b3c95f85f4e447242e49f2": {
+      "description": "BlackRock Global Funds - World Financials Fund A2 (EUR) is a MTF in the Equity subcategory. Its market is CCLX.",
+      "fallback": false
+    },
+    "b8ea83dc8054cfaef14a1ff9dec92e801d8b811b13d4579333faea7065e780a1": {
+      "description": "The asset name is Iberdrola SA. The category is Stock. The sector is Utilities. The industry is Utilities - Diversified. The market is XBAR.",
+      "fallback": false
+    },
+    "fab6503433f61334a747ed9f47ddea3d0c2f7e8a3cd4a588dc48c247662bba67": {
+      "description": "VIS S.A. (CR) is a Stock in the Consumer Cyclical sector. Its industry is Packaging & Containers, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "b2bff418e410aaeb3bca3711d29e3188a3e2245bf699be4f6d6b1beb38043435": {
+      "description": "The asset name is Vodafone Group PLC. The category is Stock. The sector is Communication Services. The industry is Telecom Services. The market is XLON.",
+      "fallback": false
+    },
+    "0050cfaa61dca6668e8d1cb7c0d3dfce3eed3636a092a6a5d51d7ad157ce41ee": {
+      "description": "DOPPLER S.A. (CR) is a Stock in the Industrials sector, its industry is Specialty Industrial Machinery, and its recorded market is ENAX.",
+      "fallback": false
+    },
+    "344cbda7e110541b136eb01f758bb4dd7c71aeee0443b12087800a3c0d6e6935": {
+      "description": "PPA SA (CR) is a Stock in the Large Cap subcategory. Its sector is Industrials, its industry is Marine Shipping, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "5a0fab6831c8632143c8f152a5331947aca2be7df4c3bfba55b50642f87b3f12": {
+      "description": "UBS LUX STRG FD-YIELD EUR-B is a MTF in the Bond subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "950ca6ed8bd98f9cc3147ba1782b8c54baad09ab0efbbbf40351faac16cdb64e": {
+      "description": "Schroder International Selection Fund EURO High Yield A Distribution EUR QV is a MTF in the Bond subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "28bf7a87ee166731a2ab038b7bf27e8a575a438ad2a55c761b3513eefe16637d": {
+      "description": "The asset name is SIDMA STEEL SA. The category is Stock. The sector is Basic Materials. The industry is Steel. The market is XATH.",
+      "fallback": false
+    },
+    "e4884b589a8531b841f970fb8fc13d9e018e8f99a2ce3f09ddee439a74741d99": {
+      "description": "The asset name is EL. D. MOUZAKIS S.A. (CB). The category is Stock. The market is XATH.",
+      "fallback": false
+    },
+    "4bc28d7bb006aab8d1442f7be4432da0b1c066d615b205733fa404f247252616": {
+      "description": "iShares € High Yield Corp Bond UCITS ETF EUR (Acc) | HIGH is a MTF in the Bond subcategory. Its market is XLON.",
+      "fallback": false
+    },
+    "f4e62c03d9c3ab9bd6bd0726816c212f9e1fe6323d4d26594479d571b4f98e70": {
+      "description": "ANEK LINES S.A. (CR) is a Stock in the Industrials sector, its industry is Marine Shipping, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "3d5d79814dce11f2d76c93e972289394422794b5898ae68c85aff63e071a420d": {
+      "description": "Germany is a Bond in the Government subcategory. Its sector is Sovereign, and its recorded market is XETR.",
+      "fallback": false
+    },
+    "daddbe2f67a907c18b095c6890c7616a182861575fc04a3db3a6b86e4b4f216d": {
+      "description": "PICTET-MULTI ASSET GL OP-REU is a MTF in the Bond subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "052abc4552ff4d6bceac9fdf1cdf03b470491adca8abf1780dd216d339852c76": {
+      "description": "HOUSEMARKET BOND is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Miscellaneous Wholesale and Retail Trade, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "d795034e0fbdb4340fd3f854d4a9e9c3473d73fcf59ae4a4723aa3350fea634f": {
+      "description": "BNP Paribas Funds Emerging Bonds Opportunities Classic RH EUR Capitalisation is a MTF in the Bond subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "06aec1be117bdcf1a457c7b07c5335925e0178583274919bb5bb94f66da5530e": {
+      "description": "BlackRock Global Funds - India Fund A2 (EUR) is a MTF in the Equity subcategory. Its market is CCLX.",
+      "fallback": false
+    },
+    "9d19b58ee970c3366a86c68c5a4228135b211d817f15a7b3d5463761491e128f": {
+      "description": "Invesco Funds - Invesco Asian Equity Fund A Annual Distribution USD is a MTF in the Equity subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "ad8e4f027985caae8405ded09d079d92002afaee15df43d8b042154f2932366e": {
+      "description": "The asset name is UBS ETF (CH) – Gold (EUR) hedged (EUR) A-dis | AUEUAH. The category is MTF. The subcategory is Other. The market is XSWX.",
+      "fallback": false
+    },
+    "96d897951e85401cf502f449aaacd649f9f21ba1d193114ffbddff9a00209b7f": {
+      "description": "N.P.INSURANCE ΝΕΟΣ ΠΟΣΕΙΔΩΝ ΜΙΚΤΟ is a MTF in the Balanced subcategory. Its market is AEDAK.",
+      "fallback": false
+    },
+    "febfc2032440d07b42575953a34639f938370a4fb703ffacb527346791c52011": {
+      "description": "Mytilineos is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Other Sectors, and its recorded market is XLUX.",
+      "fallback": false
+    },
+    "4c3631da49917b5237515744497a740719db9db643930ff7b149d8ea3a57efa4": {
+      "description": "DELOS UNION FUND-BALANCED FD is a MTF in the Balanced subcategory. Its market is AEDAK.",
+      "fallback": false
+    },
+    "ff3b1347c5ffe16bf8ca6e019795c199407d80327536e43c01d18903790abbc1": {
+      "description": "HSBC Portfolios - World Selection 3 ACHEUR is a MTF in the Other subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "69c1b2f4cba226c81fe44c6b505788616de906b223ccf8368c4383963d793c97": {
+      "description": "UBS (Lux) Equity Fund - European Opportunity Sustainable (EUR) P-acc is a MTF in the Equity subcategory. Its market is CCLX.",
+      "fallback": false
+    },
+    "00219d91df990828a905cf3d7555f93f8c2e18a5c42f7fb37e8e8d479af1a33f": {
+      "description": "PICTET-EUR SHORT MT BDS-R INC is a MTF in the Bond subcategory. Its market is CCLX.",
+      "fallback": false
+    },
+    "143115bf18573e023ac550337ff6582d631cc23e6240dbaab95d85a7c32b9667": {
+      "description": "The asset name is MEDICON HELLAS S.A (CR). The category is Stock. The sector is Healthcare. The industry is Drug Manufacturers - Specialty & Generic. The market is XATH.",
+      "fallback": false
+    },
+    "a522c13c1da11d4c8cfe871c217d993b7751a0294be5f10966192b56ade22001": {
+      "description": "PIPEWORKS L. GIRAKIAN PROFIL S.A. is a Stock in the Basic Materials sector, its industry is Steel, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "403c7a98de6e928cff3983b0f5a09c1981b09ff2a0e6b16692bc01511bb24ec5": {
+      "description": "{\"category\": \"MTF\", \"industry\": \"unknown\", \"market\": \"AEDAK\", \"name\": \"ΔΗΛΟΣ ΒΡΑΧΥΠΡΟΘΕΣΜΩΝ & ΜΕΣΟΠΡΟΘΕΣΜΩΝ ΕΠΕΝΔΥΣΕΩΝ-ΟΜ\", \"sector\": \"unknown\", \"subcategory\": \"Money Market\"}",
+      "fallback": true
+    },
+    "88d4f5151982ac43b7a40248162780c7233481552136dced48c0f0b242f8dac6": {
+      "description": "ALPHA TRUST ANDROMEDA INVESTMENT TRUST S.A. (CR) is a Stock in the Financial Services sector, its industry is Asset Management, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "a0b46791c665aa213666f6e949e7b9939507ce91004c110a4b7ea1bb6dc8617e": {
+      "description": "BlackRock Global Funds - ESG Multi-Asset Fund A2 USD Hedged is a MTF in the Other subcategory. Its market is CCLX.",
+      "fallback": false
+    },
+    "097de96715a02319fbd2dfe74127b0a3cd755b6f0ee46e912145aa493261bc01": {
+      "description": "LAMDA DEVELOPMENT S.A. (CR) is a Stock in the Large Cap subcategory. Its sector is Real Estate, its industry is Real Estate - Development, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "898d0ca724aba120d0f59a96813aed072b3c12edc6124f1b5ef71993448c8a2d": {
+      "description": "HELLENiQ ENERGY HOLDINGS S.A. is a Stock in the Large Cap subcategory. Its sector is Energy, its industry is Oil & Gas Integrated, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "e362e4f54d48029088ecd7842bed98f31118a73e0ebc98e2b06c00e135117a7c": {
+      "description": "iShares Core € Corp Bond UCITS ETF EUR (Acc) | IEAA is a MTF in the Bond subcategory. Its market is XLON.",
+      "fallback": false
+    },
+    "be955e8a0ef7abf160a97cf3c553ec1750954123eac9e9915a69adebe36f0640": {
+      "description": "BNP Paribas Funds Sustainable Global Low Vol Equity Classic Capitalisation is a MTF in the Equity subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "cf3f8ecd17f7c7718ffa30d8ef736e90cbb5e97cba2f7461479d275e1a117ce4": {
+      "description": "BlackRock Global Funds - European Value Fund A2 is a MTF in the Equity subcategory. Its market is CCLX.",
+      "fallback": false
+    },
+    "bb23d2aa3e02dfcbb66b8068fec23aa397b699d0c8c6e1a47b989c8044966370": {
+      "description": "DELSBBF Delos Synthesis Best Blue - Bond Fund of F is a MTF in the Bond subcategory. Its market is AEDAK.",
+      "fallback": false
+    },
+    "ded626b846c2c5c80711e88ec191095b141d62b2ccc00a856da18c9ea0916f6d": {
+      "description": "iShares Core DAX® UCITS ETF (DE) EUR (Acc) | EXS1 is a MTF in the Equity subcategory. Its market is XETR.",
+      "fallback": false
+    },
+    "8f0e1468409b6b5eda2f671c43b2afdb9db5afc824c32a79c254ce5b7bc9a2cb": {
+      "description": "NBG INTERNAT-GLOBAL EQUITY-A is a MTF in the Equity subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "a3ca0ad12fa475e9e19441bee67dd5ff72bc25dcb5692043a816c626a3cbd9da": {
+      "description": "SPDR® MSCI Europe Consumer Discretionary UCITS ETF | STR is a MTF in the Equity subcategory. Its market is XLON.",
+      "fallback": false
+    },
+    "7069aee198f907367af41708c6b08a3db98d5e47d9f1c72b24811bb8b49047a7": {
+      "description": "MYTILINEOS FINANCIAL MYTIL 2,50 12/01/24 is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Other Sectors, and its recorded market is XLUX.",
+      "fallback": false
+    },
+    "f39043e61528cc368a148eac0e295a3c36e860519cd9141990391b57b56b3c85": {
+      "description": "iShares STOXX Europe 600 Telecommunications UCITS ETF (DE) | EXV2 is a MTF in the Equity subcategory. Its market is XETR.",
+      "fallback": false
+    },
+    "054de267be1f913e032ef5a0096ebb988bf15575b54be76fb32e1660b0653768": {
+      "description": "BlackRock Global Funds - Global Allocation Fund A2 is a MTF in the Other subcategory. Its market is CCLX.",
+      "fallback": false
+    },
+    "ffb20983b7da0fb706876fbeac797b2d1c268041df0fb27b97c0fb5e08faf972": {
+      "description": "iShares Italy Govt Bond UCITS ETF EUR (Dist) | IITBm is a MTF in the Bond subcategory. Its market is XLON.",
+      "fallback": false
+    },
+    "56ebffbc4811b454cdc33f1003312b5ba84892c90fae198dec2b260fcb040ed0": {
+      "description": "DAIOS PLASTICS SA (CR) is a Stock in the Basic Materials sector, its industry is Specialty Chemicals, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "3da700700934b57bc9b81ed4695980a336cbc8720096b4e6218341281b5aa114": {
+      "description": "Ireland IRGB 3.9% 20/03/2023 is a Bond in the Government subcategory. Its market is XLON.",
+      "fallback": false
+    },
+    "3477bce218384898225c890965567eea1a46b76ece140c85489ef2b4a07862cf": {
+      "description": "Lyxor STOXX Europe 600 Insurance UCITS ETF EUR is a MTF in the Other subcategory. Its market is XPAR.",
+      "fallback": false
+    },
+    "4b6391a74e13f23eb3500cf160efe834b5d9f6e27801fa2ea1ab2e43d88565c2": {
+      "description": "The asset name is Stellantis NV. The category is Stock. The sector is Consumer Cyclical. The industry is Auto Manufacturers. The market is XPAR.",
+      "fallback": false
+    },
+    "6ea0fa8088824421fdcfa2ebd03652cccfcca8e85742c431b3617de8b91071ff": {
+      "description": "The asset name is IASO S.A. (CR). The category is Stock. The market is XATH.",
+      "fallback": false
+    },
+    "116a2fc428920ed792cd171640460d629e0500d3a0afc90460dc98954c0d482e": {
+      "description": "N. VARVERIS-MODA BAGNO S.A. (CR) is a Stock in the Consumer Cyclical sector. Its industry is Furnishings, Fixtures & Appliances, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "3eae64097020eda403b61a9911520e38c368d04797caee5722d91fd9ef23b248": {
+      "description": "WisdomTree Broad Commodities ETF is a MTF in the Other subcategory. Its market is XLON.",
+      "fallback": false
+    },
+    "6c66c05fac75102e1c6318e5cd20201f43e81f1f7e4b8d1ac971e2dea1118364": {
+      "description": "The asset name is J.BOUTARIS AND SON HOLDING S.A. (CB). The category is Stock. The market is XATH.",
+      "fallback": false
+    },
+    "e3a89911b469f5a3279cdd2364ac39fc2a5cd9111862405005ebd64c95c049e1": {
+      "description": "France is a Bond in the Government subcategory. Its sector is Sovereign, and its recorded market is XPAR.",
+      "fallback": false
+    },
+    "2cc7a27922501ca6dc1140d00b7dbcc017188232c02109140e94a77d44849601": {
+      "description": "BlackRock Global Funds - Global Allocation Fund A2 (EUR) is a MTF in the Other subcategory. Its market is CCLX.",
+      "fallback": false
+    },
+    "5e87eb095964939e648c36b88b8c8528a48cb8a5a12325bfefa42e30e140b0ab": {
+      "description": "BlackRock Global Funds - World Gold Fund A2 (EUR) is a MTF in the Equity subcategory. Its market is CCLX.",
+      "fallback": false
+    },
+    "37264b9d7c6e44f8d85b5f7c340ee8a518070a6a935637e73bfb56bfd86b67d8": {
+      "description": "BlackRock Global Funds - Global Multi-Asset Income Fund A6 EUR Hedged is a MTF in the Other subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "8926b9d16a6ef6ac81dfd788acdb59c396ba30fa63664e34de90ab2e0d57407b": {
+      "description": "The asset name is Gaslog Ltd. The category is Stock. The market is XNYS.",
+      "fallback": false
+    },
+    "579e6e83894c96e533d6ceee98a48d3afdd914b861d65aa6a91fba50752787cd": {
+      "description": "UBSMECI UBS Lux Money Market Fund - EUR is a MTF in the Bond subcategory. Its market is CCLX.",
+      "fallback": false
+    },
+    "9e2041acea859dc28e011f97ee771ec89873110e6a8709e4a811af1c219c18f0": {
+      "description": "Pictet-Digital HR EUR is a MTF in the Equity subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "628d3b869e3534350185af6a2b618c16ddabb265c1709e22aa2806cb94d332b4": {
+      "description": "BlackRock Global Funds - European Equity Income Fund A2 is a MTF in the Equity subcategory. Its market is CCLX.",
+      "fallback": false
+    },
+    "5fa767c688d3da35d6aabfbc1df952b3a2a2fba8aed7b56fed4e1c99a35ef53b": {
+      "description": "GR. SARANTIS S.A.(CR) is a Stock in the Large Cap subcategory. Its sector is Consumer Defensive, its industry is Household & Personal Products, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "85401dd7785027345287a8d655cce0be7c03167292acd6ec3cb047f0ade55542": {
+      "description": "HOLDING COMPANY ADMIE IPTO S.A. is a Stock in the Large Cap subcategory. Its sector is Utilities, its industry is Utilities - Independent Power Producers, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "d737ec87385e2c78e4c496e85cbdf0481d3245a3a73c143a47f77cd5ee446972": {
+      "description": "Schroder International Selection Fund Global Multi-Asset Income A Distribution EUR Hedged QV is a MTF in the Other subcategory. Its market is CCLX.",
+      "fallback": false
+    },
+    "f10ddcd881a3ae7dc818bd4b90f6b7a7e02ee22eb06f25cbab7d46e323ec74fa": {
+      "description": "Franklin K2 Alternative Strategies Fund A(acc)EUR-H1 is a MTF in the Other subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "4a21a97fc3435ea7592529191f30b8b61cf82be1f013f0b956fe136d560212c7": {
+      "description": "Apple is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is IT equipment, and its recorded market is XNGS.",
+      "fallback": false
+    },
+    "8af5ca2cf9b39584ec285d5bdf46c0e906fde75df9a24c42163cafe73bc86ab4": {
+      "description": "BlackRock Global Funds - US Dollar High Yield Bond Fund A6 USD is a MTF in the Bond subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "b51cf35f0adcbe43752f822d98029890846244f48d168c322dfff72230205ee7": {
+      "description": "USA is a Bond in the Government subcategory. Its sector is Sovereign, and its recorded market is XBER.",
+      "fallback": false
+    },
+    "6b49cb5708c160c419ded0cbf1d41aeddfdb3dda742df0c6aac3c88e37b02226": {
+      "description": "Schroder International Selection Fund Sustainable Conservative A Accumulation EUR is a MTF in the Other subcategory. Its market is CCLX.",
+      "fallback": false
+    },
+    "03c517bf7e05ce8e8ccab802b8627fd1f696645ca18b67697efd9f742eb2eba1": {
+      "description": "UBSMUSI UBS Lux Money Market Fund - USD is a MTF in the Bond subcategory. Its market is CCLX.",
+      "fallback": false
+    },
+    "b35017187ccd7f9bf1f7b3a6ffe9a2e4f8ee94d1c1b4fe7b8445899ba58b5005": {
+      "description": "The asset name is Schroder International Selection Fund Global Dividend Maximiser A1 Distribution EUR Hedged Q. The category is MTF. The subcategory is Equity. The market is XLUX.",
+      "fallback": false
+    },
+    "0a3c3820e6a629d36ef6c2d21bc19f16b62875c5dadc9d889751d48df0e092c9": {
+      "description": "MLS INNOVATION INC 5,30 08/31/22 is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is IT Services and Computer Programming, and its recorded market is ENAX.",
+      "fallback": false
+    },
+    "40893013e3966e1fd21275c7a4b2507439dd5db420e55df272f0439bf81a3bc0": {
+      "description": "Xtrackers USD Corporate Bond UCITS ETF 2D - EUR Hedged | XDGE is a MTF in the Bond subcategory. Its market is XETR.",
+      "fallback": false
+    },
+    "00f00244a474b28d283a68a56434d18333ed29dc0a5296951cd7ee8e8393eb42": {
+      "description": "Merck KGaA is a Stock in the Healthcare sector, its industry is Drug Manufacturers - Specialty & Generic, and its recorded market is XETR.",
+      "fallback": false
+    },
+    "65dd4b73f761891d7a625bf384111bea335d17851656406ad28765771a5cab18": {
+      "description": "AMUNDI FDS-PION. US EQ.F.GR-A EUR HG is a MTF in the Equity subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "cf1f004a9f8816597affdc015e8057105956f590287d36fb220eb2a5667e8663": {
+      "description": "The asset name is ATHENS MEDICAL C.S.A. (CR). The category is Stock. The sector is Healthcare. The industry is Medical Care Facilities. The market is XATH.",
+      "fallback": false
+    },
+    "f284e99941521465f8855658e4cd1377f9fa828f4fdc5f184ede34e14ff0d389": {
+      "description": "DHLOS EUROBOND is a MTF in the Bond subcategory. Its market is AEDAK.",
+      "fallback": false
+    },
+    "acf63837b41054246f7520adb1d1ce61692b316cfbd00cdc6f689688ae08c011": {
+      "description": "BGF Euro Reserve Fund A2 EUR is a MTF in the Bond subcategory. Its market is CCLX.",
+      "fallback": false
+    },
+    "0a3ccb68be023676a8bde4a316a6a903dcda89ade803ff26b987e6b71990b2cd": {
+      "description": "The asset name is LANAKAM S.A. (CR). The category is Stock. The sector is Consumer Cyclical. The industry is Textile Manufacturing. The market is XATH.",
+      "fallback": false
+    },
+    "e87fa8b155033cc316ee41550a26ac9de7221ce97525109e8d4e23f66bd90ebe": {
+      "description": "EURO STABILITY MECHANISM ESM 0 10/18/22 is a Bond in the Corporate subcategory. Its market is XETR.",
+      "fallback": false
+    },
+    "ec652610ba44a16706c789a940c76df0c08b8f4c79dede18d6d9e9f578ea0826": {
+      "description": "Schroder International Selection Fund Global Bond A Distribution EUR Hedged Q is a MTF in the Bond subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "8b48862bf4ff713cd2c0112a3786178f4b1d9b4e0533d0aa064aa3a1dd928b94": {
+      "description": "International Business Machines Corp is a Stock in the Technology sector, its industry is Information Technology Services, and its recorded market is XNYS.",
+      "fallback": false
+    },
+    "1a27c1420925d1e89e248841db36a54548fc927009470e6c529d9afc9b5b107d": {
+      "description": "BlackRock Global Funds - Emerging Europe Fund A2 is a MTF in the Equity subcategory. Its market is CCLX.",
+      "fallback": false
+    },
+    "b8e33cb957bdbd84a48b513c9f83d45bdbb2ea96ab2a97b344ff1359fe349887": {
+      "description": "FOURLIS S.A.(CR) is a Stock in the Large Cap subcategory. Its sector is Consumer Cyclical, its industry is Specialty Retail, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "66f714eb82169576a662a451e4cd5d845d9892c3344927ac9c12ae500aae09c9": {
+      "description": "The asset name is Lyxor MSCI World UCITS ETF Dist | WLD. The category is MTF. The subcategory is Equity. The market is ALXP.",
+      "fallback": false
+    },
+    "af8edd852862c0d6699256d6a341313a4e2fe88a949e767ca5bca0ac41c72f8d": {
+      "description": "{\"category\": \"Stock\", \"industry\": \"unknown\", \"market\": \"XATH\", \"name\": \"LAVIPHARM S.A. (CR)\", \"sector\": \"unknown\", \"subcategory\": \"unknown\"}",
+      "fallback": true
+    },
+    "ac4f1468547724725b5386bc64a9cc8092309fabc52f4c3136846204f6d2d428": {
+      "description": "Sampo Oyj is a Stock in the Financial Services sector, its industry is Insurance - Diversified, and its recorded market is XHEL.",
+      "fallback": false
+    },
+    "bd46bdb94a1fb9306fe372b154f30d6285dc952f948814199ccf0ca23f560512": {
+      "description": "KOSTAS LAZARIDIS S.A. (CR) is a Stock in the Consumer Defensive sector. Its industry is Beverages - Wineries & Distilleries, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "4f7f966dca67c09f3b6718e18511e8209391889734387cdbfe1cf789b8ce292c": {
+      "description": "Deutsche Post AG is a Stock in the Industrials sector, its industry is Integrated Freight & Logistics, and its recorded market is XETR.",
+      "fallback": false
+    },
+    "ad1783bb92d042e9f3363b6d6a012457c586edf06dfe1c5bf7b522c25520ebbc": {
+      "description": "Telecom Italia (TIM) is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Communication Services, and its recorded market is XPAR.",
+      "fallback": false
+    },
+    "f9b2de42c784ca6771dc722f2dee6e1da8dbf21023d8a2248a2c93ca1c420e74": {
+      "description": "VIOHALCO SA is a Stock in the Industrials sector, its industry is Metal Fabrication, and its recorded market is ALXB.",
+      "fallback": false
+    },
+    "7a83eb0697fffc890a6962c95d30d79311688ebad5847848559213e133e74dec": {
+      "description": "SCHRODER ISF-GL CR IN-AIUSD is a MTF in the Equity subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "15dbcf04bacf983d31a721842bd80bb43615b8686074acb6dcaf1e676cb72780": {
+      "description": "INTERWOOD XYLEMPORIA S.A. (CR) is a Stock in the Basic Materials sector. Its industry is Lumber & Wood Production, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "a38e9ad0ed2791a89c1651b9e170034d382ee8dd9a662215c84a27ec970fe80f": {
+      "description": "The asset name is California Resource. The category is Stock. The market is XNYS.",
+      "fallback": false
+    },
+    "c0f5a58f7801af46e7f6f447e719e0dd0d4c41c5524f19927652332ea9e504ff": {
+      "description": "The asset name is KARATZIS S.A. (CR). The category is Stock. The market is XATH.",
+      "fallback": false
+    },
+    "72419efc0e276826d43f573b12fd52455a0502db2b2bb342cdd41a4d8e292bc3": {
+      "description": "SATO OFFICE AND HOUSEWARE SUPPLIES S.A. (CR) is a Stock in the Industrials sector, its industry is Business Equipment & Supplies, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "b778dc4f1aac0bbf3ba2486bae876625459e0573d893ff0cd56b1cfb57deea13": {
+      "description": "BNP Paribas Funds Sustainable Global Low Vol Equity is a MTF in the Equity subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "a6296a6e7dd7539986227a0905bacc88bdd64dcd9848752352b3b1b35604fda0": {
+      "description": "Franklin Templeton Investment Funds-Franklin K2 Alternative Strategies Fund A(acc)USD is a MTF in the Other subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "44918c646fdffbe8b8837be4df05c41984a6515f8e741a1b1a3ac7ef9521a6d7": {
+      "description": "The asset name is THRACE PLASTICS S.A.(CR). The category is Stock. The sector is Consumer Cyclical. The industry is Textile Manufacturing. The market is XATH.",
+      "fallback": false
+    },
+    "8e886c11a2a51a504fc71bfccb7b39216691e08e99119e3758edf5da77dc7fe9": {
+      "description": "INTERCONTINENTAL INTERNATIONAL Α.Ε.Ε.Α.Π. is a Stock in the Real Estate sector, its industry is REIT - Diversified, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "42e333124d54867af01a03ce1c3a66a252b2cfde53a9c52fc85774bc7d7349dc": {
+      "description": "UBS(Lux)Fund Solutions – J.P. Morgan USD EM Diversified Bond 1-5 UCITS ETF(hedged EUR)A-acc | SHEME is a MTF in the Bond subcategory. Its market is XETR.",
+      "fallback": false
+    },
+    "ef524ac94bc3553c8f3306a8cf46ae1b3e1a9379b2d6d8d4738a44ff03cc5ca7": {
+      "description": "PIMCO GIS Total Return Bond Fund E Class EUR (Hedged) Accumulation is a MTF in the Bond subcategory. Its market is XDUB.",
+      "fallback": false
+    },
+    "5bdf97b404e1da561f8b075b4663185ff85ce16df83ec95c6bccf3b91f0b756e": {
+      "description": "Schroder International Selection Fund US Dollar Bond A Distribution USD QF is a MTF in the Bond subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "50e8bd4663cdb97a40de3b5d1d1a7fde6c85f11372312a8fa68fa6d42fce472f": {
+      "description": "ATTICA PUBLICATIONS S.A. (CR) is a Stock in the Communication Services sector, its industry is Publishing, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "fdbf55db643163b779a66066e5f2b85d1b9b152f7bedce2621e538d203287da8": {
+      "description": "The asset name is Meta Platforms Inc. The category is Stock. The sector is Communication Services. The industry is Internet Content & Information. The market is XNYS.",
+      "fallback": false
+    },
+    "12440fb35f90b42084b6f233b1a0a3be8e3ee769059f0ad25826c126395f63a0": {
+      "description": "MATHIOS REFRACTORY S.A. (CR) is a Stock in the Basic Materials sector, its industry is Building Materials, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "3306a8fdfee42175d503a586bd521cccebc4cb6e86f079d32ac4b9cf1e70c0e2": {
+      "description": "{\"category\": \"MTF\", \"industry\": \"unknown\", \"market\": \"XLUX\", \"name\": \"BNP Paribas Flexi I US Mortgage Classic H EUR Capitalisation\", \"sector\": \"unknown\", \"subcategory\": \"Bond\"}",
+      "fallback": true
+    },
+    "dbfb5081899402837e8ebc38d65179718d18894ce684993fc669de1f3dd4f54d": {
+      "description": "Xtrackers II iTraxx Crossover Swap UCITS ETF 1C | DBXM is a MTF in the Bond subcategory. Its market is XETR.",
+      "fallback": false
+    },
+    "a13a8bbfa09455fd7f5fb8749bd0900043c626f9f84e71d7d7a8031f27a75941": {
+      "description": "Xtrackers MSCI World Energy UCITS ETF 1C | XDW0 is a MTF in the Equity subcategory. Its market is XETR.",
+      "fallback": false
+    },
+    "46dd8c7cb314bc3c8dede1bb30032db2c7dbfbccab12379feb15b2e02ae2f25e": {
+      "description": "Spain is a Bond in the Government subcategory. Its sector is Sovereign, and its recorded market is XBAR.",
+      "fallback": false
+    },
+    "de9b3f15fe648c94c08e43c58bea9f674ae47e63ee8185d8e8ff66f8fa36247e": {
+      "description": "Pictet - Robotics R USD is a MTF in the Equity subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "1f64abc9d781dfe50442fe35778755a8b9b32c052c8499331432c1dab770a752": {
+      "description": "USA is a Bond in the Government subcategory. Its sector is Sovereign, and its recorded market is XNYS.",
+      "fallback": false
+    },
+    "f840237bd685464862ccde95ca952333aa799dcf21382d4b3dfb244d5afd636f": {
+      "description": "HELLENIC REPUBLIC GGB 1,875 23/07/26 is a Bond in the Government subcategory. Its sector is Sovereign, and its recorded market is HDAT.",
+      "fallback": false
+    },
+    "f0457680483270e113594c52aaea68f02384b185c2bd0010b9c9021c9b2b31b1": {
+      "description": "Pictet-EUR Short Term Corporate Bonds R is a MTF in the Bond subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "dd6809fff2ca5c18c304516c04bc39630cc09ee85de43f1699f53953dc2dd35d": {
+      "description": "Hapag-Lloyd is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Marine Transportation, and its recorded market is XETR.",
+      "fallback": false
+    },
+    "eb19b6782de1fa36f945a4f63df77590feca79bb2d71e315c0f5cadd6aa65edc": {
+      "description": "Parworld Lyra Classic EUR Acc is a MTF in the Other subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "08ba93bb2f0df5e8e10179dd92cc7c2c044915185e14818e95aa9aeccf4010b5": {
+      "description": "Alpha Services and Holdings is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Banks, and its recorded market is XLUX.",
+      "fallback": false
+    },
+    "79facb5495ea19ab93b0d7397744836153de82c14fb130444c2a20222c1b5531": {
+      "description": "HELLENIC REPUBLIC GGB 0,75 06/18/31 is a Bond in the Government subcategory. Its sector is Sovereign, and its recorded market is HDAT.",
+      "fallback": false
+    },
+    "b7b8d9085fa08b3ac6accb9065aa8a2c716272338f83ebe27c5eca8ac6144025": {
+      "description": "BlackRock Global Funds - European Equity Income Fund A5G USD Hedged is a MTF in the Equity subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "ecf7e07d27fa599f443cd07ac76ca03330c3559228accf08be684f9903905d3a": {
+      "description": "BlackRock Global Funds - Global High Yield Bond Fund A1 EUR Hedged is a MTF in the Bond subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "6c906922dbac35edc180fd74d9aaa821edef721b560cc913eeb5c77045c33c3a": {
+      "description": "Portugal is a Bond in the Government subcategory. Its sector is Sovereign, and its recorded market is ENXL.",
+      "fallback": false
+    },
+    "06e62247e577f0d585172874a46c2a148c5e10413ac83c473a14341f0e477766": {
+      "description": "Schroder International Selection Fund Global Corporate Bond A Distribution USD MV is a MTF in the Bond subcategory. Its market is CCLX.",
+      "fallback": false
+    },
+    "2f39eea22bd2ee954aca2dfd9dc57ca85bec5020515bc3b9c41666ad5a3c575c": {
+      "description": "The asset name is MINERVA KNITWEAR (CB). The category is Stock. The market is XATH.",
+      "fallback": false
+    },
+    "42dc2990f3e9ca0f90ba102c8af7cdac5948f014d605c619c799136be2460beb": {
+      "description": "The asset name is Johnson & Johnson. The category is Stock. The sector is Healthcare. The industry is Drug Manufacturers - General. The market is XNYS.",
+      "fallback": false
+    },
+    "aba1614b36f882864b85f593ef8bf1d7419fddcb22a2ab40ddb6b3d478ae3a95": {
+      "description": "PIRAEUS FINANCIAL HOLDINGS S.A. is a Stock in the Large Cap subcategory. Its sector is Financial Services, its industry is Banks - Regional, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "2db90f910a3e78f2e1a1aa96ffcfdbce4eb1da80a97c540490401fe05b715ebe": {
+      "description": "BGF-EUR SHRT DUR BND-A2USDHD is a MTF in the Equity subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "c4e7ee6b87c8d711957c35ce3121a3069a52ac9a7452160354c2f82286f50416": {
+      "description": "{\"category\": \"MTF\", \"industry\": \"unknown\", \"market\": \"XLUX\", \"name\": \"PICTET-USD SHORT MT BONDS-R\", \"sector\": \"unknown\", \"subcategory\": \"Money Market\"}",
+      "fallback": true
+    },
+    "533e81896dc019a4ccc503c90d28cffe735e4dffc9c8f2ab05397bf7bcb3922c": {
+      "description": "Xtrackers MSCI World Financials UCITS ETF 1C | XDWF is a MTF in the Equity subcategory. Its market is XETR.",
+      "fallback": false
+    },
+    "6611a5e526e9532e1b7ba2793641fccf7bf3856c0d29f68f58710bde2cfe83cd": {
+      "description": "The asset name is KEKROPS S.A. (CR). The category is Stock. The market is XATH.",
+      "fallback": false
+    },
+    "d97e1c13c11bfc68de0115a323d5cae1f73011f30f596112dae7e2e457118ce3": {
+      "description": "This is a MTF in the Other subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "fa26db922214aab7f9c72d8c2ae4f4e22c93bdda81b4d15d0dbf9429cb631f1c": {
+      "description": "The asset name is Mercedes-Benz Group AG. The category is Stock. The sector is Consumer Cyclical. The industry is Auto Manufacturers. The market is XETR.",
+      "fallback": false
+    },
+    "0241c139893d2f88580db5d87e25cd20abb48d9cc8f9e0267c9ce06d6060150c": {
+      "description": "THESSALONIKA WATER AND SEWERAGE SA (CR) is a Stock in the Utilities sector. Its industry is Utilities - Regulated Water, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "3f84763492e47751a02ab6825a8cd550770def32db237dff3ea9d91ab6b25c62": {
+      "description": "Instituto de Credito Oficial is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Banks, and its recorded market is XETR.",
+      "fallback": false
+    },
+    "111d92a388a6bd93de3b6e4c463739c0364338df4e3723e4096c9fbd40db2eab": {
+      "description": "Airbus SE is a Stock in the Industrials sector, its industry is Aerospace & Defense, and its recorded market is XPAR.",
+      "fallback": false
+    },
+    "49d7a5f2e55cf739926dc12aef29137958a09f21c0f7736e4245b5d141870e8e": {
+      "description": "iShares Core MSCI Japan IMI UCITS ETF USD (Acc) | IJPA is a MTF in the Equity subcategory. Its market is XETR.",
+      "fallback": false
+    },
+    "929fbe194765ec1b2dd675047b3f0933bd1889b49f82fa25d544673d906c7c00": {
+      "description": "Coca-Cola European Partners US is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Food and Beverage Production, and its recorded market is XMUN.",
+      "fallback": false
+    },
+    "ce6d5eb1bf216634102362fd6fd1b3a196827ac8fec434d014638dc95eb9a420": {
+      "description": "CRETE PLASTICS S.A. (CR) is a Stock in the Basic Materials sector, its industry is Specialty Chemicals, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "130bda3bf5f00ffd7185fc26b0ca7106386fc9cf770a38aa3f1aa53ae82b49a8": {
+      "description": "LIVANI PUBLISHING ORGANIZATION S.A. (CR) is a Stock in the Communication Services sector, its industry is Publishing, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "1ba17b7a209eee6c80404b16730d2f02324c98e3913c4f3035e70fced5406a74": {
+      "description": "The asset name is KRE.KA S.A. (CR). The category is Stock. The sector is Consumer Defensive. The industry is Packaged Foods. The market is XATH.",
+      "fallback": false
+    },
+    "ed7188ab3e0f037ae2558cf46398461459e3935e788f581865f6b5773988495a": {
+      "description": "iShares Core € Govt Bond UCITS ETF EUR (Dist) | EUNH is a MTF in the Bond subcategory. Its market is XETR.",
+      "fallback": false
+    },
+    "62dc331c59850628c865d4f0fd1c1f5e5c54f1d366ab69b7bc1b06530a3c6d49": {
+      "description": "COCA COLA HELLENIC BOTTLING CO AG is a Stock in the Large Cap subcategory. Its sector is Consumer Defensive, its industry is Beverages - Non-Alcoholic, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "a9cd0462f8cca025cf56ab5d8fc51c921050ab10cfa656e3ee02b7bf08f17ce3": {
+      "description": "European Investment Bank (EIB) is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Banks, and its recorded market is XMUN.",
+      "fallback": false
+    },
+    "d37741e536aefafbb75a85285ec76a077d9bc6ed469bf290c0651bdb9fef3879": {
+      "description": "ALPHA ETF FTSE ATHEX LARGE CAP EQUITY UCITS is a MTF in the Equity subcategory. Its market is XATH.",
+      "fallback": false
+    },
+    "e03b52e70e9a4b477f2a53080601d1183eea0fdf3981b99e379b79fe01a1e848": {
+      "description": "iShares NASDAQ 100 UCITS ETF USD (Acc) | CSNDX is a MTF in the Equity subcategory. Its market is XLON.",
+      "fallback": false
+    },
+    "ad87f29a1274b840f307034ee738301a4f18fdcbe3a14ce6d83107a6636b683a": {
+      "description": "{\"category\": \"Stock\", \"industry\": \"unknown\", \"market\": \"XATH\", \"name\": \"Forthnet S.A. (CR)\", \"sector\": \"unknown\", \"subcategory\": \"unknown\"}",
+      "fallback": true
+    },
+    "7ed644326a68857619c691080ceb1b47d67435a1ed8c21892cbfa5006aaa7e7b": {
+      "description": "Schroder International Selection Fund Global Corporate Bond A Accumulation USD is a MTF in the Bond subcategory. Its market is CCLX.",
+      "fallback": false
+    },
+    "877d0efc19e2751b0f9f3ef867fe1bd1be21374fea1de7909151b986494b3e02": {
+      "description": "UBS (Lux) Bond Fund - EUR Flexible P-acc is a MTF in the Bond subcategory. Its market is CCLX.",
+      "fallback": false
+    },
+    "67b9132090474537b68bf34f8e7f4c2aa61ccd4b6f5cfdf7e03a33fea37cb1de": {
+      "description": "Amundi Funds II - Emerging Markets Bond A H EUR DA is a MTF in the Bond subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "b2b5352f4f5784e86a8b778f09139caa115445df78258d197b137366738ce704": {
+      "description": "The asset name is CHATZIKRANIOTIS AND SONS MILLS S.A. (CR). The category is Stock. The market is XATH.",
+      "fallback": false
+    },
+    "11d8d1d10bc0c09a81b091600e742fdc7eb9b69691fe5cc58f7d9a7d9742478f": {
+      "description": "{\"category\": \"Bond\", \"industry\": \"unknown\", \"market\": \"XETR\", \"name\": \"unknown\", \"sector\": \"unknown\", \"subcategory\": \"Government\"}",
+      "fallback": true
+    },
+    "32c7cf00f2703da691e0c839c0d1180b063079933f2b30156e5d733a66ced67b": {
+      "description": "{\"category\": \"Stock\", \"industry\": \"unknown\", \"market\": \"XATH\", \"name\": \"EUROMEDICA S.A. (CR)\", \"sector\": \"unknown\", \"subcategory\": \"unknown\"}",
+      "fallback": true
+    },
+    "368dfb1acb48d7141c85cd331f5bafc4fdbd3c3be7dbf4d98742cb34910464a5": {
+      "description": "Portugal is a Bond in the Government subcategory. Its sector is Sovereign, and its recorded market is CCLX.",
+      "fallback": false
+    },
+    "085ce26a433a0697746069647d2187a90f57b37d25084d612aab20c705c7f4cf": {
+      "description": "The asset name is SFAKIANAKIS S.A. (CR). The category is Stock. The sector is Consumer Cyclical. The industry is Auto & Truck Dealerships. The market is XATH.",
+      "fallback": false
+    },
+    "6e21a3c03af570c4e10f0b4ed7adf62573cc1d1b5887b85f4e932a5463905fc3": {
+      "description": "BIOTER S.A. (CR) is a Stock in the Industrials sector, its industry is Engineering & Construction, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "6e6a47942dab0ccf766862bf60ab4d5b5dd9c6b40763e4909e6e30945c8a1c92": {
+      "description": "ATTICA HOLDINGS S.A. (CR) is a Stock in the Industrials sector, its industry is Marine Shipping, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "a4e4e8b635281132ee336a9a2da98fec18286d5d3204d0c788084e1fda9157cf": {
+      "description": "TERNA ENERGY S.A. (CR) is a Stock in the Large Cap subcategory. Its sector is Utilities, its industry is Utilities - Renewable, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "7b2acf8017bb162c6930449462b5ac30b075e3858828cf4f9af30e294e0526b0": {
+      "description": "iShares € Govt Bond 3-5yr UCITS ETF EUR (Dist) | IBGX is a MTF in the Bond subcategory. Its market is ALXA.",
+      "fallback": false
+    },
+    "183fb690bb6a9029f6bf9e5b59bc7e2360ef53d1c2eb1010b5a267f103495718": {
+      "description": "E. PAIRIS S.A (CR) is a Stock in the Consumer Cyclical sector, its industry is Packaging & Containers, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "4e4c7d62b9e6fd8c544abfc5a12a0563bc078363e3f3dd5186bd17bea7d1bfcf": {
+      "description": "Xtrackers II Eurozone Government Bond 3-5 UCITS ETF 1C | DBXQ is a MTF in the Bond subcategory. Its market is XETR.",
+      "fallback": false
+    },
+    "69f49eef671cd0ff5b72757479ee3b1be49821458fb73df41274dbeafc6a5f36": {
+      "description": "IBRD is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Banks, and its recorded market is XMUN.",
+      "fallback": false
+    },
+    "cc21d5be0f93693e1a0b54842ef9dba953d40acde98a96e57ad6151fd6228c0a": {
+      "description": "Invesco Funds SICAV - Invesco Balanced-Risk Allocation Fund A (USD Hedged) Accumulation USD is a MTF in the Other subcategory. Its market is CCLX.",
+      "fallback": false
+    },
+    "d022e820374ea3b9fcd7ccb8391950e8782b1f1d0345b6c5ebce8aefbfc04ea8": {
+      "description": "EKTER S.A. (CR) is a Stock in the Industrials sector, its industry is Engineering & Construction, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "551f7ee340aa96f55f3d3ee737740a3620fff4f3a729562e65ff0e2bf4a36e1c": {
+      "description": "N. LEVEDERIS S.A. (CR) is a Stock in the Basic Materials sector, its industry is Steel, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "5b767b34e66ae620d7be6414f2d7bfbaf0c6317800f57c8d59ebbd2c8cc4dec9": {
+      "description": "The asset name is SELECTED TEXTILE IND. ASSOC. S.A. (CR). The category is Stock. The sector is Consumer Cyclical. The industry is Textile Manufacturing. The market is XATH.",
+      "fallback": false
+    },
+    "b2730ef446b3dd1da15097e26c67a03f6df5cb1207537a1793cb322ee4d941bc": {
+      "description": "BlackRock Global Funds - US Mid-Cap Value Fund A2 (EUR) is a MTF in the Equity subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "682caf801500208fa497de4c2ff441a737f1f3195ad8236d1e90eb27d8c88cc3": {
+      "description": "Xtrackers II iBoxx Eurozone Government Bond Yield Plus UCITS ETF 1C | XY4P is a MTF in the Bond subcategory. Its market is XETR.",
+      "fallback": false
+    },
+    "f42c0eecf21c086700522e3a96b5b3b0afa1fa2e835560640e67223798eff76a": {
+      "description": "UBS (Lux) Strategy Fund - Yield Sustainable (USD) P-dist is a MTF in the Other subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "796d9dc7de5949510ae9814aea35305c84891ce88062cf479b66af90007aab84": {
+      "description": "{\"category\": \"MTF\", \"industry\": \"unknown\", \"market\": \"ALXP\", \"name\": \"Lyxor Euro Overnight Return UCITS ETF Acc | CSH\", \"sector\": \"unknown\", \"subcategory\": \"Money Market\"}",
+      "fallback": true
+    },
+    "ae700b184b647aa0073a628920544a1dabcbcc5d8126ca1d9bf30d27076dae00": {
+      "description": "The asset name is FRIGOGLASS S.A.(CR). The category is Stock. The sector is Consumer Cyclical. The industry is Packaging & Containers. The market is XATH.",
+      "fallback": false
+    },
+    "ca142957871824387cd76eb332966f8a18c3715e3986c7913b20e8110e39aed9": {
+      "description": "B&F COMMERCIAL & GARMENT INDUSTRIES S.A. is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Miscellaneous Wholesale and Retail Trade, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "6993d351a2b9658738d1007312256f86b496a1aa2809710b7cc281e50650bc02": {
+      "description": "The asset name is EUROPEAN RELIANCE GEN. INSUR. S.A. (CR). The category is Stock. The market is XATH.",
+      "fallback": false
+    },
+    "aa12dd6edb2c2bde8dfeac6853f112e21db5744b7257138116377de021590952": {
+      "description": "Bulgaria is a Bond in the Government subcategory. Its sector is Sovereign, and its recorded market is OOTC.",
+      "fallback": false
+    },
+    "637fa07795686ac34caa6cf708a72166e967962a430264fd88690014a08e7036": {
+      "description": "Allianz Asia-Pacific Equity A EUR Dis is a MTF in the Equity subcategory. Its market is CCLX.",
+      "fallback": false
+    },
+    "286f3bcc8767f1cef3ae4c018b0bbee6462c466479ecd4f00e5d5045abbdecf1": {
+      "description": "BlackRock Global Funds - Sustainable World Bond Fund A2 EUR Hedged is a MTF in the Bond subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "89c666481313bdea2f8f060a87b18cecd85e4ef5597bef489b73482fcfe73405": {
+      "description": "{\"category\": \"Bond\", \"industry\": \"Chemical and Petrochemical Industry\", \"market\": \"XETR\", \"name\": \"BASF\", \"sector\": \"Corporate\", \"subcategory\": \"Corporate\"}",
+      "fallback": true
+    },
+    "351d0c752c417901b5faedd834665f62e75ea31e73b61364ec91a3e445a8a6f3": {
+      "description": "Compagnie de Saint-Gobain SA is a Stock in the Industrials sector, its industry is Building Products & Equipment, and its recorded market is ALXP.",
+      "fallback": false
+    },
+    "7f88cc9f098e97521e57c05f53f834288f40f7274afee4b9992ea48326f9eb3b": {
+      "description": "{\"category\": \"Stock\", \"industry\": \"unknown\", \"market\": \"XATH\", \"name\": \"ELTRAK S.A. (CR)\", \"sector\": \"unknown\", \"subcategory\": \"unknown\"}",
+      "fallback": true
+    },
+    "5d3965c383a1c73cdab93d150c7ea2babbd5c653eacffabedc23cec6b542fdb4": {
+      "description": "{\"category\": \"Stock\", \"industry\": \"unknown\", \"market\": \"CCLX\", \"name\": \"BlackRock Global Funds - World Gold Fund A2\", \"sector\": \"Sector Equity Precious Metals\", \"subcategory\": \"unknown\"}",
+      "fallback": true
+    },
+    "4c0a7b7f0e5d896e43f79f0d7809bbadddb78f25f8f8977379a3a285ce3734b9": {
+      "description": "PARVEST DISRUPTIVE TECH-CC is a MTF in the Bond subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "62fb4edc5e503270e22e3709667e9a9be86a2ce697a69a3f726bdece9619f478": {
+      "description": "BlackRock Global Funds - Euro Short Duration Bond Fund A2 EUR is a MTF in the Bond subcategory. Its market is CCLX.",
+      "fallback": false
+    },
+    "ae18056814452ab9287963f542d5a82a182663eac703ec67812d907548d3e56b": {
+      "description": "SYSTEMS SUNLIGHT INDUSTRIAL AND COMMERCIAL COMPANY is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Power, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "4bc12a220c5346b9fdf927f2df3df1045524069895983771514a9000a67e79e4": {
+      "description": "ALPHA TRUST MUTUAL FUND AND ALTERNATIVE INVESTMENT is a Stock in the Financial Services sector, its industry is Asset Management, and its recorded market is ENAX.",
+      "fallback": false
+    },
+    "23197ae6738750f837ddf78bd256216971ff8042ccf892798e0f39b08b97475c": {
+      "description": "Goldman Sachs is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Banks, and its recorded market is XNYS.",
+      "fallback": false
+    },
+    "083e43f3f5a6c205c2e5e9e3b2af872118b393ceaa2083f33bd59e2ba4bdfac2": {
+      "description": "ATTICA BANK S.A is a Stock in the Financial Services sector, its industry is Banks - Regional, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "1c0cacbf5dc2bf50f9fe691c6bbf3fff6532ab7ed431b067feb82b1b0beb8d9f": {
+      "description": "iShares Edge MSCI World Minimum Volatility UCITS ETF USD (Acc) | MVOL is a MTF in the Equity subcategory. Its market is XETR.",
+      "fallback": false
+    },
+    "f869861ad49a8b001e377def9559aba7edb5279fbcdabae515ac05457cbc6524": {
+      "description": "Pictet - SmartCity R dy USD is a MTF in the Equity subcategory. Its market is CCLX.",
+      "fallback": false
+    },
+    "959d5ef66a123bab76f9cb175de749dadd7526fd2f944ebf702e23a3b5dadbb5": {
+      "description": "Amundi Funds II - Global Equity Target Income A USD Class D is a MTF in the Equity subcategory. Its market is CCLX.",
+      "fallback": false
+    },
+    "d1661caafc8803dd6cc023bdb48de70433cf9908148085959556ce64e3258823": {
+      "description": "UNIBIOS HOLDINGS S.A. is a Stock in the Industrials sector, its industry is Pollution & Treatment Controls, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "5db40f20f48c184c1c08821212480453eb7c44ee27d859008c283f73cce74227": {
+      "description": "CENERGY HOLDINGS SA is a Stock in the Industrials sector, its industry is Electrical Equipment & Parts, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "9e4df123758174266cbb39dd9dffb1c1e402659949eb7494a5dd242d5aa1751b": {
+      "description": "Pfizer Inc is a Stock in the Healthcare sector, its industry is Drug Manufacturers - General, and its recorded market is XNYS.",
+      "fallback": false
+    },
+    "427f702fe43f4428cf3377deae8d6fd4da741ff1f259a3f786d45dd7b53cbd33": {
+      "description": "ELINOIL HELLENIC PETROLEUM COMPANY S.A. (CR) is a Stock in the Energy sector, its industry is Oil & Gas Refining & Marketing, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "ecd31786952fce368ddd670f6ad53a50081e70f7572da062b3f51c7afaba05a9": {
+      "description": "Pictet-Digital R USD is a MTF in the Equity subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "1822f4979b424ad13208e02cf6ecf455eb59806771b5e258932f13ea2d816989": {
+      "description": "The asset name is Petroleo Brasileiro SA Petrobras. The category is Stock. The sector is Energy. The industry is Oil & Gas Integrated. The market is XNYS.",
+      "fallback": false
+    },
+    "5d8514b42160536409ee33c91952c218f20d60a60f589cecb6a361b5ec161b40": {
+      "description": "The asset name is WOOL INDUSTRY TRIA ALFA S.A. (PR). The category is Stock. The sector is Consumer Cyclical. The industry is Textile Manufacturing. The market is XATH.",
+      "fallback": false
+    },
+    "de71a8693c795991524b6871f211fc967a0d1d249699ad57a7e8c2246a1ec3fa": {
+      "description": "The asset name is FLOUR MILLS KEPENOS S.A. (CR). The category is Stock. The sector is Consumer Defensive. The industry is Packaged Foods. The market is XATH.",
+      "fallback": false
+    },
+    "129f8a4efca72ad6dc728f0a3560b534ad3bbaeae137725c7a53f023750cf87e": {
+      "description": "{\"category\": \"Stock\", \"industry\": \"unknown\", \"market\": \"XLON\", \"name\": \"Ishares Usd Short Dur Hy Crp\", \"sector\": \"unknown\", \"subcategory\": \"unknown\"}",
+      "fallback": true
+    },
+    "7e6aae0eedc9682831a820aedb8ee1faf6a6c4bb63d60d3b971be68fcca5deb1": {
+      "description": "Franklin U.S. Low Duration Fund A(acc)USD is a MTF in the Bond subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "1d900555da631bdd1e45a60f3730dfd93e8da6a9d3c54d83fac9691b9e4a1275": {
+      "description": "Spain is a Bond in the Government subcategory. Its sector is Sovereign, and its recorded market is XMAD.",
+      "fallback": false
+    },
+    "566f4e8cc3d71e63c61defa3462c73b5a6d70967912c7a545e3772d632777e5d": {
+      "description": "The asset name is HellenicRep.Gov.Bond GGB 3,875 03/12/29. The category is Bond. The subcategory is Government. The sector is Sovereign. The market is HDAT.",
+      "fallback": false
+    },
+    "1173b7164409e15b84f25a3077738743171edfc667ea2c96d77536717f53a325": {
+      "description": "A/K DHLOS SYNTHESIS BEST YELLOW FUNDS OF FUND ΜΙΚ is a MTF in the Balanced subcategory. Its market is AEDAK.",
+      "fallback": false
+    },
+    "790d579e5635422a6859f92ed552e0ab9cca9ac8cf4d030033c2a61889abaa31": {
+      "description": "Amundi Funds II - Emerging Markets Bond A H USD DA is a MTF in the Bond subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "6edfec129c50bf4c8ea42b8e4db2c3e115f9ccf46886a16fa52cc2052f71307c": {
+      "description": "The asset name is AEGEK (CR). The category is Stock. The sector is Real Estate. The industry is Real Estate Services. The market is XATH.",
+      "fallback": false
+    },
+    "9489d43b49b90acca33dc729b34e5918a51a3ec83ce7ff17d707e6c7b37628bf": {
+      "description": "Schroder International Selection Fund EURO Government Bond A Distribution EUR AV is a MTF in the Bond subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "2c552a0dcbd9091bfb644b1f435e321866fc1d148bf2ba56df8cfa6fcf429d12": {
+      "description": "MGHMLA2 BlackRock Global Funds - Global Allocation is a MTF in the Bond subcategory. Its market is CCLX.",
+      "fallback": false
+    },
+    "0a6a3f0e43a9f75b1c0353a6a0e8adfa35c9b316b57ddeb582e6fea5c4deb83f": {
+      "description": "Xtrackers CSI300 Swap UCITS ETF 1C | XCHA is a MTF in the Equity subcategory. Its market is XETR.",
+      "fallback": false
+    },
+    "2289e6f74a780d4105725bc94ffbf7ad33d7ee3cff194f83d73301c22a8f3a87": {
+      "description": "JPMorgan Funds - Aggregate Bond Fund A (acc) - EUR (hedged) is a MTF in the Bond subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "78dd42786564763cbd3bb44af560d00dff744f159e24eda11b798a5b67d6923b": {
+      "description": "Xtrackers MSCI World Consumer Discretionary UCITS ETF 1C | XDWC is a MTF in the Equity subcategory. Its market is XETR.",
+      "fallback": false
+    },
+    "fe881db92b39d401c4f51ccaf3ca99f6b14a6a710aaaf9fd150002c754c29c72": {
+      "description": "Schroder International Selection Fund EURO Corporate Bond A Distribution EUR SF is a MTF in the Bond subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "57e2ad8f94239ae660709f51419a2085e1dfbfe697178c723e9aec031d6de8cb": {
+      "description": "{\"category\": \"Stock\", \"industry\": \"unknown\", \"market\": \"XATH\", \"name\": \"PERSEUS S.A. (CR)\", \"sector\": \"unknown\", \"subcategory\": \"unknown\"}",
+      "fallback": true
+    },
+    "8bbf58d6f4385e572f84d5bb2e90c6254c8926a43f8a42066466e6c5c9d6c680": {
+      "description": "Western Australian Treasury Corporation (WATC) is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Government Agencies, and its recorded market is XNEC.",
+      "fallback": false
+    },
+    "001baab85de7d2afe86d54f8bcb6c09b29f6b62f883b2d47d57218f3faf5ca50": {
+      "description": "CPI COMPUTER PERIPHERALS INTER/NAL (CR) is a Stock in the Technology sector, its industry is Information Technology Services, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "1bdf1d2499904646087d9534deeb37773a1562c31daf3901c9dba7e951e16fcc": {
+      "description": "Costamare Inc is a Stock in the Industrials sector, its industry is Marine Shipping, and its recorded market is XNYS.",
+      "fallback": false
+    },
+    "20178798886b356dc9829748cf9ce387bd22b0a2d6907865e7034bb58e38ad9e": {
+      "description": "Xtrackers Switzerland UCITS ETF 1D | XSMI is a MTF in the Equity subcategory. Its market is XETR.",
+      "fallback": false
+    },
+    "9a1d1c3374f8f1757abe4a4175216c2c4bef35583c8ecea3468ebbd36fba2845": {
+      "description": "QUEST HOLDINGS S.A. (CR) is a Stock in the Technology sector, its industry is Electronics & Computer Distribution, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "c6483697a0ac3f651154383b85c85401665d2e4a5382397efbd47792eba4a776": {
+      "description": "UBS (Lux) Equity SICAV - Swiss Opportunity (CHF) P-acc is a MTF in the Equity subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "936c575e68ed2b8469bcfcac572c7a8941be596938c72b37cc6a5f9d90dd3d62": {
+      "description": "Viatris Inc is a Stock in the Healthcare sector, its industry is Drug Manufacturers - Specialty & Generic, and its recorded market is XNGS.",
+      "fallback": false
+    },
+    "b2f2e3fe49a635c4d1dc0f367932cbbeadac8c5f2b89c3093bb58f849cda05c0": {
+      "description": "The asset name is GRIVALIA PROPERTIES R.E.I.C. (CR). The category is Stock. The market is XATH.",
+      "fallback": false
+    },
+    "5aa7f9ab884be101e5693fc5eb956eddd595b33454b59c794754d15e05587ad5": {
+      "description": "BNP Paribas is a Stock in the Financial Services sector, its industry is Banks - Regional, and its recorded market is ALXP.",
+      "fallback": false
+    },
+    "8ae1646916905247d92ec46327377dc480b611fcd6f745bc4b0c38e9140f2508": {
+      "description": "Apple is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is IT equipment, and its recorded market is XBER.",
+      "fallback": false
+    },
+    "ea210a4ab7ced55d0dc28e86de0d7a5b4041ee3a9895437a00818418df39a958": {
+      "description": "CIBC is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Banks, and its recorded market is XETR.",
+      "fallback": false
+    },
+    "187a3ed021f5087b55f001147e7ee5650befa0d265e438effee7ec453cdf4607": {
+      "description": "UBS (Lux) Equity SICAV - German High Dividend Sustainable (EUR) P-acc is a MTF in the Equity subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "3801fc96d69ed5c6abf5b1b27a8d3d11bb5fa7d9129fa02c7069eb08aadddc65": {
+      "description": "Electricite de France (EDF) is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Power, and its recorded market is XPAR.",
+      "fallback": false
+    },
+    "6a7986c9138cda4f502399d8c25d70be61eb2e570828c40170e54520013ffef3": {
+      "description": "{\"category\": \"MTF\", \"industry\": \"unknown\", \"market\": \"XLUX\", \"name\": \"BGF-US DOLLAR BND-USD A3\", \"sector\": \"unknown\", \"subcategory\": \"Money Market\"}",
+      "fallback": true
+    },
+    "5051d0d2fcdb59fc7bcc2743d7906d713572aac35ef3b614ef45239fb51b35b1": {
+      "description": "Schroder International Selection Fund EURO Short Term Bond A Accumulation EUR is a MTF in the Bond subcategory. Its market is CCLX.",
+      "fallback": false
+    },
+    "8317ee9694556c2475e21096b188869be7fdb01a8b2cb607bf9517d2fbc02e14": {
+      "description": "The asset name is MEDITERRA S.A. (CR). The category is Stock. The sector is Consumer Defensive. The industry is Household & Personal Products. The market is ENAX.",
+      "fallback": false
+    },
+    "068aab059a01f770faa286af284a72fb1a8c1aeab5c5d9088d199e147308b870": {
+      "description": "BP PLC is a Stock in the Energy sector, its industry is Oil & Gas Integrated, and its recorded market is XNYS.",
+      "fallback": false
+    },
+    "e3cd92d6278e73d869ab868d6a7551214cd1155f75ae33ffc6cb4a4f4d317874": {
+      "description": "BlackRock Global Funds - Global Multi-Asset Income Fund A2 EUR Hedged is a MTF in the Other subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "9781533faef3abc68f5c2f9d43ada910c27f276d57fec14d437c85886464097c": {
+      "description": "The asset name is Citygroup Inc. The category is Stock. The market is XNYS.",
+      "fallback": false
+    },
+    "5401d8fec5a4d7021d25bca16c8ec372ae2d7969e9733b903e5daf735e5ee37c": {
+      "description": "The asset name is FIERATEX S.A. (CR). The category is Stock. The sector is Consumer Cyclical. The industry is Textile Manufacturing. The market is XATH.",
+      "fallback": false
+    },
+    "df3bda779ecb58622213caa783817d0276f44dd5721e5763eadf02fe91753e75": {
+      "description": "BlackRock Global Funds - ESG Multi-Asset Fund A2 EUR is a MTF in the Other subcategory. Its market is CCLX.",
+      "fallback": false
+    },
+    "93e39c98f70e6d8470f2e40bd8dc84f5d10913302ae199f35f8da15f7c87f183": {
+      "description": "{\"category\": \"MTF\", \"industry\": \"unknown\", \"market\": \"CCLX\", \"name\": \"Pictet-Short-Term Money Market USD R\", \"sector\": \"unknown\", \"subcategory\": \"Money Market\"}",
+      "fallback": true
+    },
+    "f9987b46aca6522f96e0be98705917d0c3e61d364761df45d81a6f33eecaa908": {
+      "description": "EL. D. MOUZAKIS S.A. (CR) is a Stock in the Consumer Cyclical sector. Its industry is Textile Manufacturing, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "28b31bdfda6da22f6831705072cf1b5af3574c1dbec963c26b6b69c150bca408": {
+      "description": "The asset name is PRODEA REAL ESTATE INVESTMENT COMPANY S.A. The category is Stock. The sector is Real Estate. The industry is REIT - Office. The market is XATH.",
+      "fallback": false
+    },
+    "807c6f19c5f1fcd2b6593f1005cc233dc11cb2da1df66929aaaa712ac417b3d5": {
+      "description": "The asset name is NAFPAKTOS TEXTILE INDUSTRY S.A. (CB). The category is Stock. The sector is Consumer Cyclical. The industry is Textile Manufacturing. The market is XATH.",
+      "fallback": false
+    },
+    "05d9be8554a77f3c27188626427417383356fcdc29dec83c0eb73ac8555fa295": {
+      "description": "N. LEVEDERIS S.A. (PR) is a Stock in the Basic Materials sector, its industry is Steel, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "bba650f7bb7e033fad06d359e4ab2d8955125d7945bbd08d36d086abf9304084": {
+      "description": "VelocityShares 3x Long Natural Gas ETN linked to the S&P GSCI Natural Gas Index ER is a MTF in the Other subcategory. Its market is XNYS.",
+      "fallback": false
+    },
+    "115447eb654f6881b7ca476f726794c0db6b710ec1f6ebfd4974bf2100ac2a8c": {
+      "description": "QUALITY AND RELIABILITY S.A.(CR) is a Stock in the Technology sector, its industry is Software - Application, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "855f27211d450a731d09387eef05b212df50287da38b800fb6643010d17052c0": {
+      "description": "MFS Meridian Funds - European Research Fund A1 EUR is a MTF in the Equity subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "01dcf1edc1b7e477eb3b7ca8a594c3ad1a53047dce2ea803bae7999b4b7ce755": {
+      "description": "BNP Paribas InstiCash GBP 1d Short Term VNAV is a MTF in the Other subcategory. Its market is CCLX.",
+      "fallback": false
+    },
+    "a04882cc378af6c406ca18b53a90f8a7ff74924a2f75df50acbe514c50495624": {
+      "description": "NATIONAL BANK OF GREECE is a Stock in the Large Cap subcategory. Its market is XATH.",
+      "fallback": false
+    },
+    "836fc67e319c8a1b5b3623729bedd66f90c67081eea000fc705e362d41d8bf18": {
+      "description": "Lloyds Banking Group is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Banks, and its recorded market is XLON.",
+      "fallback": false
+    },
+    "db5caf20c9452e3c39340e5f934b39dcf170e4671fc45fa7c29de9e39ecf4cfe": {
+      "description": "The asset name is Amazon.com Inc. The category is Stock. The sector is Consumer Cyclical. The industry is Internet Retail. The market is XNYS.",
+      "fallback": false
+    },
+    "2c7abb7ac7dc7af8f3e766e11f51fdb6aa96a92ff7daf972455c798b2ff37543": {
+      "description": "Alpha Bank is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Banks, and its recorded market is XLUX.",
+      "fallback": false
+    },
+    "e4f7958ab24c872b1fab6020ae823bdb277ba8fe04bbbcfb621a0b11ebf1eb3d": {
+      "description": "{\"category\": \"Stock\", \"industry\": \"Specialty Retail\", \"market\": \"XATH\", \"name\": \"NAKAS MUSIC (CR)\", \"sector\": \"Consumer Cyclical\", \"subcategory\": \"unknown\"}",
+      "fallback": true
+    },
+    "03fdc06ca3cd3e801a0ec12b9fb5ec413f6c8a02379f4db3907c8361221acf25": {
+      "description": "{\"category\": \"Stock\", \"industry\": \"Auto Manufacturers\", \"market\": \"XLON\", \"name\": \"Aston Martin Lagonda Global Holdings PLC\", \"sector\": \"Consumer Cyclical\", \"subcategory\": \"unknown\"}",
+      "fallback": true
+    },
+    "710adc4771e710cf8d4e1999ff1eda9ae72008e751445061f0aa04c7df081605": {
+      "description": "Templeton Global Bond Fund A(acc)EUR is a MTF in the Bond subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "2b6fec29e97ea16996a39870801a35ce12e474c473ea182347263f4f85bee38b": {
+      "description": "Schroder International Selection Fund Strategic Bond A Accumulation USD is a MTF in the Bond subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "4586b9033705a864a61f0451812d09f6c5d85aab4f00db1db8f10b7092745a68": {
+      "description": "HAIDEMENOS S.A. (CR) is a Stock in the Industrials sector, its industry is Specialty Business Services, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "b35d14f5e1f2e7191ab81f8ce185a6c264b20b7db18e5a28a68a79a76576a2a5": {
+      "description": "{\"category\": \"Stock\", \"industry\": \"unknown\", \"market\": \"XATH\", \"name\": \"SELONDA AQUACULTURE S.A. (CR)\", \"sector\": \"unknown\", \"subcategory\": \"unknown\"}",
+      "fallback": true
+    },
+    "d53b53d5eb9519b68cc4ada71efe20b18e0fcbde3dc5fdd330f99fddf7d069bb": {
+      "description": "IKTINOS HELLAS S.A (CR) is a Stock in the Industrials sector, its industry is Building Products & Equipment, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "3a5036867a6a05363230b8d2de14925295694c6ddc76ec54c83f64a5e3765563": {
+      "description": "{\"category\": \"MTF\", \"industry\": \"unknown\", \"market\": \"XLUX\", \"name\": \"BNP Paribas Funds - Green Bond Classic CAPITALISAT\", \"sector\": \"unknown\", \"subcategory\": \"Money Market\"}",
+      "fallback": true
+    },
+    "ae241bab389363b3d2105531195ffd36683f03378baff063310368ebab451f17": {
+      "description": "Amundi Funds Pioneer Strategic Income A USD (C) is a MTF in the Other subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "c8eb5c3f0b9246217197f4719d369de5401e95e8206535974b9c0a41d0a7c30a": {
+      "description": "{\"category\": \"MTF\", \"industry\": \"unknown\", \"market\": \"XETR\", \"name\": \"Xtrackers II EUR Overnight Rate Swap UCITS ETF 1C | DBXT\", \"sector\": \"unknown\", \"subcategory\": \"Money Market\"}",
+      "fallback": true
+    },
+    "fdabe9ce71030a2fec0e32771fb03af484ed2b44f76513480b9d26a67591322b": {
+      "description": "UBS (Lux) Strategy Fund - Balanced Sustainable (EUR) P-dist is a MTF in the Other subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "b4b5bc1d9b1dcbab0faa52f5a6ea128d90c10971bfc81031a5037f3994d38d34": {
+      "description": "ALUMIL ALUMINIUM INDUSTRY S.A. (CR) is a Stock in the Basic Materials sector, its industry is Aluminum, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "0fc6e39eab9282a4ae7de61a789aec88323b7b32d68e9799e7aa7f7f0139d4cf": {
+      "description": "UBS LX EQ - GBL IMP USD -P EUR is a MTF in the Equity subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "195afec378bae12dbdca4556e97c5269657eb06f2438965aa837c7a886a47fea": {
+      "description": "Alphabet Inc is a Stock in the Communication Services sector, its industry is Internet Content & Information, and its recorded market is XNYS.",
+      "fallback": false
+    },
+    "2f6609dd5bfeb6de270fb8708c2697a0e57dfb2a9a2480f5a53859474fd7c7f0": {
+      "description": "{\"category\": \"Stock\", \"industry\": \"Leisure\", \"market\": \"XATH\", \"name\": \"A.S.COMPANY A.E-ΚΟ\", \"sector\": \"Consumer Cyclical\", \"subcategory\": \"unknown\"}",
+      "fallback": true
+    },
+    "9a93ec6b94628beedf261b33dd897be49a31b2689fc65d1dcac9334bd894a101": {
+      "description": "MOTOR OIL HELLAS SA MOHGA 2.125 07/19/26 is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Oil and Gas Extraction and Refining, and its recorded market is XDUB.",
+      "fallback": false
+    },
+    "2f2a765c8e03a4a97f368ed1932256c7cb226e594787340aaf47c0b59513aab4": {
+      "description": "Wells Fargo is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Banks, and its recorded market is XNYS.",
+      "fallback": false
+    },
+    "0c6769248f3cda91e62e245418cf438ead361d0c7501ac2f5b084ea2ecdaee17": {
+      "description": "{\"category\": \"MTF\", \"industry\": \"unknown\", \"market\": \"XLUX\", \"name\": \"BNP US SHORT DUR BD-CL C\", \"sector\": \"unknown\", \"subcategory\": \"Money Market\"}",
+      "fallback": true
+    },
+    "317a4ce8a3ade51aa3b9e68fdfcaf58138cbe9c30c60a20e12f12ca9416529bb": {
+      "description": "LAMPSA HOTEL S.A. (CR) is a Stock in the Consumer Cyclical sector, its industry is Lodging, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "a5ac250023a6077b13cb3a161a454f55865b956c7d2e90d78c14deaac2a17ce3": {
+      "description": "SPDR® Dow Jones Industrial Average ETF Trust (EUR) | DIA is a MTF in the Other subcategory. Its market is XNYS.",
+      "fallback": false
+    },
+    "b2d0e82ae58037332b1f9d4ec350a6534488a5f62c6392f433fc4851792ddb18": {
+      "description": "Petrobras is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Oil and Gas Extraction and Refining, and its recorded market is XNYS.",
+      "fallback": false
+    },
+    "ffdb7926b818101121374ee27a2b16d0346ca212e73db336b62bed5a927c4d05": {
+      "description": "The asset name is Visa Inc. The category is Stock. The sector is Financial Services. The industry is Credit Services. The market is XNYS.",
+      "fallback": false
+    },
+    "4d132a38544e67e19677e32e4419c3dd7d38bbc5744c4dd9354c9b9a78ad63a5": {
+      "description": "The asset name is INTRALOT SA. The category is Stock. The sector is Consumer Cyclical. The industry is Gambling. The market is XATH.",
+      "fallback": false
+    },
+    "ae9af233f8ddaeed933b0e5212375d09f3618d031a450eae785c32c6c2258de3": {
+      "description": "The asset name is REAL CONSULTING IT BUSINESS SOLUTIONS SA. The category is Stock. The sector is Technology. The industry is Information Technology Services. The market is ENAX.",
+      "fallback": false
+    },
+    "543a5f3fea9d007e0493821ee86b2349ade655c4db6dd36ae1d6146f295a5a4f": {
+      "description": "HELLENIC REPUBLIC GGB 1,50 06/18/30 is a Bond in the Government subcategory. Its sector is Sovereign, and its recorded market is HDAT.",
+      "fallback": false
+    },
+    "6a51de2c892541bec79a9a8c3118d064a5cea25f05be96b13d6971574b8e627f": {
+      "description": "Apple is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is IT equipment, and its recorded market is XMOD.",
+      "fallback": false
+    },
+    "1c45ecd0504f128f957c161ea67c446cf6035d33eaf2a289b39c9cb15767df7f": {
+      "description": "Invesco Global Equity Income Fund A EUR Hedged is a MTF in the Equity subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "93d3c21091843e58947e6dbddf00df35251cc19f1b87957111e166ac3630983e": {
+      "description": "BNP Paribas Funds Europe Small Cap Classic Capitalisation is a MTF in the Equity subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "961458ec1206b6a3c40e72f3b2d7f5f181232db90fccf9ab063a538f3bf092f7": {
+      "description": "The asset name is AVE S.A. The category is Stock. The sector is Communication Services. The industry is Entertainment. The market is XATH.",
+      "fallback": false
+    },
+    "4c50692c50da7f9fa51612fa96ef95b754cd8a6f0f557280b73c046c05f52075": {
+      "description": "PETROS PETROPOULOS (CR) is a Stock in the Industrials sector, its industry is Farm & Heavy Construction Machinery, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "6141112f47f6f2a2127cf39d59a4ca06369363a8e4bf9ba5fde9535dd665d819": {
+      "description": "BGF European Special Situations Fund A2 EUR is a MTF in the Bond subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "fbdbd9f04075438d56c4eb991067d978b8240b52bfde877770894a214de8ad8e": {
+      "description": "MYTILINAIOS SA is a Stock in the Large Cap subcategory. Its sector is Industrials, its industry is Conglomerates, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "b13d08568a43f44c2c3af62f59773b51f7af96edaac144f4f23c5ebf9c9a86cf": {
+      "description": "HELLENIC REPUBLIC BONDS GGB 2 04/22/27 is a Bond in the Government subcategory. Its sector is Sovereign, and its recorded market is HDAT.",
+      "fallback": false
+    },
+    "2b1fdb740bbf5bcd6534f6f041b6c8a27a3d371e3f73a9e04fe6293984373be8": {
+      "description": "UBS (Lux) Bond Fund - Euro High Yield (EUR) P-acc is a MTF in the Bond subcategory. Its market is CCLX.",
+      "fallback": false
+    },
+    "fbb5cefc20eb5791378a8db43a4d33790b7d3a751262c7865b7f5cef515b014d": {
+      "description": "DELUBFB Delos USD Bond Fund is a MTF in the Bond subcategory. Its market is AEDAK.",
+      "fallback": false
+    },
+    "98561222fb4f03fa918e573e3da9ba7f4b180071bd8ba15208719269f4b3bffd": {
+      "description": "Amundi Funds II - Emerging Markets Bond A EUR HND is a MTF in the Bond subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "69d8e99d9810821bc05eb0a459bfc6742bea661b858a6aa08bd26d5abe0bb248": {
+      "description": "The asset name is VOYATZOGLOU S.A. The category is Stock. The sector is Consumer Cyclical. The industry is Furnishings, Fixtures & Appliances. The market is XATH.",
+      "fallback": false
+    },
+    "ceafd97b6bb89d7eb11ebebfd4ebd73b2118bca503b6109de7a5897f66fe5941": {
+      "description": "Boausch Health Companies 6.125% 15/05/2025 is a Bond in the Corporate subcategory. Its market is XNYS.",
+      "fallback": false
+    },
+    "5b284b1bb5a5c3112b2403afe739d31bbfe2050c8c68099ac6be3b3d9b184a67": {
+      "description": "Banque Federative du Credit Mutuel is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Banks, and its recorded market is XLUX.",
+      "fallback": false
+    },
+    "d063f93df83b4a73ae598c5fe59731aafac16cc8692029c0a7e9fc8bd8d52215": {
+      "description": "iShares China CNY Bond UCITS ETF USD (Dist) | CNYB is a MTF in the Bond subcategory. Its market is XAMS.",
+      "fallback": false
+    },
+    "98460852d4c9f70f7759dcde38d51f2bd8570a57ebe81552c6e793e4c54f2f5c": {
+      "description": "The asset name is J.BOUTARIS AND SON HOLDING S.A. (PB). The category is Stock. The market is XATH.",
+      "fallback": false
+    },
+    "42d5f101346be418bf4d9ad532228e462c5acb56a12172d4e46ba27f3d678c59": {
+      "description": "Xtrackers II Eurozone Inflation-Linked Bond UCITS ETF 1C | DBXK is a MTF in the Bond subcategory. Its market is XETR.",
+      "fallback": false
+    },
+    "41eff54bd23d9c3c9f7c75be3660d19444eabd6c6e33d139e7d74d99b46b59ed": {
+      "description": "UBS (Lux) Bond Fund - Euro High Yield (EUR) P-dist is a MTF in the Bond subcategory. Its market is CCLX.",
+      "fallback": false
+    },
+    "89cde70faa5b79758af8fef3a7ad6a7523e66454d281f65a3a778be53d6f3673": {
+      "description": "Shell is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Oil and Gas Extraction and Refining, and its recorded market is XNYS.",
+      "fallback": false
+    },
+    "18519d3d8e8362244ab396b9c417573ea1a73686c58cb828bf6252b13c911bf0": {
+      "description": "Microsoft Corp is a Stock in the Technology sector, its industry is Software - Infrastructure, and its recorded market is XNYS.",
+      "fallback": false
+    },
+    "a1f36eccfc6d301835caadee6bb9fb0994423df90df0aa60a390687f2660b281": {
+      "description": "The asset name is Telefonica SA. The category is Stock. The sector is Communication Services. The industry is Telecom Services. The market is XBAR.",
+      "fallback": false
+    },
+    "6669e199b2bb5d2c17b2b78eb1040ac9673996c421fd45428e9050853b2e5761": {
+      "description": "UBS (Lux) Bond Fund - Euro High Yield (EUR) P-mdist is a MTF in the Bond subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "592ff72e8659d3c93e93b05fd2ff8e1347c7b3e862e93776b7b478ac4f9c0e0c": {
+      "description": "MYTILINEOS HOLDINGS S.A. is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Other Sectors, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "e6d8a2f1fbc899fe415577f723052129af1b9817c88aff2cfc37ec29499bf664": {
+      "description": "AKRITAS S.A. (CR) is a Stock in the Basic Materials sector, its industry is Lumber & Wood Production, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "70b62833f8e95665c979bfd418a696de1a449f5eba4d87c9d8784b0a521b3a86": {
+      "description": "FOODLINK S.A. (SR) is a Stock in the Industrials sector, its industry is Integrated Freight & Logistics, and its recorded market is ENAX.",
+      "fallback": false
+    },
+    "d5846ae3f2c9d355b6e9ff06da2cbe5a71d938d6f4e579bd111bf4abfc316d24": {
+      "description": "Croatia is a Bond in the Government subcategory. Its sector is Sovereign, and its recorded market is OOTC.",
+      "fallback": false
+    },
+    "a412f8f266ce29e87ad4b978ca46844775a74fa2d5a2ff7f33446b309739db8d": {
+      "description": "iShares Core MSCI World UCITS ETF USD (Acc) | IWDA is a MTF in the Equity subcategory. Its market is XLON.",
+      "fallback": false
+    },
+    "263690a34f11f7f63f58e954000c22032a9baa58c0ec8c7bde0a0fca618731ac": {
+      "description": "Diamond Offshore Drilling is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Equipment and Services for Oil and Gas Extraction, and its recorded market is XNYS.",
+      "fallback": false
+    },
+    "c501885dcd1722a79c3c1f7888c797ab69efe8028be6cd9252007116a9c1ae45": {
+      "description": "Schroder International Selection Fund EURO Equity A Accumulation EUR is a MTF in the Equity subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "08dbc05e47fe959667927411579e9409fea0dd618094699800e1a9913f7e6918": {
+      "description": "BNP Paribas Funds Bond Absolute Return V350 is a MTF in the Bonds subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "86820476db7e74dfd7897107fd6803058465694957ca83265bc7a9269df42aab": {
+      "description": "The asset name is MLS MULTIMEDIA SA BOND MLSGA 5,30 07/11/20. The category is Bond. The subcategory is Corporate. The sector is Corporate. The industry is IT Services and Computer Programming. The market is ENAX.",
+      "fallback": false
+    },
+    "90fc5f01153fac31be31dd91a09b97e57cbb9ac9851fdc1a5cc848c87b95ae7f": {
+      "description": "The asset name is KARELIA TOBACCO COMPANY INC S.A. The category is Stock. The sector is Consumer Defensive. The industry is Tobacco. The market is XATH.",
+      "fallback": false
+    },
+    "15dcd8f6348ad4c828eee1dac0ec0b9fe82507dde76bbb944dcc4bb284dca0ea": {
+      "description": "The asset name is EVROFARMA SA (CR). The category is Stock. The sector is Consumer Defensive. The industry is Packaged Foods. The market is XATH.",
+      "fallback": false
+    },
+    "30ac7145224092562f99949766bbd03cf478e9ad21104ed9767b2a009d838821": {
+      "description": "Amundi Funds II - Absolute Return Multi-Strategy A EUR ND is a MTF in the Other subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "331645518465546313fd51f226ec50ce0430c8a21c9c7ef97a6d69b920e14c45": {
+      "description": "Bombardier is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Aircraft Production and Defense, and its recorded market is XMUN.",
+      "fallback": false
+    },
+    "6be50a42772619c56738c38bd27289f032ef2715b1972b00328f02b537b46c04": {
+      "description": "Physical Platinum EUR Hedged ETC - Xtrackers ETF is a MTF in the Other subcategory. Its market is XETR.",
+      "fallback": false
+    },
+    "cf512a875b5dd1c5897fd85ad06c409ea75515d9cf3c4a66ee694b7b290ac76a": {
+      "description": "Public Power Corporation is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Power, and its recorded market is XDUB.",
+      "fallback": false
+    },
+    "dc04fe007a377d5ae31ef2ac19a0ee9c3b6410ac40fbdccc7ce47f8c957d22f3": {
+      "description": "OPTRONICS TECHNOLOGIES S.A. (CR) is a Stock in the Technology sector, its industry is Communication Equipment, and its recorded market is ENAX.",
+      "fallback": false
+    },
+    "f0439cba98680d39e5a611da6c487c2160b876afcfc7573e88940e46613ae221": {
+      "description": "The asset name is N. LEVEDERIS S.A. (CB). The category is Stock. The market is XATH.",
+      "fallback": false
+    },
+    "5cb1f6e6f7177d5e0512956687d3db02499197258f0bfe4842a901be13b5ecef": {
+      "description": "HSBC Global Investment Funds - Chinese Equity EC is a MTF in the Equity subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "6373cd80c72cdd5822bd2685f5c1f91028365589ff2b73631cf2347ab51d0f2b": {
+      "description": "UBS (Lux) Bond SICAV - USD Corporates (USD) P-acc is a MTF in the Bond subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "3180bf7178eef5da24979ac764e43f2bc0c4142ca173b8a7cd82c5643d673cf5": {
+      "description": "Cyprus is a Bond in the Government subcategory. Its sector is Sovereign, and its recorded market is XLON.",
+      "fallback": false
+    },
+    "e8a6136886905a56458b095476a8d9c74292debfba318198cff6a645b95107db": {
+      "description": "The asset name is ALPHA ASTIKA AKINHTA S.A. (CR). The category is Stock. The sector is Real Estate. The industry is Real Estate Services. The market is XATH.",
+      "fallback": false
+    },
+    "0cb9e02455fc2719f1e24b1f2bb45420be45d445ecc10fd0300fe4a1bc4ee30a": {
+      "description": "The asset name is NEWSPHONE HELLAS S.A. AUDIOTEX (CR). The category is Stock. The market is XATH.",
+      "fallback": false
+    },
+    "b209f5d9d5e34023e63bc37d397a55218b435c72d2ecd24a2eb7585bedc12e67": {
+      "description": "BGF-FIXED INC GBL OP HED-A2 is a MTF in the Equity subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "643d250d8b271a7f56e683c754d63cb07c6eb4b49a491a604767357449c98aaf": {
+      "description": "INTRACOM S.A. HOLDINGS (CR) is a Stock in the Technology sector, its industry is Communication Equipment, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "4d0d09acf9260e28b54086e9e8fad0c625515c6edcab467d4343f675498f9a7c": {
+      "description": "C. SARANTOPOULOS FLOUR MILLS S.A. (CR) is a Stock in the Consumer Defensive sector, its industry is Packaged Foods, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "c367f8c727e00862b24082dd58cd551db8a2fdbb230cc8865b8a41f2adeb15ab": {
+      "description": "Wells Fargo & Co is a Stock in the Financial Services sector, its industry is Banks - Diversified, and its recorded market is XNYS.",
+      "fallback": false
+    },
+    "ddc02cc50a70a939915f463b9af834d9cbfc99b65b63c2abebcb76b67972b9b5": {
+      "description": "The asset name is KRITON ARTOS SA. The category is Stock. The market is ENAX.",
+      "fallback": false
+    },
+    "a36747dfa7d00ad3cc612a8bcbac6932edb1be49ea89d0a176bb1ea216962bbc": {
+      "description": "Schroder International Selection Fund EURO High Yield A Accumulation is a MTF in the Bond subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "c8a6a2609ee860baa7105bb3c043fa287728b3cbd25f77a7d9ccda491d38de11": {
+      "description": "Obligaciones del Tesoro Público España, 1%, 31/05/2025 is a Bond in the Government subcategory. Its market is XBAR.",
+      "fallback": false
+    },
+    "81ceb8009afb6a141dd5e964ccd9bc74d4ae9fad665cbd5edda2ec67e1def570": {
+      "description": "UBS (Lux) Strategy Fund - Balanced Sustainable (USD) P-acc is a MTF in the Other subcategory. Its market is CCLX.",
+      "fallback": false
+    },
+    "ae0e90e43af69d494ca7ee829689a9fc5e3073d378057343db9b26657189c8ba": {
+      "description": "BNP Paribas Funds - Sustainable Multi-Asset Stabil is a MTF in the Balanced subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "b83c5cca43bad60b6381462b4c43f68a7ef8b9a4cca46dd2be895ab73f6e6a38": {
+      "description": "The asset name is LOULIS FOOD INGREDIENTS. The category is Stock. The sector is Consumer Defensive. The industry is Packaged Foods. The market is XATH.",
+      "fallback": false
+    },
+    "b2a7d0247dcd55b539c147b845d4ce58eaa095e134502d960d983abbf7c872fc": {
+      "description": "BNP Paribas Sustainable Bond Euro Short Term Classic C is a MTF in the Bond subcategory. Its market is XPAR.",
+      "fallback": false
+    },
+    "667bfd7f3913402fb8ea1f3c7aa62c886372d08a9a0e0aee53c640bfd5492812": {
+      "description": "{\"category\": \"MTF\", \"industry\": \"unknown\", \"market\": \"XNYS\", \"name\": \"unknown\", \"sector\": \"unknown\", \"subcategory\": \"Other\"}",
+      "fallback": true
+    },
+    "ba79d188eb41c284c1780628a76db7853fc8c87e354e5e668d9e128a9fcc4127": {
+      "description": "European Investment Bank (EIB) is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Banks, and its recorded market is XETR.",
+      "fallback": false
+    },
+    "5e28646a5ee00c31aba24bb3b9fa7dcfd88fc5a1243c8d93de9e08452643a797": {
+      "description": "Lyxor STOXX Europe 600 Automobiles & Parts UCITS ETF EUR is a MTF in the Other subcategory. Its market is XPAR.",
+      "fallback": false
+    },
+    "27aae50736e0e28418b357d7344bd6f6ad0dfa08b4ad312925a7deb4e98cf44d": {
+      "description": "Costamare Inc is a Stock in the Industrials sector, its industry is Marine Shipping, and its recorded market is OOTC.",
+      "fallback": false
+    },
+    "e0ca338c8bf1bdda6b6587ad48cdadef4a75475e9f683791c70c050e5a8d68cc": {
+      "description": "{\"category\": \"MTF\", \"industry\": \"unknown\", \"market\": \"XLUX\", \"name\": \"FRANKLIN EU TOT RT RT-AAC\", \"sector\": \"unknown\", \"subcategory\": \"Money Market\"}",
+      "fallback": true
+    },
+    "2fdacffd2b073fe311b0093f66118c56c6f0f6aa8784620c3186b4d79332ed0a": {
+      "description": "DELTA TECHNIKI S.A is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Miscellaneous Construction, and its recorded market is ENAX.",
+      "fallback": false
+    },
+    "f6ab6ef31fc659b68dd09a289f8183a2beca3518f759fc176824c6b65a70179b": {
+      "description": "AEGEAN AIRLINES is a Stock in the Large Cap subcategory. Its sector is Industrials, its industry is Airlines, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "eb8e2924e14c180d689c111ec6a3dfd54f08360d4888137e5a72a3d53887b832": {
+      "description": "The asset name is YALCO - CONSTANTINOU S.A.(CR). The category is Stock. The sector is Consumer Defensive. The industry is Household & Personal Products. The market is XATH.",
+      "fallback": false
+    },
+    "bc11f0b82144b3593a74c5e250ed2eed3a0c6d21e1480ea1155bd9c6073b070d": {
+      "description": "Star Bulk Carriers Corp is a Stock in the Industrials sector, its industry is Marine Shipping, and its recorded market is XNGS.",
+      "fallback": false
+    },
+    "157795db33082ca25fe88cfae5a91dc78304ccc973c6832f8311247def8c9540": {
+      "description": "INTERTECH S.A. INTERNATIONAL TECHNOLOGIES (CR) is a Stock in the Technology sector, its industry is Electronics & Computer Distribution, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "b15d80cbc2f5edac5a58d6614b579c25d335edabc6a81100cb2db4e9eed9c582": {
+      "description": "Invesco Funds SICAV - Invesco Euro Corporate Bond Fund C Accumulation EUR is a MTF in the Bond subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "ade237e77aa04875d4dbeeb9004cbf561a8782fee9062082230409a7142a6df4": {
+      "description": "COSTAMARE PARTICIPATIONS PLC is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Other Financial Institutions, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "e72d94d1e2ab9fe23ef9eafda6e1b209788205253a64b7f717609e9feccfa6ce": {
+      "description": "Walgreen is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is FMCG-Retail, and its recorded market is XETR.",
+      "fallback": false
+    },
+    "563955e02dcbab6d6ff42d7f026afbdccb92c4240d1b0f5d78ba04463411adde": {
+      "description": "{\"category\": \"Stock\", \"industry\": \"unknown\", \"market\": \"XATH\", \"name\": \"TITAN CEMENT COMPANY S.A. (CR)\", \"sector\": \"unknown\", \"subcategory\": \"unknown\"}",
+      "fallback": true
+    },
+    "f4fe080705026abbab7fd1ecc07455e2225d868a6a673b71f9c8f57cded9e894": {
+      "description": "HeidelbergCement AG is a Stock in the Basic Materials sector, its industry is Building Materials, and its recorded market is XETR.",
+      "fallback": false
+    },
+    "c8d7e4b032d9277e363916fc2cf79b493213a304bd7606022a7429d923bb0762": {
+      "description": "SAP SE is a Stock in the Technology sector, its industry is Software - Application, and its recorded market is XETR.",
+      "fallback": false
+    },
+    "4c09c72f8bddf3754e8977a9a92768ec8bf1ce2ecc0bbec7eb4b980e1d150946": {
+      "description": "ATTICA HOLDINGS S.A. is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Marine Transportation, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "9133ba27f95e961ce7838fc5df1b71e02d44aba00c8c96d33dbd4311e3c7ae96": {
+      "description": "{\"category\": \"Stock\", \"industry\": \"unknown\", \"market\": \"XATH\", \"name\": \"TITAN CEMENT COMPANY S.A. (PR)\", \"sector\": \"unknown\", \"subcategory\": \"unknown\"}",
+      "fallback": true
+    },
+    "581369980d3661c041db2e4d5dcd3fd3c7475a4984f69ddeb6dbbaaa28cfdb34": {
+      "description": "BlackRock Global Funds - European Equity Income Fund A5G EUR is a MTF in the Equity subcategory. Its market is CCLX.",
+      "fallback": false
+    },
+    "99baf27a2111b3e7aa7cbaa0093c8168fe1d4978f4b2a282f6c0d0bd426e436f": {
+      "description": "ELLAKTOR S.A. (CR) is a Stock in the Large Cap subcategory. Its sector is Industrials, its industry is Engineering & Construction, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "3519f1d914e431537b3e80f7cc0c306a7a28f2a544b7ca43fdc06faa843bc96c": {
+      "description": "KBC Bank is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Banks, and its recorded market is XETR.",
+      "fallback": false
+    },
+    "fd1c97349b866b1b14c0d3162af72d82ccd93fa712c4f24d77e8e79d2bcb11b3": {
+      "description": "SBCUYBI UBS Lux Strategy Fund - Yield USD is a MTF in the Bond subcategory. Its market is CCLX.",
+      "fallback": false
+    },
+    "66e6532f45a9486ce8dcfb5a3c5eec65db767c57334c56bd3ccd7ed618d71b2c": {
+      "description": "Allied Irish Banks is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Banks, and its recorded market is XDUB.",
+      "fallback": false
+    },
+    "99126a749ef5dc305ea74493224dd442c8171ebf22645add4f1f9c730877ee9c": {
+      "description": "MOTOR OIL REFINERIES SA is a Stock in the Large Cap subcategory. Its sector is Energy, its industry is Oil & Gas Refining & Marketing, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "5dd7e4440d721b76f645e818bbd431d4d02757535dcc716fd0e016f6e287212b": {
+      "description": "Amundi Funds - Global Equity Sustainable Income R2 EUR MTI (D) is a MTF in the Equity subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "51d6a5f7995dca2ae80f38642ebae60b6060790396b0e516cf5ef16511c4fa6e": {
+      "description": "EUROPEAN INVESTMENT BANK EUR 0,125 04/15/25 is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Banks, and its recorded market is XSTU.",
+      "fallback": false
+    },
+    "4fef7cfa585c73d70f9ef269625635f55c43fd1132e3c715ffecb127aa871602": {
+      "description": "Council of Europe Development Bank is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Banks, and its recorded market is XETR.",
+      "fallback": false
+    },
+    "fa05fa1a1bf6a0ef540d885daf6ab049193865d205653bdfc84a429c495708f0": {
+      "description": "ELLAKTOR VALUE PLC ELLAKT 6,375 12/15/24 is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Other Financial Institutions, and its recorded market is XCIE.",
+      "fallback": false
+    },
+    "67b73d2764b9566fa8b9a1ed255211cff061079cdb5c07dae69a638b2a89efd1": {
+      "description": "{\"category\": \"MTF\", \"industry\": \"unknown\", \"market\": \"XLON\", \"name\": \"PIMCO Short-Term High Yield Corporate Bond Index Source UCITS ETF Inc | STHY\", \"sector\": \"unknown\", \"subcategory\": \"Bond\"}",
+      "fallback": true
+    },
+    "18d6d9268ed331f5a43615a0a060aec2abd0f1cdbeb09df3da2a73e1bbc30839": {
+      "description": "Western Digital Corp is a Stock in the Technology sector, its industry is Computer Hardware, and its recorded market is XNYS.",
+      "fallback": false
+    },
+    "31cdd470a085ed1bb08b87eab6b9278e5324fe22ce5c2fc316388c2dda4b1c4c": {
+      "description": "The asset name is Lyxor Euro Stoxx 50 (DR) UCITS ETF Acc | MSE. The category is MTF. The subcategory is Equity. The market is ALXP.",
+      "fallback": false
+    },
+    "475f08863e0d9755716210f44e52468e5dd1c445f0c18756674d02c2963da82e": {
+      "description": "{\"category\": \"MTF\", \"industry\": \"unknown\", \"market\": \"AEDAK\", \"name\": \"DHLOS SYNTHESIS BEST FUND OF FUNDS ΜΕΤΟΧΙΚΟ\", \"sector\": \"unknown\", \"subcategory\": \"Money Market\"}",
+      "fallback": true
+    },
+    "1b72c1093ca6bdc7e6799997b8245ebc8f7336fc05300fbe3114a991640fdd67": {
+      "description": "European Investment Bank (EIB) is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Banks, and its recorded market is XBER.",
+      "fallback": false
+    },
+    "7dbdf8391c45fd69461fdcc639fcee69d6535580ad2dcab6b3167eefc982cc3f": {
+      "description": "{\"category\": \"Stock\", \"industry\": \"unknown\", \"market\": \"ENAX\", \"name\": \"DIVERSA COMMERCIAL IMPORTS TECH SERVICES S.A.\", \"sector\": \"unknown\", \"subcategory\": \"unknown\"}",
+      "fallback": true
+    },
+    "227af6bc446793953110812680705f1b098a7e64d930c17c3299773a4b2d0968": {
+      "description": "Apple is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is IT equipment, and its recorded market is XETR.",
+      "fallback": false
+    },
+    "378c7a1c5bd842e67ddae03ac1d061cfd3bc2cd4c816cf937e9c2499661e9f2d": {
+      "description": "The asset name is Micron Technology Inc. The category is Stock. The sector is Technology. The industry is Semiconductors. The market is XNYS.",
+      "fallback": false
+    },
+    "cdcdee0db396d656fd1b4702c9c465ef2018f8b62a78f4c3988dcaa0d50a9a68": {
+      "description": "WisdomTree Short USD Long EUR 3x Daily is a MTF in the Other subcategory. Its market is XLON.",
+      "fallback": false
+    },
+    "c8c337e74885873fc798248716f6ba71d8f0ddde43f01d34fa38a3c3a96044d6": {
+      "description": "iShares Core S&P 500 UCITS ETF USD (Acc) | CSSPX is a MTF in the Equity subcategory. Its market is XLON.",
+      "fallback": false
+    },
+    "87021564c40c40957fdc1a6a7e02ebce2ddead92cd5a8c2116e7d6107503645a": {
+      "description": "Allianz Global Investors Fund - Allianz Euro Bond AT EUR is a MTF in the Bond subcategory. Its market is CCLX.",
+      "fallback": false
+    },
+    "32e1630ef87aa03b972c92a537f9d151b85de2cc20a18f2c39b0d5a7e5a67f26": {
+      "description": "{\"category\": \"MTF\", \"industry\": \"unknown\", \"market\": \"XLUX\", \"name\": \"SISF-CARBON NEUT CRE-A EUR A\", \"sector\": \"unknown\", \"subcategory\": \"Money Market\"}",
+      "fallback": true
+    },
+    "69205b866147b470f16a1c8c3197c82cdca21ad7a6ea2f17cb12a706c6c15ce8": {
+      "description": "{\"category\": \"Stock\", \"industry\": \"unknown\", \"market\": \"XLON\", \"name\": \"iShares € High Yield Corp Bond UCITS ETF EUR (Dist) | IHYG\", \"sector\": \"EUR High Yield Bond\", \"subcategory\": \"unknown\"}",
+      "fallback": true
+    },
+    "72030b4e10086c8de965f10bdfe318e15a08df526f007f36adfb47d117880fdb": {
+      "description": "The asset name is KRETA FARM S.A. (CR). The category is Stock. The sector is Consumer Defensive. The industry is Packaged Foods. The market is XATH.",
+      "fallback": false
+    },
+    "e2abc3f87080d435ae1e7aa87c2625ac8d90ce9f672094f10f5caddc7337642c": {
+      "description": "UBS (Lux) Strategy Fund - Yield Sustainable (EUR) P-dist is a MTF in the Other subcategory. Its market is CCLX.",
+      "fallback": false
+    },
+    "16c3f7f2dac38ce7eb625a7365ef1f5e600b7707767ba2000bb77fb43a3ea676": {
+      "description": "Pemex is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Oil and Gas Extraction and Refining, and its recorded market is XETR.",
+      "fallback": false
+    },
+    "ce20fa2aeb214c406bc79c63f249310b011944b3658d0f9bc4f26607b5c860d7": {
+      "description": "Turkey is a Bond in the Government subcategory. Its sector is Sovereign, and its recorded market is XSTU.",
+      "fallback": false
+    },
+    "452631a4404f62d019a8a848bbf0feecabfc7997b7fd0f4e74abf718fb916dd1": {
+      "description": "PARVEST AQUA-CLASSIC is a MTF in the Equity subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "40b9f1a765cc1e91282f22edb78e63b4096cf59cc368eace3a963f2ae6ae257b": {
+      "description": "Invesco Funds SICAV - Invesco Asia Opportunities Equity Fund E Accumulation EUR is a MTF in the Equity subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "1394e4083b08ed1c4ec5783af34c50f6b23712428dcda31b2f8e41358d5aec2f": {
+      "description": "{\"category\": \"Stock\", \"industry\": \"unknown\", \"market\": \"XATH\", \"name\": \"ATHENA S.A. (CR)\", \"sector\": \"unknown\", \"subcategory\": \"unknown\"}",
+      "fallback": true
+    },
+    "09835be430dcd6f821dca2b10e5b123f9a8bb568817f1057020ebfc18989b0b7": {
+      "description": "McDonalds is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Restaurants and Bars, and its recorded market is XMOD.",
+      "fallback": false
+    },
+    "112972fd71668307607e03c23e7f6c6a1ab79f3f1be02bdc491c73f279ae4aeb": {
+      "description": "Variopartner SICAV - MIV Global Medtech Fund P2 EUR is a MTF in the Equity subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "2fb44bee1ce29ebb4084a4886b275f37a4f9d020ff6a3142d44c509cba4df1b6": {
+      "description": "Portugal is a Bond in the Government subcategory. Its sector is Sovereign, and its recorded market is PORT.",
+      "fallback": false
+    },
+    "a3525bd096b04692f7adbe787865091faf715b35e1c3d6aa6231edbee15008fb": {
+      "description": "Pictet-EUR Short Term Corporate Bonds HR USD is a MTF in the Bond subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "0e62505bc3027427a20053af43ac26ca0f359545f0758e55bd13d0ca48b08b44": {
+      "description": "HELLENIC REPUBLIC GGB 3,45 04/02/24 is a Bond in the Government subcategory. Its sector is Sovereign, and its recorded market is HDAT.",
+      "fallback": false
+    },
+    "566533f1d3db012e9df3a285e9ed6da4d9f5eb8c7e8abee865f2d09b8735fa6b": {
+      "description": "CORAL A.E. OIL AND CHEMICALS COMPANY is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Oil and Gas Extraction and Refining, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "81b61a0930e7a2de6471eae68261fb4cbc80d6311e6c2505c39a70962e0e3033": {
+      "description": "{\"category\": \"MTF\", \"industry\": \"unknown\", \"market\": \"XLUX\", \"name\": \"SISF-EURO CR CO-AEURD SF\", \"sector\": \"unknown\", \"subcategory\": \"Money Market\"}",
+      "fallback": true
+    },
+    "e5728cd00002680c39477e5650ff9793534846c0f6620b2afd06c42c57eae484": {
+      "description": "COSCO Shipping Holdings is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Marine Transportation, and its recorded market is XHKG.",
+      "fallback": false
+    },
+    "c33b039f942b32407ec2916095068ecff50b65b2d550879aaef2918a16ad7a88": {
+      "description": "The asset name is MOTODYNAMICS S.A. (CR). The category is Stock. The sector is Consumer Cyclical. The industry is Auto & Truck Dealerships. The market is XATH.",
+      "fallback": false
+    },
+    "766e8fcfea4c478e773650ded02728986e516053d699690c06e7fce1a48c2e62": {
+      "description": "GEN. COMMERCIAL AND IND. (CR) is a Stock in the Industrials sector, its industry is Industrial Distribution, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "31fd2e3306111ab23bc8888cd8e01ba6a71634bf490842acee65b1b189078ee2": {
+      "description": "iShares Edge MSCI World Value Factor UCITS ETF USD (Acc) | IWVL is a MTF in the Equity subcategory. Its market is XLON.",
+      "fallback": false
+    },
+    "8d1ebb87e533d84c11c79b9feef91e6e4b1d3e084cf96ff4ab26d2ce1a767e20": {
+      "description": "IDEAL HOLDINGS A.E. is a Stock in the Technology sector, its industry is Electronics & Computer Distribution, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "c9be42bfd56985aa2e2f571c731e4ac7c057cfbbb217dcc353b2521a0e30355b": {
+      "description": "UBS (Lux) Strategy Fund - Fixed Income Sustainable (USD) P-dist is a MTF in the Bond subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "fbd48092d64e16b3ab19cdd21fd3fc2ec858b38062f0b21d6945c37ce3e0c86d": {
+      "description": "The asset name is F.G. EUROPE S.A. (CR). The category is Stock. The market is XATH.",
+      "fallback": false
+    },
+    "2af576c151187f3a0415e2cf75233230dad1bad1026be4fd1d9719514a50fe1f": {
+      "description": "The asset name is VIDAVO S.A. The category is Stock. The sector is Healthcare. The industry is Health Information Services. The market is ENAX.",
+      "fallback": false
+    },
+    "b5829f0eeb818ef1dd652c4e454c7b629cb3730d36cebab763bab5b1b74f9024": {
+      "description": "Noble Corp is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Equipment and Services for Oil and Gas Extraction, and its recorded market is XNYS.",
+      "fallback": false
+    },
+    "f2c46c0573c7a97c9a4c9e2d9b4cec4b6da7714ef3176a6eda34290aeefb02f7": {
+      "description": "iShares STOXX Europe 600 UCITS ETF (DE) | EXSA is a MTF in the Equity subcategory. Its market is XETR.",
+      "fallback": false
+    },
+    "23d736d060bba6933ca0118ecdb615f8fe36769849380ed999bb2d5f7381c1bc": {
+      "description": "BNP Paribas Funds Equity Russia Opportunities Classic Capitalisation USD is a MTF in the Equity subcategory. Its market is CCLX.",
+      "fallback": false
+    },
+    "e7327e876da20be856ad052cc86156844f081c343b58c773a4253a8ea233d997": {
+      "description": "The asset name is Deutsche Telekom AG. The category is Stock. The sector is Communication Services. The industry is Telecom Services. The market is XETR.",
+      "fallback": false
+    },
+    "a74d2b35726be45f68551836140e93142cab4c23e71e048147752c88fef4dae9": {
+      "description": "BlackRock Global Funds - Emerging Markets Fund A2 is a MTF in the Equity subcategory. Its market is CCLX.",
+      "fallback": false
+    },
+    "713830a7a95f1a84d197910845c3a9c33e3887a87463e9ed84b24db9843e949d": {
+      "description": "France is a Bond in the Government subcategory. Its sector is Sovereign, and its recorded market is ALXP.",
+      "fallback": false
+    },
+    "83379d419cb9f5adb909cd351c8ac40dc7fd993cc9950cf84196d549e1bb4bb5": {
+      "description": "The asset name is NEXANS HELLAS S.A. (CR). The category is Stock. The market is XATH.",
+      "fallback": false
+    },
+    "9afe1378ad8fc3bebc93f45b72cbf2f30f8c2510a00fea1173df03e168b4816d": {
+      "description": "Microsoft is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is IT Services and Computer Programming, and its recorded market is XBER.",
+      "fallback": false
+    },
+    "0208110b868f26ea6add5af590c6910267cb7681972d1ba7a844929c7583377c": {
+      "description": "The asset name is Valeo SA. The category is Stock. The sector is Consumer Cyclical. The industry is Auto Parts. The market is XPAR.",
+      "fallback": false
+    },
+    "9e769e8fbbadbb5bb605b9528df823208b2f65d3a410107b713baec86bd84770": {
+      "description": "KARELIA TOBACCO COMPANY S.A. (C) is a Stock, its market is XATH.",
+      "fallback": false
+    },
+    "de79c73232f5c59a88eec116db4b51f75d7e76021f3a0d05e27c7e9bc35cb418": {
+      "description": "DOMIKI KRITIS S.A. (CR) is a Stock in the Industrials sector, its industry is Engineering & Construction, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "dddcf775d9866977015b1d7aa18c35222e8fff6d8787dd4b1b6f345ac4a0e3dc": {
+      "description": "iShares Diversified Commodity Swap UCITS ETF (DE) | EXXY is a MTF in the Other subcategory. Its market is XETR.",
+      "fallback": false
+    },
+    "ee80a8c6b515369822532e1bebb46cd1433cd42a435cdbd25262e615dc0522e4": {
+      "description": "{\"category\": \"MTF\", \"industry\": \"unknown\", \"market\": \"CCLX\", \"name\": \"BNP Paribas Funds USD Money Market Classic C\", \"sector\": \"unknown\", \"subcategory\": \"Money Market\"}",
+      "fallback": true
+    },
+    "ab4c8accd2d243575ed24107d729b95dd0620533661567dc5e92572b5e71b7ed": {
+      "description": "TECHNICAL OLYMPIC S.A. (CR) is a Stock in the Industrials sector, its industry is Engineering & Construction, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "3b1d50fc80f35c02a572610276dee4483e45a06582e4d4d2ddac9f640c6779cf": {
+      "description": "BlackRock Global Funds - World Healthscience Fund A2 (EUR) is a MTF in the Equity subcategory. Its market is CCLX.",
+      "fallback": false
+    },
+    "0ee9c3a047ac72dd0ee19334b6c87cf8ac913d39ed3c0e7be903078243534e3d": {
+      "description": "VelocitySharesTM 3x Long Natural Gas ETNs linked to the S&P GSCI Natural Gas Index ER is a MTF in the Other subcategory. Its market is XNYS.",
+      "fallback": false
+    },
+    "6970b0cc2805ee69cff8a20175e5761f6197a7075da707c95f1853b84807ae2e": {
+      "description": "BlackRock Global Funds - Euro Corporate Bond Fund A2 is a MTF in the Bond subcategory. Its market is CCLX.",
+      "fallback": false
+    },
+    "a750bd278ff8d22fb099801b60074f39ac0e803518c2ddb2ebc94c8085d15648": {
+      "description": "Piraeus Bank is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Banks, and its recorded market is XLUX.",
+      "fallback": false
+    },
+    "0d9faacbfb2d4d44370ad70345afb79a68e959433cd131a5343c6b546432d68c": {
+      "description": "iShares STOXX Europe 600 Technology UCITS ETF (DE) | EXV3 is a MTF in the Equity subcategory. Its market is XETR.",
+      "fallback": false
+    },
+    "0351779f536bdfcd41b2b124dfb68cc1aafa1dfbc7960418876d3bbc84fce9c5": {
+      "description": "BlackRock Global Funds - Global Government Bond Fund A3 EUR Hedged is a MTF in the Bond subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "0421409f75d60a976aade64c308286554e689695f5db06c1c51c00f558d58c00": {
+      "description": "SPACE HELLAS S.A. (CR) is a Stock in the Technology sector, its industry is Software - Application, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "ece4e0e82840df5c9f5c337941186cb56ebf6cd150d95b528d4591283c335bda": {
+      "description": "Xtrackers MSCI World Utilities UCITS ETF 1C | XDWU is a MTF in the Equity subcategory. Its market is XETR.",
+      "fallback": false
+    },
+    "bfb64684a8f507720ad1f11de6311156538d7da18dda1e1997c3206738dbb8d1": {
+      "description": "DIAGNOSTICANDTHERAPEUTIC CENTER OF ATHENS YGEIA (C is a Stock, its market is XATH.",
+      "fallback": false
+    },
+    "20858edba3901dade0271b73ee9df5a49c81c9e66532acf2159432e3c5634b59": {
+      "description": "IBRD is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Banks, and its recorded market is XETR.",
+      "fallback": false
+    },
+    "a2a8c3ba562f5e223bacf6cbe4bdad05adc1dd39e63726c2563f1268ef19dc60": {
+      "description": "Schroder International Selection Fund Global Credit Income A Accumulation EUR Hedged is a MTF in the Bond subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "73abdb19354b4156fb1b256375fcddc8eb07cf2e82d7c79896137f6f107e95ee": {
+      "description": "{\"category\": \"Stock\", \"industry\": \"Steel\", \"market\": \"XATH\", \"name\": \"MEVACO S.A. (CR)\", \"sector\": \"Basic Materials\", \"subcategory\": \"unknown\"}",
+      "fallback": true
+    },
+    "5e81fe239537f08995710963b494eafa52c9b3a848cee649546cecc6d37942e8": {
+      "description": "ILYDA S.A. (CR) is a Stock in the Technology sector, its industry is Software - Application, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "12c76c2982c1d6470cc8816d08347c440d32e3a8d6095e9bd301158259f6de12": {
+      "description": "BNP Paribas Funds Target Risk BalancedClassicD is a MTF in the Other subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "34dd493d25c2d24bd8d079e386e81651de1ba09f3463de30237cf6033443b01c": {
+      "description": "BlackRock Global Funds - Global Multi-Asset Income Fund A6 USD is a MTF in the Other subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "7b41c22e95aa74dcf33bf636b9720f56517cde99b0de952e276efbcf3bd65a72": {
+      "description": "BNP PARIBAS FUNDS US VALUE MULTI FACTOR(PARVEST EQ is a MTF in the Equity subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "ced7375f915617119b71b9494ebc73d67ad81fdc17e65f7bda6745a02e24fdfb": {
+      "description": "iShares Edge MSCI Europe Multifactor UCITS ETF EUR (Acc) | IBC0 is a MTF in the Equity subcategory. Its market is XLON.",
+      "fallback": false
+    },
+    "da4c01f639050c594c3816ef4e7ca7dec33a7214826d8da969d98eb9e7e67ac3": {
+      "description": "NBG INTL-DYNAM ASSET ALLOC-A is a MTF in the Balanced subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "04d297b3b7ce8ac1ef811dc102b767e27f9086ea6ad4ade97b9b0b81930eb268": {
+      "description": "DHLOS SMALL CAP is a MTF in the Equity subcategory. Its market is AEDAK.",
+      "fallback": false
+    },
+    "fc5578154f6d0bfc742a329520d5bc64649b88de138d334a49fa9a9a3811e035": {
+      "description": "CENTRIC MULTIMEDIA S.A. (CR) is a Stock in the Financial Services sector, its industry is Asset Management, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "c2480eeefdb9679ec5bdf7f6fc7568de2926ed969eccf01312bb1d62a96efb6b": {
+      "description": "BlackRock Global Funds - Fixed Income Global Opportunities Fund A4 EUR Hedged is a MTF in the Bond subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "82b3ffe63676621ac99173f34cf37913f9c64b850dd7acf54655979531747cd6": {
+      "description": "BGF World Technology Fund A2 EUR is a MTF in the Equity subcategory. Its market is CCLX.",
+      "fallback": false
+    },
+    "8171de845960b4dee9c7d2e3b696ab0511454ee5e0da0f83d5c39fed08fbcaa8": {
+      "description": "{\"category\": \"MTF\", \"industry\": \"unknown\", \"market\": \"XLUX\", \"name\": \"NBG INT - EUROPEAN ALLSTARS-A\", \"sector\": \"unknown\", \"subcategory\": \"Money Market\"}",
+      "fallback": true
+    },
+    "2200548b2d90d6691bc325bf1c9ea3387cb2d03cd8a8029d22a9c11ff6af7c98": {
+      "description": "DHLOS MIKTO AMOIVAIO KEFALAIO is a MTF in the Balanced subcategory. Its market is AEDAK.",
+      "fallback": false
+    },
+    "ed7be1495c9b2389c12888723df7bdebdceb1430de0b6917bcdb7c103fc0fa5d": {
+      "description": "The asset name is INTERWOOD XYLEMPORIA S.A. (PR). The category is Stock. The sector is Basic Materials. The industry is Lumber & Wood Production. The market is XATH.",
+      "fallback": false
+    },
+    "0d4be72f51270e94cb46ce1ad4bccde8a790aa1b6bdcd390a1b2c38397890a98": {
+      "description": "Ericsson is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Telecommunication Equipment, and its recorded market is XBER.",
+      "fallback": false
+    },
+    "ce0b6af935f11721a156fafc9a9c74059986d13d59a2a836ada90073253c789a": {
+      "description": "PHOENIX VEGA MEZZ PLC (CR) is a Stock in the Financial Services sector, its industry is Asset Management, and its recorded market is ENAX.",
+      "fallback": false
+    },
+    "cd169ff528ebf084d12073b73b4806d6146f3f4fec3ab91b883cf641ce75994b": {
+      "description": "MOTOR OIL HELLAS CORINTH REFINERIES SA is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Oil and Gas Extraction and Refining, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "54c94e7b527659a5865e47d1fb0260e73569b74e33b112324482a97c4b00173e": {
+      "description": "The asset name is FOLLIE FOLLIE GROUP (CR). The category is Stock. The sector is Consumer Cyclical. The industry is Luxury Goods. The market is XATH.",
+      "fallback": false
+    },
+    "8dc21948704467ed991414c02abd2e691baeb8514bc42fb4c99e596921e3577e": {
+      "description": "Johnson&Johnson is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Pharmaceutical Preparation and Biotechnology, and its recorded market is XNYS.",
+      "fallback": false
+    },
+    "b82d6f8e8b9ae7a6b92102660b4f44e4da3791304ae2858d15a0030886c1f389": {
+      "description": "Eurobank (LF) Reserve Fund is a MTF in the Bond subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "f39ec85e55044106071146e49dbbb265fe4348f3e2060708d142dfab58f41e52": {
+      "description": "HSBC USA is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Banks, and its recorded market is XNYS.",
+      "fallback": false
+    },
+    "825abd411fb7bfbb6563d791bec22b1a7464b80101710d1875903ee51d5ba75e": {
+      "description": "iShares MSCI World ESG Screened UCITS ETF USD (Acc) | SAWD is a MTF in the Equity subcategory. Its market is XLON.",
+      "fallback": false
+    },
+    "30d67eb5f0408002837f3db8c9f3eccc0fe023748ebf48c3c49ef8c184a4bddc": {
+      "description": "Apple is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is IT equipment, and its recorded market is XNYS.",
+      "fallback": false
+    },
+    "b655e6a17652615e88cd3c73ffec21dd165b3c4bb2b0ebb248ae7968145e9c8f": {
+      "description": "The asset name is ΝΤΡΟΥΚΦΑΡΜΠΕΝ ΕΛΛΑΣ Α.Ε.-ΚΟ. The category is Stock. The market is XATH.",
+      "fallback": false
+    },
+    "d26d17e6931d7334b6740c4eb8788336403b73151579f06a76c9e63dd8659b7a": {
+      "description": "DHLOS PET OTE is a MTF in the Balanced subcategory. Its market is AEDAK.",
+      "fallback": false
+    },
+    "fe4687293656eaf6df606a64b5a478652ba96c17489ad80cc26cb826805c6e07": {
+      "description": "The asset name is KIRIACOULIS SHIPPING S.A. (CR). The category is Stock. The sector is Consumer Cyclical. The industry is Leisure. The market is XATH.",
+      "fallback": false
+    },
+    "7bf4a5a178a4c2d1b077a316909a58f6893c2dabf67d303787ff4f24107c7412": {
+      "description": "BlackRock Global Funds - Global Equity Income Fund A5G EUR Hedged is a MTF in the Equity subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "20224c9a7fd0b0c2bb29158b3ace99cdf876e78efd7c0c18a878eaec151c0a56": {
+      "description": "The asset name is PIPEWORKS L. GIRAKIAN PROFIL S.A. The category is Stock. The market is XATH.",
+      "fallback": false
+    },
+    "cf6b2c235cf61df6affa61a553b9a6ea247495429204dcd1fd5240a4717a8f55": {
+      "description": "BlackRock Global Funds - Euro Bond Fund A3 is a MTF in the Bond subcategory. Its market is CCLX.",
+      "fallback": false
+    },
+    "43d71fac2c801f246beced9d86deaab48d09063ec71a8595c13ee6c3f5d23df3": {
+      "description": "European Investment Bank (EIB) is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Banks, and its recorded market is CCLX.",
+      "fallback": false
+    },
+    "c37ace007ef792505f51012f20b3d5ec6bf455412a4d8deb35bd29bbb86b16ba": {
+      "description": "Citigroup is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Banks, and its recorded market is XNYS.",
+      "fallback": false
+    },
+    "1deec54ee49056290c5561c0b5e08705085894452885947735916163c95d025f": {
+      "description": "National Bank of Greece is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Banks, and its recorded market is XLUX.",
+      "fallback": false
+    },
+    "08652bbc11d37aad53a11a337f5acc001f7f44d1f742f5bca803bdae56ef47a4": {
+      "description": "iShares MSCI World SRI UCITS ETF EUR (Acc) | SUSW is a MTF in the Equity subcategory. Its market is XLON.",
+      "fallback": false
+    },
+    "655cac59bf539c8a46b9fa971209a03b35fa06d9c7b15488aa8723d52b38ec20": {
+      "description": "JPMorgan Funds - Global Natural Resources Fund A (acc) - EUR is a MTF in the Equity subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "810f745ee1bdf0d218455f05829153d3136c41c57f2d37ab242a0defd6a9efb0": {
+      "description": "The asset name is TRASTOR REAL ESTATE INVESTMENT COMPANY (CR). The category is Stock. The sector is Real Estate. The industry is REIT - Diversified. The market is XATH.",
+      "fallback": false
+    },
+    "1c028e71340fb6d3e68b4a10b84f3751c12848755e4471076430ad68adc7522c": {
+      "description": "HSBC Global Investment Funds - Indian Equity EC is a MTF in the Equity subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "9e0c09a9d13d38d6c3ad78dcfcb402c85de4799b2109181a9478a1cd8ef0c5da": {
+      "description": "Argentina is a Bond in the Government subcategory. Its sector is Sovereign, and its recorded market is XETR.",
+      "fallback": false
+    },
+    "f95343010cc9487770607e7ec57aff46a6c82fbb7336d03a7b68470a234f4ed7": {
+      "description": "The asset name is Sanofi SA. The category is Stock. The sector is Healthcare. The industry is Drug Manufacturers - General. The market is XPAR.",
+      "fallback": false
+    },
+    "6ddf1b4aea9db9a1449813df7ba566d0deed0e08b35aabaf81a37ab5ac392545": {
+      "description": "The asset name is MINERVA KNITWEAR (CB). The category is Stock. The sector is Consumer Cyclical. The industry is Textile Manufacturing. The market is XATH.",
+      "fallback": false
+    },
+    "58283e28b63d69388307bbb86a0935f7a9a69064b2a68ca7564a9c493fff95e6": {
+      "description": "Amundi Funds - European Equity Sustainable Income A2 EUR SATI D is a MTF in the Equity subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "8109977a6d28117019ff6f15f94a2fbeaa0ac247209f54b0d2ebdbfdbe1b60d3": {
+      "description": "Frigoglass is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Miscellaneous Machinery and Industrial Equipment, and its recorded market is XLUX.",
+      "fallback": false
+    },
+    "35dfeb4ccb9b1926b00246d9553e045117df8c8b9375c817e7cf0176c5d133db": {
+      "description": "{\"category\": \"MTF\", \"industry\": \"unknown\", \"market\": \"XNMS\", \"name\": \"unknown\", \"sector\": \"unknown\", \"subcategory\": \"Other\"}",
+      "fallback": true
+    },
+    "e61d8c93f8cebbe3f6df92bf09404279ccd16f636ba2fd876298ce72548de26e": {
+      "description": "Volkswagen Financial Services AG is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Microfinance, and its recorded market is XETR.",
+      "fallback": false
+    },
+    "3c305f55b88f516414070a9a12360e9d4939bb8b1563c8ea366575de04e8e901": {
+      "description": "Virgin Galactic Holdings Inc is a Stock in the Industrials sector, its industry is Aerospace & Defense, and its recorded market is XNYS.",
+      "fallback": false
+    },
+    "8fccd8d27746b78b85aec356ff8808443f8c781860b82dd86fdec1f8fcf8cef7": {
+      "description": "Invesco Euro Corporate Hybrid Bond UCITS ETF Inc | EHBD is a MTF in the Bond subcategory. Its market is MTAA.",
+      "fallback": false
+    },
+    "0cb1923bd0632ed188b4416125f9967b4eebd976faacd9824e81da90a37418e1": {
+      "description": "The Black Sea Trade and Development Bank is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Banks, and its recorded market is XDUB.",
+      "fallback": false
+    },
+    "248ade1faf5262223c84dc4e92e2456fdb9351d4fc935e625055f89c451ae253": {
+      "description": "DHLOS EISODHMATOS OMOLOGIAKO ESOTERIKOY is a MTF in the Bond subcategory. Its market is AEDAK.",
+      "fallback": false
+    },
+    "676601204222fc6660abaa3b4a1134fde9ac1cde6cb65560fee28dc433d2622f": {
+      "description": "KORDELLOS CH. BROS S.A.(CR) is a Stock in the Basic Materials sector, its industry is Steel, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "b4068529b6e04289366c77b61e6ef98f60812e7d6e245f4aebac6c427c469366": {
+      "description": "Schroder International Selection Fund EURO Equity A Distribution EUR AV is a MTF in the Equity subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "4b277b6d3f06c1477a228bc988227e9db7ba52e5ee3de07ce05eb3435f1cead5": {
+      "description": "GGB 1,875 02/04/35 HellenicRep.Gov.Bond is a Bond in the Government subcategory. Its sector is Sovereign, and its recorded market is HDAT.",
+      "fallback": false
+    },
+    "e6cc481ec0eb208a431afc8707b3565196bd15e66a856a613c71221880a3873f": {
+      "description": "The asset name is ELVIEMEK LAND DEVELOMPENT-LOGISTICS PARKS-ENERGY-R. The category is Stock. The sector is Real Estate. The industry is Real Estate Services. The market is XATH.",
+      "fallback": false
+    },
+    "5d213767c6d6fe2df2fa37c6986d13bea53f799a4c015759525596cb0c9b47e4": {
+      "description": "iShares Edge MSCI World Quality Factor UCITS ETF USD (Acc) | IWQU is a MTF in the Equity subcategory. Its market is XLON.",
+      "fallback": false
+    },
+    "b0b7456b1f0569112af071d597f3a4779f65a20615471b1f9a229e3af5195d90": {
+      "description": "DELOS FIXED INCOME PLUS - BOND FUND is a MTF in the Structured subcategory. Its market is AEDAK.",
+      "fallback": false
+    },
+    "2f782253046a462924ed32ffe9c26ade776d22668a8faa249f0a8582e48a21d5": {
+      "description": "Ireland is a Bond in the Government subcategory. Its sector is Sovereign, and its recorded market is XDUB.",
+      "fallback": false
+    },
+    "adc78c83b4884f0e9ab39dbe82c552582570d3632c1131bc60721e39f5b4bb0c": {
+      "description": "INFORM P. LYKOS HOLDINGS S.A. is a Stock in the Industrials sector, its industry is Specialty Business Services, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "e163494eab795f57f68a5a7bff180b2bb27a2b8461352e97425ff628a6948a8d": {
+      "description": "iShares € Govt Bond 1-3yr UCITS ETF EUR (Dist) | IBGS is a MTF in the Bond subcategory. Its market is XETR.",
+      "fallback": false
+    },
+    "b8671a320606bdb026fd3f4def01827f94dd66fe807039ac1bfbd5cccca86a8e": {
+      "description": "EUROBANK ERGASIAS SERVICES AND HOLDINGS S.A. is a Stock in the Large Cap subcategory. Its sector is Financial Services, its industry is Banks - Regional, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "54f61dac91264296c8aaef865c5052c58bf7c152c80c9216943aae13919a55aa": {
+      "description": "AT&T Inc is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Communication Services, and its recorded market is OOTC.",
+      "fallback": false
+    },
+    "8c7084b70fd077b1f31e287b5f0ddd8ef34d23591f82b40d890721a38a545962": {
+      "description": "Norway is a Bond in the Government subcategory. Its sector is Sovereign, and its recorded market is XOSL.",
+      "fallback": false
+    },
+    "341999ea50bca320d560c65b07698ba544edb5710242aa93961112ce0908f769": {
+      "description": "Italy is a Bond in the Government subcategory. Its sector is Sovereign, and its recorded market is MTAA.",
+      "fallback": false
+    },
+    "6eb4a4fb08c6d47512ae7fc6e373317eeab1c82b8a9a88cee20f199d88df3d38": {
+      "description": "BNP Paribas Funds EURO Short Term Bond Opportunities Classic Capitalisation is a MTF in the Bond subcategory. Its market is CCLX.",
+      "fallback": false
+    },
+    "dec7642ca157e7cddfab318a2989482388392195a266196200b858c11debef03": {
+      "description": "DHLOS BLUE CHIPS is a MTF in the Equity subcategory. Its market is AEDAK.",
+      "fallback": false
+    },
+    "d14de3f3787238601b01bdf9201a0b9cbd3293707b427edce2ba3af2e9654dfa": {
+      "description": "Bausch Health Companies is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Pharmaceutical Preparation and Biotechnology, and its recorded market is XBER.",
+      "fallback": false
+    },
+    "5e244256ddb4afee2080fd2fdb95f3cf2d81644e6d44653dfa98f956697243af": {
+      "description": "Schroder International Selection Fund Global Credit Income A Accumulation USD is a MTF in the Bond subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "a4864d34d1076d2df3addad49b793d119e52b58f650e8bdf03fb0cc2d5b84a43": {
+      "description": "Pictet - Robotics HR EUR is a MTF in the Equity subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "c3b14182069f7fc5f4f846faf8b0c885e851a991fd34ef184bf829719eb2faec": {
+      "description": "Logismos INFORMATION SYSTEMS S.A. (CR) is a Stock in the Technology sector, its industry is Software - Application, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "7ebfaafa0351dbad93733f3bd01d4cbf02ee5f8bff2354645177d2233e02d42f": {
+      "description": "{\"category\": \"MTF\", \"industry\": \"unknown\", \"market\": \"XLUX\", \"name\": \"NBG International Funds FCP/Money Market Sub Fund Class A\", \"sector\": \"unknown\", \"subcategory\": \"Money Market\"}",
+      "fallback": true
+    },
+    "05abea5b09656d031c7c8fdfebb5513f5e27fe10383e20dd689c757bc82c546e": {
+      "description": "The asset name is Renault SA. The category is Stock. The sector is Consumer Cyclical. The industry is Auto Manufacturers. The market is ALXP.",
+      "fallback": false
+    },
+    "af7ce859e52def774ec1bd6c24aaad127dcf9da60bc5ec80b3d673a64bf31fe0": {
+      "description": "iShares Global Clean Energy UCITS ETF USD (Dist) | INRG is a MTF in the Equity subcategory. Its market is XLON.",
+      "fallback": false
+    },
+    "e3c38da27d007623399da174e9fd7d07d75c095734a1d5a280d161fb90d43483": {
+      "description": "PERFORMANCE TECHN/GIES Α.Ε.-ΚΟ is a Stock in the Technology sector, its industry is Information Technology Services, and its recorded market is ENAX.",
+      "fallback": false
+    },
+    "342cd5617961422d9ece1d1e9d3a51822b171258c50c98b1acc052288e12c5fd": {
+      "description": "iShares Core € Corp Bond UCITS ETF EUR (Dist) | IEAC is a MTF in the Bond subcategory. Its market is XLON.",
+      "fallback": false
+    },
+    "01e685a27fa5d3f586e2cc6ab23fefabf38e3565670d557f8fc5f641c3cd7489": {
+      "description": "Enel is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Power, and its recorded market is XETR.",
+      "fallback": false
+    },
+    "ee5fa3adbab6bd29fe62a57fa14247f9a0b3e302059176dfd06a89905a96b504": {
+      "description": "BlackRock Global Funds - Euro Corporate Bond Fund A3 EUR is a MTF in the Bond subcategory. Its market is CCLX.",
+      "fallback": false
+    },
+    "e0f38fd4c071b2dcda7a0e3b5a03abba45b2048e9cd00d0c5753e10ad4cd1afe": {
+      "description": "The asset name is CVS Health Corp. The category is Stock. The sector is Healthcare. The industry is Healthcare Plans. The market is XNYS.",
+      "fallback": false
+    },
+    "f4d23efa1d314bbb79cf65ad4bb5dd830c5c35f9f5a72b8589d03277db9c7aae": {
+      "description": "Schroder International Selection Fund Asian Dividend Maximiser A Accumulation EUR is a MTF in the Equity subcategory. Its market is CCLX.",
+      "fallback": false
+    },
+    "6941e2478130f8cf68e917b25b21a75523298dfe4ce8859a55ef62244d6762dd": {
+      "description": "The asset name is ΜΙΝΩΙΚΕΣ ΓΡΑΜΜΕΣ-ΚΟ. The category is Stock. The market is XATH.",
+      "fallback": false
+    },
+    "359d170464a5bb7493affec4123b76148ce9b5b9a9e0f0772099594e3932ed9e": {
+      "description": "The asset name is P.G NIKAS S.A. The category is Stock. The market is XATH.",
+      "fallback": false
+    },
+    "3cf4db018136a93526010446bf2ed5b21edbf068e58e1a1ee7e5fdaedf98bf10": {
+      "description": "AngloGold Ashanti Holdings is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Precious Metal Mining, and its recorded market is XNYS.",
+      "fallback": false
+    },
+    "e5d0081a242899a2feaeb2f9df65aa13eed5e67cd3337b5e89facc38e2f6cc91": {
+      "description": "VIOHALCO SA (el-GR) is a Stock in the Large Cap subcategory. Its market is XATH.",
+      "fallback": false
+    },
+    "cd019d1ae1fca56ca9569e4f2c5e49f5aa9b7a618631f026b4044a98daf9fb37": {
+      "description": "The asset name is iShares China CNY Bond UCITS ETF USD Acc | CYBA. The category is MTF. The subcategory is Bond. The market is XAMS.",
+      "fallback": false
+    },
+    "d3342553c42b8101dd7f617cdd85a61755dc78380a381b30b522adfc42c3ffd6": {
+      "description": "The asset name is N. LEVEDERIS S.A. (PB). The category is Stock. The market is XATH.",
+      "fallback": false
+    },
+    "6fb561ba122fa38add0e6c836ca5d469fe9d75cff5a91c6d453d74b55bca3b21": {
+      "description": "The asset name is ELASTRON S.A. (CR). The category is Stock. The sector is Basic Materials. The industry is Steel. The market is XATH.",
+      "fallback": false
+    },
+    "c91e3742ad775204ace1cc0c8e5c5f62cb0b647ff6e53a799cd606bcf625abb9": {
+      "description": "THE HOUSE OF AGRICULTURE SPIROU S.A. (CR) is a Stock in the Basic Materials sector, its industry is Agricultural Inputs, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "c57e2f401972c2be550efc5996f4d69006051e0ace052d9885e715445f79ad75": {
+      "description": "{\"category\": \"Stock\", \"industry\": \"Consumer Electronics\", \"market\": \"XNGS\", \"name\": \"Apple Inc\", \"sector\": \"Technology\", \"subcategory\": \"unknown\"}",
+      "fallback": true
+    },
+    "3a124e0ae6249f105ea9213aad08878285866cc375b23164286c07f4410a683c": {
+      "description": "BNP PARIBAS-SUS ENH BD 12M -CL A is a MTF in the Structured subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "a08d24a433eb0551da59b783d986b27874564a9f69d1df967dffadcb5ba6f54f": {
+      "description": "The asset name is Bayer AG. The category is Stock. The sector is Healthcare. The industry is Drug Manufacturers - General. The market is XETR.",
+      "fallback": false
+    },
+    "71133245cc3d73d84ec5a8870d55bfaeac23c81c67a7e5bba7c141d268439cf3": {
+      "description": "Westpac Banking is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Banks, and its recorded market is XASX.",
+      "fallback": false
+    },
+    "fd5d39a653ae5ade89961c69733c13af3d06e9c82bfaab685a23a676950363b1": {
+      "description": "BlackRock Global Funds - Global Government Bond Fund A3 USD is a MTF in the Bond subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "8447c6b7514b62b27fe8fed0639e3ac123c9f7f9ad61a357fde3be95b6cc5b75": {
+      "description": "The asset name is PREMIA PROPERTIES. The category is Stock. The sector is Real Estate. The industry is Real Estate - Development. The market is XATH.",
+      "fallback": false
+    },
+    "6bd672ed39a7cfc0613f475f88ef8bc32babaa6d8a363745c645a5a289cc71e5": {
+      "description": "Hewlett Packard Enterprise is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is IT equipment, and its recorded market is XNYS.",
+      "fallback": false
+    },
+    "42769e676f9271605702e458a18edeafe077f01e0ee80d48d9777bf018d8757c": {
+      "description": "Transnet is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Railroad Transportation, and its recorded market is XLON.",
+      "fallback": false
+    },
+    "8a4477f8a77bc3346792d21eb305078c7f59d424ee2dbe308a9c11c211d6612f": {
+      "description": "The asset name is YALCO - CONSTANTINOU S.A. (CB). The category is Stock. The market is XATH.",
+      "fallback": false
+    },
+    "8f0f68c407e1dfd4ba40cf6444ced044c9c1a1242f340d5bffc972dfe3f37b9c": {
+      "description": "OPAP SA is a Stock in the Large Cap subcategory. Its sector is Consumer Cyclical, its industry is Gambling, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "b444cce926bae2bb797b6e579e632f65354979f441f80f6457a36886783111db": {
+      "description": "European Investment Bank (EIB) is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Banks, and its recorded market is XSTU.",
+      "fallback": false
+    },
+    "2951ce473be9d378ad55c308fc7565aeec17693f4454dd448d1deed33e410800": {
+      "description": "Schroder International Selection Fund Global Inflation Linked Bond A Distribution EUR QV is a MTF in the Bond subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "5e87664a1900a79800d87617b426d177d2f5450e402177e3b32dc19cb7dfe226": {
+      "description": "HELLENIC EXCHANGES-ATHENS STOCK EXCHANGE S.A is a Stock in the Large Cap subcategory. Its sector is Financial Services, its industry is Financial Data & Stock Exchanges, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "a3ec1f0f6687c989239d7a71bccdecef8430bb4f1e29ab976c3e12a47bc6daab": {
+      "description": "PPC SA is a Stock in the Large Cap subcategory. Its sector is Utilities, its industry is Utilities - Renewable, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "c55700b3c3fd2dfc7751fcbafed9749668ea652f1534e4707dc06c74b466ea41": {
+      "description": "European Stability Mechanism 0.1 31/07/2023 is a Bond in the Government subcategory. Its market is XETR.",
+      "fallback": false
+    },
+    "00dc6e51412b735e1e54b3cc5b2df329cc0a7910b99865b651894b919b0e3c11": {
+      "description": "Sani/Ikos Financial Holdings 1 is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Hotels and Lodging, and its recorded market is XCIE.",
+      "fallback": false
+    },
+    "cdce1c4397066bbacddc100a62c9d48ab4894d053ad2914e35f444d4bdf6bc78": {
+      "description": "The asset name is BRIQ PROPERTIES REIC (CR). The category is Stock. The sector is Real Estate. The industry is REIT - Office. The market is XATH.",
+      "fallback": false
+    },
+    "5f1870c7d14b1cb436ac0d05e54500466557c5e09d999d4715021c72f71c7838": {
+      "description": "The asset name is JD.com Inc. The category is Stock. The market is XNYS.",
+      "fallback": false
+    },
+    "6e1e05a0aa97a4de14bc7590974db9851db4a7039668e583506fa29ebba4a194": {
+      "description": "The asset name is SPDR® ICE BofA 0-5 Year EM USD Government Bond UCITS ETF | EMH5. The category is MTF. The subcategory is Bond. The market is XLON.",
+      "fallback": false
+    },
+    "d8a079f352ba546611993b04d7bf7ae598356e1375e738d663452a6434216eac": {
+      "description": "HSBC Global Investment Funds - Euro Reserve Ac is a MTF in the Bond subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "05712bbabd345cb63852ad22730862acc9f88a6175175b003e42f7c4c4d71efd": {
+      "description": "HSBC Portfolios - World Selection 2 ACHEUR is a MTF in the Other subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "3d0371a1c69db58579f62718eca02356e24c54328389da4038f597f518bc8357": {
+      "description": "Avis Budget Car Rental is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Leasing and Rental, and its recorded market is XBER.",
+      "fallback": false
+    },
+    "afaa1d17221125e3fddd1f57a42da1d292a4a70affb747f4451096648d7a3729": {
+      "description": "The asset name is Basf SE. The category is Stock. The sector is Basic Materials. The industry is Chemicals. The market is XETR.",
+      "fallback": false
+    },
+    "95b97039553b50f3d13135ec0ecd44b40f1d8188971e6961a68890ec76b6aa24": {
+      "description": "Xtrackers MSCI EM Latin America ESG Swap UCITS ETF 1C | XMLA is a MTF in the Equity subcategory. Its market is XETR.",
+      "fallback": false
+    },
+    "f9b5c040b0e075b796fecd050617770ce6b45f040805fd768cef03c9bf94392e": {
+      "description": "Banco Santander SA is a Stock in the Financial Services sector, its industry is Banks - Diversified, and its recorded market is XBAR.",
+      "fallback": false
+    },
+    "611c49fb6c8f5b34613ff50a03b5631dc164391ee9c3c5fe156d115028a69cfd": {
+      "description": "HELLENIC TELECOM ORGANIZATION SA is a Stock in the Large Cap subcategory. Its sector is Communication Services, its industry is Telecom Services, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "07a4b9845bbba745ac76e11d3fdfabc614f697b345bd2e5038bc64274f7a849e": {
+      "description": "INTRAKAT SOCIETE ANONYME TECHNICAL AND ENERGY PROJECTS is a Stock in the Industrials sector, its industry is Engineering & Construction, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "2cc331ff1c4e232453a1d699f0885e11202d5819dbf32dad4556f7d570333867": {
+      "description": "The asset name is CAIRO MEZZ PLC. The category is Stock. The sector is Financial Services. The industry is Capital Markets. The market is ENAX.",
+      "fallback": false
+    },
+    "16e1881ff32b9ed006cb01a03738f668562c7085ee3363dd383bae2f17c8d91f": {
+      "description": "{\"category\": \"Bond\", \"industry\": \"IT Services and Computer Programming\", \"market\": \"ENAX\", \"name\": \"MLS MULTIMEDIA S.A. MLSB3 4.30 25/07/24\", \"sector\": \"Corporate\", \"subcategory\": \"Corporate\"}",
+      "fallback": true
+    },
+    "2a55bc705ac86169d400edc7f9f7a4b36170a52ee2812ab042a15743f4377bca": {
+      "description": "The asset name is European Financial Stablity 0.125% 17/10/2023. The category is Bond. The subcategory is Government. The market is XLUX.",
+      "fallback": false
+    },
+    "a1335baa3a5353a442fd087ab9b4426dd9f8241ace63155985bd0a7c427bb540": {
+      "description": "The asset name is Anheuser-Busch InBev SA/NV. The category is Stock. The sector is Consumer Defensive. The industry is Beverages - Brewers. The market is ALXB.",
+      "fallback": false
+    },
+    "6674a1f68973065409d6549f192c1bd64082652d7598cd5d8186e26aa3c4f3a0": {
+      "description": "{\"category\": \"Stock\", \"industry\": \"unknown\", \"market\": \"XATH\", \"name\": \"BYTE COMPUTER S.A. (CR)\", \"sector\": \"unknown\", \"subcategory\": \"unknown\"}",
+      "fallback": true
+    },
+    "19f337ac1f2040429a734aeace95ecf570dfcef21df4356e05dcf9c62f57fc0e": {
+      "description": "Allianz Global Investors Fund - Allianz Income and Growth AM USD is a MTF in the Other subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "3e3ae5a789079cba909cf246ea610ac97a69f77fc516effb39d98011f9b44c00": {
+      "description": "Exxon Mobil Corp is a Stock in the Energy sector, its industry is Oil & Gas Integrated, and its recorded market is XNYS.",
+      "fallback": false
+    },
+    "3091a98b3dae40706c24b50028f9d4eae82a136fbd505fde371c74ee5181aac1": {
+      "description": "Danone is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Food and Beverage Production, and its recorded market is XETR.",
+      "fallback": false
+    },
+    "5f0296de344ea4dfcd2ee4e94a816e81e749df7d1d8981ccc697e5d40645009e": {
+      "description": "The asset name is PAPOUTSANIS S.A. (CR). The category is Stock. The sector is Consumer Defensive. The industry is Household & Personal Products. The market is XATH.",
+      "fallback": false
+    },
+    "44a5655c417f994d2a6ff036c826036aeaf5f57d66d669d6d2a982235dbb6f50": {
+      "description": "BNP Paribas Funds Global Convertible Classic Capitalisation is a MTF in the Other subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "393ad26259f102a5bc4f33e1d636edeb32fb7f7dd204cf34049d6413a5fc241f": {
+      "description": "General Electric Co is a Stock in the Industrials sector, its industry is Specialty Industrial Machinery, and its recorded market is XNYS.",
+      "fallback": false
+    },
+    "307d9f6ba36761b8f59811ef54b9695c82afb715e4b09dd3d1ef2ef2ff61b6dd": {
+      "description": "iShares S&P 500 EUR Hedged UCITS ETF (Acc) | IUSE is a MTF in the Equity subcategory. Its market is XLON.",
+      "fallback": false
+    },
+    "f25ce83c150ffcdbc6ec8e85ba7563a6590d115804ae5f70eac35e99d0f7016e": {
+      "description": "GEK TERNA HOLDING, REAL ESTATE, CONSTRUCTION S.A. is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Miscellaneous Construction, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "87b9c3d7b23dc08e4761b059b63c592e3fe274f6e4150c29b2936c4a0ebae632": {
+      "description": "iShares STOXX Europe 50 UCITS ETF (DE) | EXW3 is a MTF in the Equity subcategory. Its market is XETR.",
+      "fallback": false
+    },
+    "151206aadae7708bbf83673152dbb7b972bc41281ca1b77668d7beb331fafbd3": {
+      "description": "iShares € Corp Bond 1-5yr UCITS ETF EUR (Dist) | IE15 is a MTF in the Bond subcategory. Its market is XETR.",
+      "fallback": false
+    },
+    "f484d70956e43dac0e2e1f7b8e9664f91212bc3a99a30a73ec26a36f540d5649": {
+      "description": "iShares J.P. Morgan $ EM Bond UCITS ETF EUR Hedged (Acc) | 3SUD is a MTF in the Bond subcategory. Its market is XETR.",
+      "fallback": false
+    },
+    "a98eeae99c1da970475ea44b1383a7e5524ace120c4e8df8f9b3e4e260e3bbae": {
+      "description": "Allianz SE is a Stock in the Financial Services sector, its industry is Insurance - Diversified, and its recorded market is XETR.",
+      "fallback": false
+    },
+    "b8fb41732f3b3e5e5678d84065f7e96449a58dfbcc1c51db66246e9504e0d496": {
+      "description": "BlackRock Global Funds - Global Government Bond Fund A2 USD is a MTF in the Bond subcategory. Its market is CCLX.",
+      "fallback": false
+    },
+    "f8448c3605f1f4353b5d3b20bfd1e650fb4835eec2e89679821514e2c0352457": {
+      "description": "BlackRock Global Funds - Sustainable World Bond Fund A2 USD is a MTF in the Bond subcategory. Its market is CCLX.",
+      "fallback": false
+    },
+    "65850f63c09a3de7a40de2b2e1cdb686bbd421e2ad8f3484167a920404974d30": {
+      "description": "Schroder International Selection Fund EURO Corporate Bond A Accumulation EUR is a MTF in the Bond subcategory. Its market is CCLX.",
+      "fallback": false
+    },
+    "5903571172c56f933c857dbbef0ffcbfc60fe178a058e9b0a8f78b00eeb76b43": {
+      "description": "The asset name is REDS S.A. (CR). The category is Stock. The sector is Real Estate. The industry is Real Estate - Diversified. The market is XATH.",
+      "fallback": false
+    },
+    "32d015247ea4cd58f767785274739e2c52a3c8d2b55d70e3c052546d97a597e0": {
+      "description": "PRODEA R.E.I.C. S.A. is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Real Estate Investment and Services, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "c6c4876560ed65a80cd9e0ce8d156ea9698af8935a2be6c9c4d3d18280ca32de": {
+      "description": "The asset name is STELIOS KANAKIS SA (CR). The category is Stock. The market is XATH.",
+      "fallback": false
+    },
+    "a8c4f28161e463a9739501ee13b50ed993e633e2b9442b778c4cb0f885e43df9": {
+      "description": "{\"category\": \"Bond\", \"industry\": \"Chemical and Petrochemical Industry\", \"market\": \"XNYS\", \"name\": \"Monsanto\", \"sector\": \"Corporate\", \"subcategory\": \"Corporate\"}",
+      "fallback": true
+    },
+    "ed5ffa5d325cfd4420223b3077ffa9fbcbe459f36a0df5463fd2c25342422bab": {
+      "description": "FT - FRANKL EUR H/Y - A USD CAP is a MTF in the Equity subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "84a82163ba191fe10bb2295ab47cb2799b6e0611c9589f0f96a348f465651acf": {
+      "description": "The asset name is KRI- KRI MILK INDUSTRY S.A. (CR). The category is Stock. The sector is Consumer Defensive. The industry is Packaged Foods. The market is XATH.",
+      "fallback": false
+    },
+    "a0e8b165c6e0e0309b9440a4c4e0f6d7c1c9fa6039175ac9fba378ae678c1e0a": {
+      "description": "Schroder International Selection Fund Global Dividend Maximiser A1 Distribution USD Q is a MTF in the Equity subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "857d25f45bab2f5ec26a729c10a7b61399c3df6040ca5e770c6be1599ff91aaa": {
+      "description": "The asset name is LVMH Moet Hennessy Louis Vuitton SE. The category is Stock. The sector is Consumer Cyclical. The industry is Luxury Goods. The market is ALXP.",
+      "fallback": false
+    },
+    "e94ae5846d2531bc6b2335ae123118e907571426366f7678a62f98733644e4f5": {
+      "description": "The asset name is BIOKARPET S.A. IND. AND COMM.ENT.(CR). The category is Stock. The sector is Consumer Cyclical. The industry is Textile Manufacturing. The market is XATH.",
+      "fallback": false
+    },
+    "6c6c78552d5a3589b200cc274059cc2188b9cf2982594b422621b0cc2676a8bf": {
+      "description": "Abbott Laboratories is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Pharmaceutical Preparation and Biotechnology, and its recorded market is XNYS.",
+      "fallback": false
+    },
+    "5df20face15a4441f4334cbdcbca08641b2accf00892a1c5b96100af10ee1cdc": {
+      "description": "T-Mobile USA is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Communication Services, and its recorded market is XNYS.",
+      "fallback": false
+    },
+    "f784d4f704ccce000a2e01e6875c24bcfc3bb8448a6f1e2055ffa1aaf7c23a7b": {
+      "description": "The asset name is ELTECH ANEMOS S.A. The category is Stock. The market is XATH.",
+      "fallback": false
+    },
+    "4be48c74efc473f72eaf42f17ee2dd3ef3e985e9948e3277511991233b4e7182": {
+      "description": "iShares $ High Yield Corp Bond UCITS ETF EUR Hedged (Dist) | IHYE is a MTF in the Bond subcategory. Its market is XETR.",
+      "fallback": false
+    },
+    "802bdd820bba39c9b04caf93a1454e7b31429cdf5d6b1eeaa85a8f6fc0513942": {
+      "description": "Vinci SA is a Stock in the Industrials sector, its industry is Engineering & Construction, and its recorded market is XPAR.",
+      "fallback": false
+    },
+    "ffa2c03740858fabacbd06fa373b43b71ea583a44f0ccbd32344c3009dfa882e": {
+      "description": "GEK TERNA HOLDING, REAL ESTATE, CONSTRUCTION (CR) is a Stock in the Large Cap subcategory. Its sector is Industrials, its industry is Engineering & Construction, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "2bfc0cbefb0820361b3b744a5ce6ac9ef9d8ed27021477193e5395430c669714": {
+      "description": "Templeton Asian Growth Fund A(acc)EUR-H1 is a MTF in the Equity subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "1493918ca9c5f18e7baa9543832ef2c8c6823587ab58587092ee738522b5fd3e": {
+      "description": "UBS Lux Equity SICAV Emerging Markets High Dividend EUR Hedged P-acc is a MTF in the Equity subcategory. Its market is CCLX.",
+      "fallback": false
+    },
+    "35a5ffd0a97ec1d67be0f4b84a23d796a7e0796cf5716eda9bbec593ec2d7e7a": {
+      "description": "Exxon Mobil is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Oil and Gas Extraction and Refining, and its recorded market is XNYS.",
+      "fallback": false
+    },
+    "599ca7657137455784b878ed0a2979d16716a3932c00dbdbd546452d469efb84": {
+      "description": "BNPICMC BNP Paribas InstiCash EUR is a MTF in the Bond subcategory. Its market is CCLX.",
+      "fallback": false
+    },
+    "02db6e11922776ca01254ceb09b9dce99a714bc56995e71860827cd5ea88bb06": {
+      "description": "Anek Lines S.A. (PR, issue '90) is a Stock in the Industrials sector, its industry is Marine Shipping, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "cbc78b6d983eaa1b2c1976010ff60aea03efa9218d2c6a9176e9483962f709d7": {
+      "description": "EUROPEAN INVESTEMENT BANK 0,25 10/15/20 is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Banks, and its recorded market is XSTU.",
+      "fallback": false
+    },
+    "ec8daa527bc7f9c70e7b109436ddcc3bf26a63e8f34714255cdb6f679489c8a8": {
+      "description": "PROFILE SYSTEMS AND SOFTWARE S.A. (CR) is a Stock in the Technology sector, its industry is Software - Application, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "6a1064d51db871d9d2a6dafeb0a542ef621dcadbf1501b61825c940f14948309": {
+      "description": "Goldman Sachs is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Banks, and its recorded market is XLUX.",
+      "fallback": false
+    },
+    "58c5d47c6cb4f0a19d58c44fe53ec8397cd3a36ba2eb3017aa93e75f96d1903f": {
+      "description": "Intralot SA is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Gambling business, and its recorded market is XLUX.",
+      "fallback": false
+    },
+    "50bdc8803c518341c37d81ecee373384b3e2aa0b2598f442d338686dd81c48b1": {
+      "description": "EUROXX SECURITIES SA is a Stock in the Financial Services sector, its industry is Financial Data & Stock Exchanges, and its recorded market is ENAX.",
+      "fallback": false
+    },
+    "99f6d71e9e03daaf70d6d2a5c575dac17cc2772ad18aefa8a644cdc7cdf6fbb5": {
+      "description": "iShares STOXX Europe 600 Automobiles & Parts UCITS ETF (DE) | EXV5 is a MTF in the Equity subcategory. Its market is XETR.",
+      "fallback": false
+    },
+    "2ffaa2630bb3a8bb2974ced1cab75ace004ea3cc64fc7f2e9aa4106db4f55963": {
+      "description": "AEGEAN AIRLINES S.A. is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Air Transportation, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "ad0ce1373f95453dc632ab643fa47000610f87ffee5c90d0152442b244ae442d": {
+      "description": "BlackRock Global Funds - Global Corporate Bond Fund A5 USD is a MTF in the Bond subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "5a1f58f2f92a002c3fc37c36e55834370a5752a56fe472be4a54ed3790b579c5": {
+      "description": "HSBC Global Investment Funds - Euro Credit Bond EC is a MTF in the Bond subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "3a060e5f439b57ba9f0c9263b0876a62d80a051477d46001c0d5afbceb673848": {
+      "description": "Glencore International AG is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Wholesale Trade, and its recorded market is XMUN.",
+      "fallback": false
+    },
+    "54c4c2d04df2580dfc05d6c61bbcd16a31ae2d8785f1a55b50b1c9fd8afcac31": {
+      "description": "L&G Cyber Security UCITS ETF is a MTF in the Other subcategory. Its market is XETR.",
+      "fallback": false
+    },
+    "f79d7267baba608016ecaf273ba80d7cbe7d9040a1d4522f7cc126be6f67cbb9": {
+      "description": "The asset name is PLAISIO COMPUTERS S.A. (CR). The category is Stock. The sector is Technology. The industry is Computer Hardware. The market is XATH.",
+      "fallback": false
+    },
+    "51c8286b9a594f9086a5985b4a4c2f55a1cd53e95b2ce7e8324f998755c8c7a6": {
+      "description": "Pictet-EUR Short Term High Yield HR USD is a MTF in the Bond subcategory. Its market is CCLX.",
+      "fallback": false
+    },
+    "493abc2e4036434e5e867c97eae79a3b675a30308cab89313bbe6363750f4ea1": {
+      "description": "UniCredit SpA is a Stock in the Financial Services sector, its industry is Banks - Regional, and its recorded market is MTAA.",
+      "fallback": false
+    },
+    "19dcf1272ef8610d5a3ee596914ece71f666f3c6918698b3cf6f85679201d544": {
+      "description": "The asset name is DROMEAS S.A. (CR). The category is Stock. The sector is Consumer Cyclical. The industry is Furnishings, Fixtures & Appliances. The market is XATH.",
+      "fallback": false
+    },
+    "06ea36dc8b636b8e3457a4a4c35552766d59bd714c190332b61606c8c393f8b5": {
+      "description": "BNP Paribas Funds Enhanced Bd 6M Classic Capitalisation is a MTF in the Bond subcategory. Its market is CCLX.",
+      "fallback": false
+    },
+    "319eff1a65ee81868fbf22e61974d6c4bab9664a8aa468108444fb3a40aaec91": {
+      "description": "The asset name is AEOLIAN INVESTMENT FUND S.A. (CR). The category is Stock. The market is XATH.",
+      "fallback": false
+    },
+    "ce3573fb7bea99f502b537f2f63c044077b5072736b55ca208fb434d8780af9e": {
+      "description": "The asset name is MARFIN INVESTEMENT GROUP S.A. The category is Stock. The sector is Consumer Defensive. The industry is Packaged Foods. The market is XATH.",
+      "fallback": false
+    },
+    "87f32b01c60fe47b42c7e71c18d6205d9025259382c437460aefc98554d4dd33": {
+      "description": "UBS (Lux) Strategy Fund - Balanced Sustainable (EUR) P-acc is a MTF in the Other subcategory. Its market is CCLX.",
+      "fallback": false
+    },
+    "a9b90b771b06add4ee739e857dffae60f86644ed7fc19fd16a2cc8a13f34d4e8": {
+      "description": "Pictet-Global Megatrend Selection R EUR is a MTF in the Equity subcategory. Its market is CCLX.",
+      "fallback": false
+    },
+    "201ec5d037b6c199217a4dfec52f50cdae553c5353505bcb3bbd6ed00984a966": {
+      "description": "The asset name is KARAMOLEGOS BAKERY INDUSTRY S.A. (CR). The category is Stock. The sector is Consumer Defensive. The industry is Grocery Stores. The market is XATH.",
+      "fallback": false
+    },
+    "129cc1e62e0bfe14e3aec80d397bd1cf42778046e5f2bce5c4056618ff227549": {
+      "description": "ATHENS WATER SUPPLY AND SEWERAGE S.A. is a Stock in the Large Cap subcategory. Its sector is Utilities, its industry is Utilities - Regulated Water, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "2677c9fcdb29100eea94fb9a1cdb97e734f1e8d92fc03b58ff92781062472193": {
+      "description": "The asset name is ELVE S.A. The category is Stock. The sector is Consumer Cyclical. The industry is Apparel Manufacturing. The market is XATH.",
+      "fallback": false
+    },
+    "f0b2a9db23f544cbfb61c024cbccfea36df6b4b22648b4488322181a6f68e1f3": {
+      "description": "TERNA ENERGY FINANCE S.A. is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Power, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "11128de3e9e249d3c5f065be92182aeb7712a7fe460a2b695753a6ec8403a339": {
+      "description": "AUTOHELLAS SA is a Stock in the Industrials sector, its industry is Rental & Leasing Services, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "9b70106224a4b997165202920cca39040d9fa8ba6c66fbb2d1211bea37f9e5cd": {
+      "description": "Amundi Index Solutions - Amundi Floating Rate USD Corporate ESG - UCITS ETF DR - USD (C) | AFLT is a MTF in the Bond subcategory. Its market is XPAR.",
+      "fallback": false
+    },
+    "732613211d7ca248df7815f9a0e50cf36a505d33abb9e958c31d4684e298d541": {
+      "description": "HSBC Portfolios - World Selection 2 AC is a MTF in the Other subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "c440edb31f790c7b89ca4db5239183a4779aedfcc212d1dd19590bb16820ec6d": {
+      "description": "Invesco QQQ Trust Series 1 is a MTF in the Equity subcategory. Its market is XNYS.",
+      "fallback": false
+    },
+    "029343700baba1da589b0a6b092b874f8a23b69c6b474f1016c3d56872e4b05a": {
+      "description": "The asset name is Nokia Oyj. The category is Stock. The sector is Technology. The industry is Communication Equipment. The market is XHEL.",
+      "fallback": false
+    },
+    "0c110a88c368a7462ad7fe11cb4e7b94b70a8ba84e956b191a162b5bf33a2da6": {
+      "description": "BNP Paribas Funds Equity Russia Opportunities Classic Capitalisation EUR is a MTF in the Equity subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "7f688a76a178653b7f09a42e8a102fb1d6cce00b53f808692d8210b1e1f0b802": {
+      "description": "The asset name is I. KLOUKINAS - I. LAPPAS S.A. CON. AND CO.COMP(CR). The category is Stock. The sector is Consumer Cyclical. The industry is Apparel Retail. The market is XATH.",
+      "fallback": false
+    },
+    "25ad1ad7205765c490bd23054715c9468618d981ddd43d24ee7083d65d7c7db7": {
+      "description": "{\"category\": \"Bond\", \"industry\": \"Banks\", \"market\": \"XBER\", \"name\": \"EUROPEAN INVESTMENT BANK EIB 1,875 02/10/25\", \"sector\": \"Corporate\", \"subcategory\": \"Corporate\"}",
+      "fallback": true
+    },
+    "c4a430a50fe392822ec34f75786dee2c470587926bb6eef994a6d50557ca973e": {
+      "description": "SPDR® Bloomberg 1-5 Year Gilt UCITS ETF | GLTS is a MTF in the Bond subcategory. Its market is XETR.",
+      "fallback": false
+    },
+    "76be37dbfb93256b8888ff4829871b801a821a5208600bfe52df644200dcc94a": {
+      "description": "DIONIC S.A. (CR) is a Stock in the Industrials sector, its industry is Industrial Distribution, and its recorded market is XATH.",
+      "fallback": false
+    },
+    "52887d62043f0bc47fc573c41174d90a1dcf79d4d4e555257c3dbebcd4042839": {
+      "description": "DELOS GREEK GROW-DOMEST BOND is a MTF in the Bond subcategory. Its market is AEDAK.",
+      "fallback": false
+    },
+    "1b1a46582ab76013a642b616616d46a6b979bf0d9094172cf9fe0082c2a187dc": {
+      "description": "The asset name is The Walt Disney Co. The category is Stock. The sector is Communication Services. The industry is Entertainment. The market is XNYS.",
+      "fallback": false
+    },
+    "7656e098ef3fd549e44ca629d080c23cf96f9ce57a316c3e72fdd1212ebfa051": {
+      "description": "The asset name is Moderna Inc. The category is Stock. The sector is Healthcare. The industry is Biotechnology. The market is XNGS.",
+      "fallback": false
+    },
+    "ffe03b6dc1d27e15ba328bd14f9936cf49a2a1552a84a58dbb9c8c1050e4e494": {
+      "description": "BNP Paribas Funds Russia Equity Classic Capitalisation is a MTF in the Equity subcategory. Its market is CCLX.",
+      "fallback": false
+    },
+    "e6bcde350821528649a65afeec39b1c46b3f0181af3c7fff19a46059db25a116": {
+      "description": "HELLENIC PETROLEUM FINANCE PLC ELPEGA 2 10/04/24 is a Bond in the Corporate subcategory. Its sector is Corporate, its industry is Oil and Gas Extraction and Refining, and its recorded market is XLUX.",
+      "fallback": false
+    },
+    "89595a86f05b64148ee9ae44a5b6caef003aba3261de91799b20f452ae6185fb": {
+      "description": "Schroder International Selection Fund Swiss Equity A Accumulation CHF is a MTF in the Equity subcategory. Its market is XLUX.",
+      "fallback": false
+    },
+    "de8e9a0a61df11b3f832bad67b972ac6515ad0c1fb6ac2bf05a5cfe27f6967cc": {
+      "description": "BNP Paribas Funds Euro Bond Classic Capitalisation is a MTF in the Bond subcategory. Its market is XLUX.",
+      "fallback": false
+    }
+  }
+}

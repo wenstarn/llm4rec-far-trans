@@ -1,0 +1,16 @@
+table,field,known_rows,present,missing_fraction,unique_present
+asset_information,ISIN,767,767,0.0,767
+asset_information,assetName,767,744,0.02998696219035202,676
+asset_information,assetShortName,767,767,0.0,754
+asset_information,assetCategory,767,767,0.0,3
+asset_information,assetSubCategory,767,514,0.32985658409387225,10
+asset_information,marketID,767,767,0.0,37
+asset_information,sector,767,401,0.4771838331160365,15
+asset_information,industry,767,356,0.5358539765319427,115
+asset_information,timestamp,767,767,0.0,181
+customer_information,customerID,23571,23571,0.0,23571
+customer_information,customerType,23571,23571,0.0,5
+customer_information,riskLevel,23571,23273,0.012642654108862585,8
+customer_information,investmentCapacity,23571,23272,0.012685079122650714,8
+customer_information,lastQuestionnaireDate,23571,23571,0.0,1517
+customer_information,timestamp,23571,23571,0.0,769

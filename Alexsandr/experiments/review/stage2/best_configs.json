@@ -1,0 +1,114 @@
+{
+  "configs": {
+    "E07": {
+      "id": "E07",
+      "kind": "count",
+      "factors": 32,
+      "regularization": 1,
+      "alpha": 10,
+      "iterations": 30
+    },
+    "E08": {
+      "id": "E08",
+      "kind": "time",
+      "factors": 32,
+      "regularization": 1,
+      "alpha": 10,
+      "iterations": 30,
+      "tau": 14
+    },
+    "E09": {
+      "id": "E09",
+      "kind": "binary",
+      "shrinkage": 50,
+      "neighbors": 10,
+      "aggregation": "max",
+      "min_support": 1
+    },
+    "E10a": {
+      "id": "E10a",
+      "kind": "time",
+      "shrinkage": 50,
+      "neighbors": 10,
+      "aggregation": "sum",
+      "min_support": 1,
+      "profile_kind": "binary",
+      "tau": 60
+    },
+    "E10b": {
+      "id": "E10b",
+      "kind": "binary",
+      "shrinkage": 50,
+      "neighbors": 10,
+      "aggregation": "sum",
+      "min_support": 1,
+      "profile_kind": "time",
+      "tau": 180
+    },
+    "E10c": {
+      "id": "E10c",
+      "kind": "time",
+      "shrinkage": 50,
+      "neighbors": 10,
+      "aggregation": "sum",
+      "min_support": 1,
+      "profile_kind": "time",
+      "tau": 90
+    },
+    "E11": {
+      "id": "E11",
+      "kind": "binary",
+      "rule": "confidence",
+      "m": 5,
+      "min_support": 3,
+      "aggregation": "max",
+      "profile_kind": "binary"
+    },
+    "E12": {
+      "id": "E12",
+      "kind": "binary",
+      "gap": 90,
+      "transition_tau": 90,
+      "m": 20,
+      "self_links": true,
+      "profile": "decay"
+    },
+    "E13": {
+      "id": "E13",
+      "kind": "log",
+      "regularization": 50
+    }
+  },
+  "picks": {
+    "standalone": {
+      "id": "E12",
+      "kind": "binary",
+      "gap": 90,
+      "transition_tau": 90,
+      "m": 20,
+      "self_links": true,
+      "profile": "decay"
+    },
+    "new_truth": {
+      "id": "E10c",
+      "kind": "time",
+      "shrinkage": 50,
+      "neighbors": 10,
+      "aggregation": "sum",
+      "min_support": 1,
+      "profile_kind": "time",
+      "tau": 30
+    },
+    "additional_coverage": {
+      "id": "E11",
+      "kind": "binary",
+      "rule": "shrunk_lift",
+      "m": 5,
+      "min_support": 1,
+      "aggregation": "sum",
+      "profile_kind": "binary"
+    }
+  },
+  "protocol_hash": "554c8c85a83d1a3fb1f3273c9fa6062dcfa328f75ed8a45609e13122b035621f",
+  "dataset_version": "8dbf3304253524f1e3f00dae01abf093456297fa5d1d4ffc63a91ab2c662ab3b"
+}

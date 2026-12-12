@@ -1,0 +1,32 @@
+{
+  "embedding": {
+    "repo": "Qwen/Qwen3-Embedding-0.6B",
+    "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+    "size_gb": 1.21,
+    "dimension": 1024,
+    "precision_cuda": "float16",
+    "precision_cpu": "float32",
+    "pooling": "last nonpadding token",
+    "normalization": "L2 float32",
+    "padding_side": "left",
+    "max_length": 8192,
+    "instruction": null,
+    "quantization": null,
+    "batch_size": 8
+  },
+  "generator": {
+    "repo": "Qwen/Qwen3-1.7B",
+    "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+    "size_gb": 4.07,
+    "precision_cuda": "bfloat16",
+    "precision_cpu": "float32",
+    "thinking": false,
+    "do_sample": false,
+    "padding_side": "left",
+    "quantization": null,
+    "max_length": 8192,
+    "max_new_tokens": 64,
+    "replication_max_new_tokens": 160,
+    "batch_size": 8
+  }
+}

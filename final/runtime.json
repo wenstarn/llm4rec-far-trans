@@ -1,0 +1,54 @@
+{
+  "data_preparation_seconds": 84.54397990000507,
+  "qwen_rewrite_wall_seconds_in_preparation": 30.63355329999831,
+  "training_seconds": 4.017223099999683,
+  "catboost_training_seconds_this_run": 0.0,
+  "collaborative_fit_seconds": {
+    "E07": 0.5296431000024313,
+    "E08": 0.5189214999991236,
+    "E09": 0.028122200001234887,
+    "E10": 0.022698199998558266,
+    "E11": 0.017973300000448944,
+    "E12": 1.2751559000025736,
+    "E12_time": 1.5524123000031977,
+    "E13": 0.0654367999995884
+  },
+  "recommendation_generation_seconds": {
+    "E29-generated-tfidf": 1.2799057999982324,
+    "E29-original-tfidf": 1.2893659000001207
+  },
+  "final_end_to_end_seconds": 90.03953040000124,
+  "qwen_cache": {
+    "requested": 785,
+    "unique": 719,
+    "hits": 703,
+    "inferred": 16,
+    "seconds": 12.962400799999159,
+    "oom_retries": 0,
+    "final_batch_size": 8,
+    "namespace": "2129ed6f16d7a5b53e87add683c9add42cc8bff87a7ce89f0b4d95849f468294",
+    "copied_development_cache_entries": 703,
+    "invalid_outputs": 231,
+    "fallback_cases": 52,
+    "fallback_assets": 73,
+    "model_load": {
+      "snapshot_seconds": 0.0002700000004551839,
+      "load_seconds": 6.061701999999059,
+      "peak_cuda_bytes": 3810525184
+    }
+  },
+  "invalid_rankings": 0,
+  "ranking_fallbacks": 0,
+  "evaluator_seconds": {
+    "E29-generated-tfidf": 4.188154199997371,
+    "E29-original-tfidf": 4.175707999998849
+  },
+  "hardware": {
+    "platform": "Windows-10-10.0.26300-SP0",
+    "cpu": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+    "logical_cpu_count": 32,
+    "gpu": "NVIDIA GeForce RTX 4080 Laptop GPU",
+    "qwen_device": "cuda",
+    "catboost_device": "cpu"
+  }
+}

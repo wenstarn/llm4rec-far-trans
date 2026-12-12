@@ -1,0 +1,35 @@
+{
+  "main_protocol": "dev_vladislav_2000",
+  "cutoff": "2021-06-01",
+  "horizon_days": 30,
+  "protocols": {
+    "dev_starter_100": {
+      "size": 100,
+      "source": "shared/far-trans/starter.py default CLI",
+      "starter_protocol_hash": "50efd4aeb415ba6f0c66dd0793a7c2033cdc32a42b86b58eebbca3e81eaf3417"
+    },
+    "dev_ivan_500": {
+      "size": 500,
+      "source": "Ivan/session3/run.py load_bundle; results/failure_analysis.json",
+      "users_sha256": "ec454c5459f8ef526652178408d26793671a1e55da0f8b393e1edcc4e0c80f2c",
+      "candidate_pools_sha256": "068d9c60e6ccaa65f37f266ba5a6f2cc68bac69a65820effb39caccd3dc92e57"
+    },
+    "dev_vladislav_2000": {
+      "size": 2000,
+      "source": "Vladislav/session3/run_experiments.py Evaluation.load and protocol_for; session3 transcript",
+      "starter_protocol_hash": "3340b8ae5c87987afba9adaa93902159d7c7106734ed1ac9dd78e32995a4470c"
+    }
+  },
+  "future_slices": {
+    "horizon_days": 30,
+    "coverage_policy": "history < cutoff; labels [cutoff, end); warm SHA-256 seed 42; eligibility recomputed as of cutoff; all warm users for training",
+    "train": [
+      {"cutoff": "2020-12-01", "end_exclusive": "2020-12-31"},
+      {"cutoff": "2021-01-01", "end_exclusive": "2021-01-31"},
+      {"cutoff": "2021-02-01", "end_exclusive": "2021-03-03"},
+      {"cutoff": "2021-03-05", "end_exclusive": "2021-04-04"}
+    ],
+    "validation": {"cutoff": "2021-04-30", "end_exclusive": "2021-05-30"},
+    "development_holdout": {"cutoff": "2021-08-01", "end_exclusive": "2021-08-31", "size": 2000}
+  }
+}

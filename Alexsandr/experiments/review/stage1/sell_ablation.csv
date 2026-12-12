@@ -1,0 +1,10 @@
+axis,group,users,active,delta_vs_alpha_zero
+unique_buys,1–3,1378,55,-0.0003881148719690796
+unique_buys,4–10,477,98,0.002133668103924735
+unique_buys,>10,145,81,-0.009703890789295433
+sell_history,without_sell,829,26,0.0
+sell_history,with_sell,1171,208,-0.0007891774316388818
+sell_by_length,short_without_sell,777,18,0.0
+sell_by_length,short_with_sell,601,37,-0.0008898873437161258
+sell_by_length,long_without_sell,52,8,0.0
+sell_by_length,long_with_sell,570,171,-0.0006829903138170859

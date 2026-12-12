@@ -1,0 +1,14 @@
+{
+  "repo": "Qwen/Qwen3-Embedding-4B",
+  "revision": "5cf2132abc99cad020ac570b19d031efec650f2b",
+  "size_gb": 8.06,
+  "dimension": 2560,
+  "precision_cuda": "float16",
+  "padding_side": "left",
+  "max_length": 8192,
+  "pooling": "last nonpadding token",
+  "normalization": "L2 float32",
+  "quantization": null,
+  "instruction": null,
+  "batch_size": 4
+}

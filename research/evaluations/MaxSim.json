@@ -1,0 +1,15 @@
+{
+  "method": "MaxSim",
+  "protocol_sha256": "6bd2b7ef52c4e213f82537c73247e8d920ffcaa8430bff7153015ec23ea764a9",
+  "predictions_sha256": "9054d9de6e28d14976402258afc237b6dcc27e77a45365eef327ccc4e410d86c",
+  "excluded_rows": {
+    "reconstructed_initial_position_rows": 38019
+  },
+  "metrics": {
+    "users": 433,
+    "nonempty_truth_users": 433,
+    "empty_truth_users": 0,
+    "ndcg_at_10": 0.22901503701262987,
+    "ndcg_at_10_nonempty": 0.22901503701262987
+  }
+}

@@ -1,0 +1,9 @@
+file,bytes,format,rows,exact_duplicates,rows_beyond_first_on_key,key,lines
+asset_information.csv,83851,CSV,836.0,0.0,3.0,ISIN + timestamp,
+close_prices.csv,22668996,CSV,703303.0,0.0,0.0,ISIN + timestamp,
+customer_information.csv,2408798,CSV,32468.0,0.0,0.0,customerID + timestamp,
+limit_prices.csv,56622,CSV,807.0,0.0,0.0,ISIN,
+markets.csv,11771,CSV,38.0,0.0,0.0,marketID,
+questionnaires.csv,7216,text,,,,,177.0
+README.txt,7135,text,,,,,162.0
+transactions.csv,35651778,CSV,388048.0,0.0,28920.0,transactionID,

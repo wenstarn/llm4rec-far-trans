@@ -1,0 +1,350 @@
+{
+  "stage": "6.5.6",
+  "frozen_utc": "2026-12-12T00:11:52.134049+00:00",
+  "context": "Ретроспективный план до вычислений 6.5.6. Официальные оценки и анализ 6.5.5 уже известны. Независимой пререгистрации нет. Исторический вопрос №1 о замене текстов E29 выделен заранее, остальные сравнения поисковые. Финальный метод E29-generated-tfidf зафиксирован.",
+  "stage655_manifest_sha256": "284b0acd77c4476a5de9c39aaa8857d8ca9ed925616e6ac8eff6ece28d10042b",
+  "comparisons": [
+    {
+      "id": 1,
+      "A": "E29-generated-tfidf",
+      "B": "E29-original-tfidf",
+      "stage655_row": 1,
+      "sign": 1,
+      "focus": true,
+      "role": "historical"
+    },
+    {
+      "id": 2,
+      "A": "E29-generated-tfidf",
+      "B": "latest_buy",
+      "stage655_row": 27,
+      "sign": 1,
+      "focus": true,
+      "role": "exploratory"
+    },
+    {
+      "id": 3,
+      "A": "E29-original-tfidf",
+      "B": "latest_buy",
+      "stage655_row": null,
+      "sign": null,
+      "focus": true,
+      "role": "exploratory"
+    },
+    {
+      "id": 4,
+      "A": "E24-coarse-0",
+      "B": "E24-without-context",
+      "stage655_row": 2,
+      "sign": 1,
+      "focus": true,
+      "role": "exploratory"
+    },
+    {
+      "id": 5,
+      "A": "E30-fixed-no-content",
+      "B": "E30-fixed",
+      "stage655_row": 3,
+      "sign": 1,
+      "focus": true,
+      "role": "exploratory"
+    },
+    {
+      "id": 6,
+      "A": "one_hot",
+      "B": "qwen3",
+      "stage655_row": 7,
+      "sign": 1,
+      "focus": true,
+      "role": "exploratory"
+    },
+    {
+      "id": 7,
+      "A": "MaxSim",
+      "B": "MeanSim",
+      "stage655_row": 8,
+      "sign": 1,
+      "focus": true,
+      "role": "exploratory"
+    },
+    {
+      "id": 8,
+      "A": "MeanSim",
+      "B": "ivan_cbf_control",
+      "stage655_row": 9,
+      "sign": 1,
+      "focus": true,
+      "role": "exploratory"
+    },
+    {
+      "id": 9,
+      "A": "MaxSim",
+      "B": "ivan_cbf_control",
+      "stage655_row": 10,
+      "sign": 1,
+      "focus": true,
+      "role": "exploratory"
+    },
+    {
+      "id": 10,
+      "A": "llmrec_encoder",
+      "B": "original_text_cbf",
+      "stage655_row": 26,
+      "sign": 1,
+      "focus": true,
+      "role": "exploratory"
+    },
+    {
+      "id": 11,
+      "A": "E31",
+      "B": "E24-coarse-0",
+      "stage655_row": 12,
+      "sign": 1,
+      "focus": true,
+      "role": "exploratory"
+    },
+    {
+      "id": 12,
+      "A": "E33",
+      "B": "E24-coarse-0",
+      "stage655_row": 13,
+      "sign": 1,
+      "focus": true,
+      "role": "exploratory"
+    },
+    {
+      "id": 13,
+      "A": "E34",
+      "B": "E24-coarse-0",
+      "stage655_row": 14,
+      "sign": 1,
+      "focus": true,
+      "role": "exploratory"
+    },
+    {
+      "id": 14,
+      "A": "llmrank",
+      "B": "ivan_cbf_control",
+      "stage655_row": 11,
+      "sign": 1,
+      "focus": true,
+      "role": "exploratory"
+    },
+    {
+      "id": 15,
+      "A": "E24-coarse-0",
+      "B": "E29-generated-tfidf",
+      "stage655_row": 4,
+      "sign": 1,
+      "focus": true,
+      "role": "exploratory"
+    },
+    {
+      "id": 16,
+      "A": "E24-coarse-0",
+      "B": "E30-fixed",
+      "stage655_row": 5,
+      "sign": 1,
+      "focus": true,
+      "role": "exploratory"
+    },
+    {
+      "id": 17,
+      "A": "E30-fixed-no-content",
+      "B": "E29-generated-tfidf",
+      "stage655_row": 6,
+      "sign": -1,
+      "focus": true,
+      "role": "exploratory"
+    },
+    {
+      "id": 18,
+      "A": "E04b tau=60",
+      "B": "latest_buy",
+      "stage655_row": 17,
+      "sign": 1,
+      "focus": true,
+      "role": "exploratory"
+    },
+    {
+      "id": 19,
+      "A": "E06a",
+      "B": "latest_buy",
+      "stage655_row": 18,
+      "sign": 1,
+      "focus": true,
+      "role": "exploratory"
+    },
+    {
+      "id": 20,
+      "A": "latest_buy_or_sell",
+      "B": "latest_buy",
+      "stage655_row": 15,
+      "sign": 1,
+      "focus": false,
+      "role": "exploratory"
+    },
+    {
+      "id": 21,
+      "A": "E03a",
+      "B": "latest_buy",
+      "stage655_row": 16,
+      "sign": 1,
+      "focus": false,
+      "role": "exploratory"
+    },
+    {
+      "id": 22,
+      "A": "E07",
+      "B": "latest_buy",
+      "stage655_row": 19,
+      "sign": 1,
+      "focus": false,
+      "role": "exploratory"
+    },
+    {
+      "id": 23,
+      "A": "E09",
+      "B": "latest_buy",
+      "stage655_row": 20,
+      "sign": 1,
+      "focus": false,
+      "role": "exploratory"
+    },
+    {
+      "id": 24,
+      "A": "E11",
+      "B": "latest_buy",
+      "stage655_row": 21,
+      "sign": 1,
+      "focus": false,
+      "role": "exploratory"
+    },
+    {
+      "id": 25,
+      "A": "E12",
+      "B": "latest_buy",
+      "stage655_row": 22,
+      "sign": 1,
+      "focus": false,
+      "role": "exploratory"
+    },
+    {
+      "id": 26,
+      "A": "E13",
+      "B": "latest_buy",
+      "stage655_row": 23,
+      "sign": 1,
+      "focus": false,
+      "role": "exploratory"
+    },
+    {
+      "id": 27,
+      "A": "E06a",
+      "B": "E04b tau=60",
+      "stage655_row": 24,
+      "sign": 1,
+      "focus": false,
+      "role": "exploratory"
+    },
+    {
+      "id": 28,
+      "A": "E12",
+      "B": "E11",
+      "stage655_row": 25,
+      "sign": 1,
+      "focus": false,
+      "role": "exploratory"
+    },
+    {
+      "id": 29,
+      "A": "E29-generated-tfidf",
+      "B": "E06a",
+      "stage655_row": 28,
+      "sign": 1,
+      "focus": false,
+      "role": "exploratory"
+    },
+    {
+      "id": 30,
+      "A": "E29-generated-tfidf",
+      "B": "fallback",
+      "stage655_row": 29,
+      "sign": 1,
+      "focus": false,
+      "role": "exploratory"
+    },
+    {
+      "id": 31,
+      "A": "E29-generated-tfidf",
+      "B": "E30-fixed",
+      "stage655_row": 30,
+      "sign": 1,
+      "focus": false,
+      "role": "exploratory"
+    }
+  ],
+  "direction": "A − B по строковому user_id. Относительная разность = Δ / mean(B), NA при нулевом знаменателе. |d| ≤ 1e-12 считается ничьей только при подсчёте исходов. №3 из метрик, №17 меняет знак исходной строки 6.",
+  "primary_metric": "ndcg_at_10",
+  "extra_metrics": [
+    "repeat_ndcg_contribution",
+    "novel_ndcg_contribution",
+    "recall_at_10",
+    "mrr_at_10",
+    "repeat_recall_at_10",
+    "novel_recall_at_10"
+  ],
+  "scope": "Все семь метрик для 31 пары. Для 19 выделенных пар интервалы nDCG по всем 6 осям 6.5.5. Отдельно llmrank среди accepted. Только описательные интервалы для дополнительных метрик, сегментов, accepted и development, без тестов.",
+  "segments": {
+    "upper_inclusive": {
+      "history_buy_count": [
+        10,
+        50
+      ],
+      "history_unique_buy_count": [
+        5,
+        15
+      ],
+      "last_buy_days": [
+        7,
+        30
+      ],
+      "history_events": [
+        20,
+        100
+      ],
+      "sectors": [
+        2,
+        5
+      ]
+    },
+    "outcome": [
+      "repeat-only",
+      "mixed",
+      "novel-only"
+    ],
+    "sectors": "различные известные секторы Buy",
+    "case_selection": "Для каждой основной пары максимум и минимум Δ, первый ноль с точностью 1e-12. Дополнительные примеры — первый по roster, удовлетворяющий условию. При равенстве первый в roster."
+  },
+  "na": "Общие конечные наблюдения внутри пары. Пропуски допустимы только при пустой цели типа для Recall (397/316). Прочие нарушения, включая бесконечность, прерывают расчёт. Все остальные официальные средние по 433.",
+  "bootstrap_replicates": 50000,
+  "confidence_level": 0.95,
+  "random_seed": 42,
+  "sampling_unit": "user_id",
+  "sampling": "with_replacement",
+  "bootstrap_sample_size": "number_of_eligible_users",
+  "interval_method": "percentile",
+  "quantiles": [
+    0.025,
+    0.975
+  ],
+  "rng": "NumPy default_rng(42), пользователи в лексикографическом порядке, общие индексы для одинаковых выборок. Линейные квантили, SE с ddof=1. Проверять total = repeat + novel на каждой репликации, atol=1e-12.",
+  "alpha": 0.05,
+  "family": "official_ndcg_at_10",
+  "family_size": 31,
+  "correction": "Holm–Bonferroni для всех 31 двусторонних парных t-тестов, p ≤ alpha. H0 E[d]=0, H1 E[d]≠0.",
+  "sensitivity": "Двусторонний sign-flip для всех 31, |mean|, при инвариантности к независимой смене знаков, только проверка чувствительности, без решений. 50000 случайных наборов знаков, независимый поток SeedSequence(42).spawn(1)[0], (k+1)/(B+1).",
+  "edge_cases": "n<2 — нет интервала и теста. Все нули — вырожденный ДИ, t не определён, консервативное p=1. Иная константа — точечный ДИ, t и p не определены. Для пропущенного p резервировать место в Holm без отклонения.",
+  "development": "Проверить исторические 10000 репликаций Stage 5.1 по архивному порядку, seed 42. Отдельно повторить с 50000. Не объединять когорты.",
+  "interpretation": "Точечный 95% ДИ при фиксированном протоколе. При пересечении нуля доказательств недостаточно, иначе указывать направление. Отдельно оценить решения Holm. Нет вывода об эквивалентности, причинности, переносе на другие окна или различии эффектов между группами. Не менять submission."
+}

@@ -1,0 +1,11 @@
+unit,evidence,numerator,denominator,fraction
+buy_events,any_past_buy,544,780,0.6974358974358974
+buy_events,latest_1,128,780,0.1641025641025641
+buy_events,latest_3,280,780,0.358974358974359
+buy_events,latest_5,355,780,0.4551282051282051
+buy_events,latest_10,430,780,0.5512820512820513
+distinct_user_isin,any_past_buy,356,553,0.64376130198915
+distinct_user_isin,latest_1,76,553,0.13743218806509946
+distinct_user_isin,latest_3,171,553,0.3092224231464738
+distinct_user_isin,latest_5,230,553,0.4159132007233273
+distinct_user_isin,latest_10,285,553,0.515370705244123
