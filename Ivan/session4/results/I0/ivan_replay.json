@@ -1,0 +1,151 @@
+{
+  "cutoff": "2021-06-01",
+  "horizon_days": 30,
+  "seed": 42,
+  "python_hash_seed": 0,
+  "python": "3.12.14",
+  "numpy": "2.5.5",
+  "source_sha256": {
+    "transactions.csv": "358871fa1311a802799df86e56c3d633513566965b01412d058e0f8fbe6cd54b",
+    "asset_information.csv": "33f9897b14087068fba53a0bc9e24a0031b096bd3ad3e977e534153f29b7a590",
+    "customer_information.csv": "c4ad52ebca90e32bf3df5eb64f362b7a3437b77d978b22627cc46927fe7064af",
+    "close_prices.csv": "6ba1fe8390b31dfb3ab4e3e824910f9e8da4684cb6074cdb82eb6422a323656d"
+  },
+  "embedding": {
+    "schema": 1,
+    "model": "Qwen/Qwen3-Embedding-0.6B",
+    "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+    "features": [
+      [
+        "assetName",
+        "Asset name"
+      ],
+      [
+        "assetCategory",
+        "Category"
+      ],
+      [
+        "assetSubCategory",
+        "Subcategory"
+      ],
+      [
+        "sector",
+        "Sector"
+      ],
+      [
+        "industry",
+        "Industry"
+      ],
+      [
+        "marketID",
+        "Market"
+      ]
+    ],
+    "settings": {
+      "device": "mps",
+      "dtype": "float16",
+      "attn_implementation": "sdpa",
+      "batch_size": 8,
+      "torch_threads": 4,
+      "seed": 42,
+      "padding_side": "left",
+      "pooling": "last nonpadding token",
+      "normalization_dtype": "float32",
+      "embedding_dimensions": 1024,
+      "context_limit": 8192,
+      "instruction": null,
+      "chat_template": false,
+      "use_cache": false
+    },
+    "versions": {
+      "torch": "2.11.0",
+      "transformers": "4.57.6",
+      "tokenizers": "0.22.2"
+    },
+    "encoder_source_sha256": "d09f34c07e187893ed15e1263348a55cd08f74bd15116bed86c93951f27b4a17"
+  },
+  "cache_sources": {
+    "Ivan/session3/results/final_results/embedding_cache": {
+      "sha256": "e2cd95a35b71ac04c26c8aa12cd01adc3b68dd50c137726ca0cefa3a68441946",
+      "vectors": 447
+    }
+  },
+  "catalog_cache": {
+    "unique_texts": 703,
+    "cache_hits": 447,
+    "cache_misses": 256,
+    "cache_entries": 703
+  },
+  "catalog_embeddings_sha256": "95f7deed27df701ed67a6530e16f9016e69558be874d10364bcfb74c64dd253e",
+  "common_data_prep_seconds": 1.5203860000001441,
+  "common_embedding_seconds": 5.606288666000182,
+  "cohorts": {
+    "hw3_500": {
+      "size": 500,
+      "methods": {
+        "popularity": {
+          "ranking_seconds": 0.004321832999266917,
+          "columns": 767
+        },
+        "cbf": {
+          "ranking_seconds": 0.34537325000019337,
+          "columns": 767
+        },
+        "latest_buy": {
+          "ranking_seconds": 0.12605133299985027,
+          "columns": 767
+        },
+        "latest_buy_or_sell": {
+          "ranking_seconds": 0.12605133299985027,
+          "columns": 767
+        },
+        "maxsim": {
+          "ranking_seconds": 1.0569395830007124,
+          "columns": 50
+        },
+        "meansim": {
+          "ranking_seconds": 1.0569395830007124,
+          "columns": 50
+        }
+      },
+      "ordered_users_sha256": "ec454c5459f8ef526652178408d26793671a1e55da0f8b393e1edcc4e0c80f2c",
+      "case_prep_seconds": 0.03187558300123783,
+      "semantic_joint_seconds": 1.0569395830007124,
+      "wall_seconds": 1.7270845000002737
+    },
+    "dev_vladislav_2000": {
+      "size": 2000,
+      "methods": {
+        "popularity": {
+          "ranking_seconds": 0.004229250000207685,
+          "columns": 767
+        },
+        "cbf": {
+          "ranking_seconds": 1.3829553329996997,
+          "columns": 767
+        },
+        "latest_buy": {
+          "ranking_seconds": 0.5085966250007914,
+          "columns": 767
+        },
+        "latest_buy_or_sell": {
+          "ranking_seconds": 0.5085966250007914,
+          "columns": 767
+        },
+        "maxsim": {
+          "ranking_seconds": 3.6060610419990553,
+          "columns": 50
+        },
+        "meansim": {
+          "ranking_seconds": 3.6060610419990553,
+          "columns": 50
+        }
+      },
+      "ordered_users_sha256": "112844e721fdd71aaf08150199af36f9a2c5e64a336b9b86ce1e00a72615838a",
+      "case_prep_seconds": 0.12623541699940688,
+      "semantic_joint_seconds": 3.6060610419990553,
+      "wall_seconds": 6.223581250000279
+    }
+  },
+  "total_seconds": 15.078722000000198
+}
