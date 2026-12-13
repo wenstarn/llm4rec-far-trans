@@ -1,0 +1,32 @@
+id,A,B,metric,family,family_size,alpha,p_raw,p_holm,reject_raw,reject_holm
+1,E29-generated-tfidf,E29-original-tfidf,ndcg_at_10,official_ndcg_at_10,31,0.05,0.36831865771680145,1.0,False,False
+2,E29-generated-tfidf,latest_buy,ndcg_at_10,official_ndcg_at_10,31,0.05,7.6277717542879555e-06,0.00014492766333147115,True,True
+3,E29-original-tfidf,latest_buy,ndcg_at_10,official_ndcg_at_10,31,0.05,3.841138289469144e-05,0.0006529935092097545,True,True
+4,E24-coarse-0,E24-without-context,ndcg_at_10,official_ndcg_at_10,31,0.05,0.007808614325682723,0.1015119862338754,True,False
+5,E30-fixed-no-content,E30-fixed,ndcg_at_10,official_ndcg_at_10,31,0.05,0.5792506959356882,1.0,False,False
+6,one_hot,qwen3,ndcg_at_10,official_ndcg_at_10,31,0.05,9.560360305580421e-07,2.1988828702834968e-05,True,True
+7,MaxSim,MeanSim,ndcg_at_10,official_ndcg_at_10,31,0.05,0.0005693811329143581,0.00911009812662973,True,True
+8,MeanSim,ivan_cbf_control,ndcg_at_10,official_ndcg_at_10,31,0.05,0.007138483442680173,0.09993876819752243,True,False
+9,MaxSim,ivan_cbf_control,ndcg_at_10,official_ndcg_at_10,31,0.05,6.5473248190569404e-06,0.0001309464963811388,True,True
+10,llmrec_encoder,original_text_cbf,ndcg_at_10,official_ndcg_at_10,31,0.05,0.14563999423706567,1.0,False,False
+11,E31,E24-coarse-0,ndcg_at_10,official_ndcg_at_10,31,0.05,5.265533080656125e-08,1.26372793935747e-06,True,True
+12,E33,E24-coarse-0,ndcg_at_10,official_ndcg_at_10,31,0.05,1.7014987852578856e-10,4.253746963144714e-09,True,True
+13,E34,E24-coarse-0,ndcg_at_10,official_ndcg_at_10,31,0.05,0.8165424530668598,1.0,False,False
+14,llmrank,ivan_cbf_control,ndcg_at_10,official_ndcg_at_10,31,0.05,0.01057728429978264,0.12692741159739168,True,False
+15,E24-coarse-0,E29-generated-tfidf,ndcg_at_10,official_ndcg_at_10,31,0.05,0.015863385366571225,0.17449723903228348,True,False
+16,E24-coarse-0,E30-fixed,ndcg_at_10,official_ndcg_at_10,31,0.05,0.05643711011970531,0.564371101197053,False,False
+17,E30-fixed-no-content,E29-generated-tfidf,ndcg_at_10,official_ndcg_at_10,31,0.05,0.2879979876972037,1.0,False,False
+18,E04b tau=60,latest_buy,ndcg_at_10,official_ndcg_at_10,31,0.05,2.300747377353916e-06,5.061644230178615e-05,True,True
+19,E06a,latest_buy,ndcg_at_10,official_ndcg_at_10,31,0.05,2.6481962515295468e-06,5.5612121282120484e-05,True,True
+20,latest_buy_or_sell,latest_buy,ndcg_at_10,official_ndcg_at_10,31,0.05,0.003785893859956648,0.05678840789934972,True,False
+21,E03a,latest_buy,ndcg_at_10,official_ndcg_at_10,31,0.05,3.502832772585736e-05,0.0006305098990654325,True,True
+22,E07,latest_buy,ndcg_at_10,official_ndcg_at_10,31,0.05,3.148551795011717e-38,8.815945026032807e-37,True,True
+23,E09,latest_buy,ndcg_at_10,official_ndcg_at_10,31,0.05,7.302931557958555e-42,2.1178501518079807e-40,True,True
+24,E11,latest_buy,ndcg_at_10,official_ndcg_at_10,31,0.05,3.655134325681424e-92,1.1330916409612415e-90,True,True
+25,E12,latest_buy,ndcg_at_10,official_ndcg_at_10,31,0.05,3.3645175860184946e-34,9.084197482249935e-33,True,True
+26,E13,latest_buy,ndcg_at_10,official_ndcg_at_10,31,0.05,6.87347893373321e-33,1.7871045227706348e-31,True,True
+27,E06a,E04b tau=60,ndcg_at_10,official_ndcg_at_10,31,0.05,0.6695505624895717,1.0,False,False
+28,E12,E11,ndcg_at_10,official_ndcg_at_10,31,0.05,8.959803274294385e-60,2.6879409822883156e-58,True,True
+29,E29-generated-tfidf,E06a,ndcg_at_10,official_ndcg_at_10,31,0.05,0.17472593774957598,1.0,False,False
+30,E29-generated-tfidf,fallback,ndcg_at_10,official_ndcg_at_10,31,0.05,0.8492582350707115,1.0,False,False
+31,E29-generated-tfidf,E30-fixed,ndcg_at_10,official_ndcg_at_10,31,0.05,0.5402842982910148,1.0,False,False

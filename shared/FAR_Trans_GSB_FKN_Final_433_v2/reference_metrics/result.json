@@ -1,0 +1,63 @@
+{
+  "protocol_id": "far-trans-gsb-fkn-final-433-v1",
+  "protocol_sha256": "6bd2b7ef52c4e213f82537c73247e8d920ffcaa8430bff7153015ec23ea764a9",
+  "users_sha256": "eaf915bb84a1c9753164745544a62c3e555fbf45f992a9d002f6b4e84a8a000a",
+  "cutoff": "2021-09-01",
+  "end_exclusive": "2021-10-31",
+  "metrics": {
+    "cbf": {
+      "users": 433,
+      "nonempty_truth_users": 433,
+      "empty_truth_users": 0,
+      "ndcg_at_10": 0.19189156453440592,
+      "ndcg_at_10_nonempty": 0.19189156453440592
+    },
+    "latest_buy": {
+      "users": 433,
+      "nonempty_truth_users": 433,
+      "empty_truth_users": 0,
+      "ndcg_at_10": 0.5017324973355878,
+      "ndcg_at_10_nonempty": 0.5017324973355878
+    },
+    "latest_buy_or_sell": {
+      "users": 433,
+      "nonempty_truth_users": 433,
+      "empty_truth_users": 0,
+      "ndcg_at_10": 0.4875304836369749,
+      "ndcg_at_10_nonempty": 0.4875304836369749
+    },
+    "llmrec_encoder": {
+      "users": 433,
+      "nonempty_truth_users": 433,
+      "empty_truth_users": 0,
+      "ndcg_at_10": 0.3536965659266998,
+      "ndcg_at_10_nonempty": 0.3536965659266998
+    },
+    "original_text_cbf": {
+      "users": 433,
+      "nonempty_truth_users": 433,
+      "empty_truth_users": 0,
+      "ndcg_at_10": 0.34986846531765775,
+      "ndcg_at_10_nonempty": 0.34986846531765775
+    },
+    "popularity": {
+      "users": 433,
+      "nonempty_truth_users": 433,
+      "empty_truth_users": 0,
+      "ndcg_at_10": 0.21638089490466908,
+      "ndcg_at_10_nonempty": 0.21638089490466908
+    }
+  },
+  "prediction_sha256": "5a0fe7b60e0a34ee95596a2ba5d8fb2c3884e896e6f12ee3a2a00804dcb8d5e4",
+  "encoder": {
+    "model": "Qwen/Qwen3-1.7B",
+    "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+    "cached_asset_responses": 785,
+    "new_inference_calls": 0,
+    "generation_log_sha256": "6eb9aac674150a50a43a8b735f1cb089c3274f8045ad24e4fbe16f40e8a836e8",
+    "invalid_outputs": 0
+  },
+  "not_evaluated": [
+    "llmrec_ranker"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "users": 433,
+  "eligible": 785,
+  "excluded": {
+    "reconstructed_initial_position_rows": 38019
+  },
+  "exact_duplicates": 0,
+  "test_buys": 4350,
+  "pairs": 2374,
+  "truth_size": {
+    "n": 433,
+    "mean": 5.482678983833718,
+    "min": 3.0,
+    "p10": 3.0,
+    "p25": 3.0,
+    "median": 4.0,
+    "p75": 6.0,
+    "p90": 9.0,
+    "max": 34.0
+  },
+  "groups": {
+    "mixed": 280,
+    "repeat-only": 117,
+    "novel-only": 36
+  }
+}

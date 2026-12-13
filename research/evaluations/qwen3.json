@@ -1,0 +1,15 @@
+{
+  "method": "qwen3",
+  "protocol_sha256": "6bd2b7ef52c4e213f82537c73247e8d920ffcaa8430bff7153015ec23ea764a9",
+  "predictions_sha256": "e3a13dda6e97a696eae87cba75bf6f16b5d02a956222a1f55d9124760d4300de",
+  "excluded_rows": {
+    "reconstructed_initial_position_rows": 38019
+  },
+  "metrics": {
+    "users": 433,
+    "nonempty_truth_users": 433,
+    "empty_truth_users": 0,
+    "ndcg_at_10": 0.21155038374590462,
+    "ndcg_at_10_nonempty": 0.21155038374590462
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "validation_users": 500,
+  "pilot_users": 100,
+  "diagnostic_users": 50,
+  "replication_users": 30,
+  "pointwise_batch": 48,
+  "context": 8192,
+  "max_total_hours": 6,
+  "max_retries": 1,
+  "seed": 42
+}

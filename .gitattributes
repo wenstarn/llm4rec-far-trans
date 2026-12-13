@@ -1,0 +1,6 @@
+# The evaluator and replay compare file bytes against archived SHA-256 values.
+/shared/FAR_Trans_GSB_FKN_Final_433_v2/** -text
+/final/** -text
+/research/** -text
+/Alexsandr/experiments/review/** -text
+/Alexsandr/results/** -text

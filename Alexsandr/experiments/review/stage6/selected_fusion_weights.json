@@ -1,0 +1,16 @@
+{
+  "pointwise": {
+    "k": 20,
+    "fusion_method": "minmax",
+    "alpha": 0.025,
+    "label": "20/minmax/0.025",
+    "ndcg_at_10": 0.10317970002882615
+  },
+  "listwise": {
+    "k": 20,
+    "fusion_method": "rrf-5",
+    "alpha": 0.5,
+    "label": "list/rrf-5/0.5",
+    "ndcg_at_10": 0.1032872540797136
+  }
+}

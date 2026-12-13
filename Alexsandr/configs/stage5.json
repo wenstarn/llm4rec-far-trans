@@ -1,0 +1,15 @@
+{
+  "stage4_reference": "stage4-reference",
+  "stage4_smoke": "stage4-smoke-verified",
+  "max_runtime_hours": 10,
+  "min_free_disk_gib": 12,
+  "min_available_ram_gib": 5,
+  "validation_reproduction_tolerance": 0.001,
+  "development_reproduction_tolerance": 0.001,
+  "tuning": [
+    {"depth": 6, "learning_rate": 0.05, "l2_leaf_reg": 5},
+    {"depth": 4, "learning_rate": 0.05, "l2_leaf_reg": 10},
+    {"objective": "YetiRank"}
+  ],
+  "seed_checks": [123, 2026]
+}

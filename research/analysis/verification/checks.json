@@ -1,0 +1,9 @@
+{
+  "methods": 33,
+  "per_user": 14289,
+  "paired_rows": 12990,
+  "max_ndcg_error": 4.440892098500626e-16,
+  "verified_unchanged_inputs": 121,
+  "test_count": 10,
+  "tests_passed": true
+}

@@ -1,0 +1,29 @@
+{
+  "cutoff": "2021-09-01",
+  "end_exclusive": "2021-10-31",
+  "horizon_days": 60,
+  "cohort": "warm",
+  "users_file": "users.txt",
+  "users_sha256": "eaf915bb84a1c9753164745544a62c3e555fbf45f992a9d002f6b4e84a8a000a",
+  "users": 433,
+  "eligible_assets": 785,
+  "nonempty_truth": 433,
+  "selection": "As-of customer metadata; at least one eligible Buy in the selection history window and at least three distinct eligible Buy ISINs in the evaluation window. No prefilter by another course roster.",
+  "repeat_allowed": true,
+  "k": 10,
+  "empty_truth": "zero in primary mean; none in the official list",
+  "source_sha256": {
+    "transactions.csv": "358871fa1311a802799df86e56c3d633513566965b01412d058e0f8fbe6cd54b",
+    "asset_information.csv": "33f9897b14087068fba53a0bc9e24a0031b096bd3ad3e977e534153f29b7a590",
+    "customer_information.csv": "c4ad52ebca90e32bf3df5eb64f362b7a3437b77d978b22627cc46927fe7064af",
+    "close_prices.csv": "6ba1fe8390b31dfb3ab4e3e824910f9e8da4684cb6074cdb82eb6422a323656d"
+  },
+  "protocol_id": "far-trans-gsb-fkn-final-433-v1",
+  "official_cohorts": [
+    "GSB",
+    "FKN"
+  ],
+  "selection_history_start": "2021-06-01",
+  "selection_min_distinct_eval_buys": 3,
+  "selection_result_sha256": "44ec5a854cea636a5ea6e02f95bdc65616ab42c515abd964cc96cfe73f8330f3"
+}

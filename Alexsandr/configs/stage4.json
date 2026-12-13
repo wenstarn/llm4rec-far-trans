@@ -1,0 +1,26 @@
+{
+  "max_training_runs": 27,
+  "max_runtime_hours": 10,
+  "max_iterations": 400,
+  "early_stopping_rounds": 60,
+  "depth": 6,
+  "learning_rate": 0.05,
+  "l2_leaf_reg": 5,
+  "seed": 42,
+  "batch_users": 128,
+  "full_train_row_limit": 3200000,
+  "cpu_train_row_limit": 900000,
+  "hard_negatives": 100,
+  "random_negatives": 50,
+  "threads": 6,
+  "cf": {
+    "E07": {"id": "E07", "kind": "binary", "factors": 32, "regularization": 0.1, "alpha": 20, "iterations": 15},
+    "E08": {"id": "E08", "kind": "time", "tau": 60, "factors": 32, "regularization": 0.1, "alpha": 20, "iterations": 15},
+    "E09": {"id": "E09", "kind": "binary", "shrinkage": 20},
+    "E10": {"id": "E10", "kind": "time", "shrinkage": 20},
+    "E11": {"id": "E11", "kind": "binary", "rule": "shrunk_lift", "m": 20},
+    "E12": {"id": "E12", "kind": "binary", "profile": 1, "m": 0},
+    "E12_time": {"id": "E12", "kind": "binary", "profile": "decay", "transition_tau": 60, "m": 0},
+    "E13": {"id": "E13", "kind": "binary", "regularization": 100}
+  }
+}

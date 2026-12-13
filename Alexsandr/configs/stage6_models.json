@@ -1,0 +1,6 @@
+{
+  "E31": {"repo": "Qwen/Qwen3-4B", "revision": "350135a4de9a3407be836fa238cccc1d61503a85", "size_gb": 8.1},
+  "E33": {"repo": "Qwen/Qwen3-Reranker-0.6B", "revision": "fd9fb1d26c07223ced488065909faf522e29cc7d", "size_gb": 1.21},
+  "replication": {"repo": "Qwen/Qwen3-1.7B", "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e", "size_gb": 4.07, "fp16": true},
+  "E32": {"repo": "Qwen/Qwen3-8B", "enabled": false, "reason": "16 GB BF16 weights exceed 12 GiB VRAM; no validated Windows quantized backend"}
+}

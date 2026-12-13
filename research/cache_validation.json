@@ -1,0 +1,36 @@
+{
+  "namespace": "2129ed6f16d7a5b53e87add683c9add42cc8bff87a7ce89f0b4d95849f468294",
+  "settings": {
+    "repo": "Qwen/Qwen3-1.7B",
+    "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+    "size_gb": 4.07,
+    "precision_cuda": "bfloat16",
+    "precision_cpu": "float32",
+    "thinking": false,
+    "do_sample": false,
+    "padding_side": "left",
+    "quantization": null,
+    "max_length": 8192,
+    "max_new_tokens": 128,
+    "replication_max_new_tokens": 160,
+    "batch_size": 8,
+    "device": "cuda",
+    "tokenizer_revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+    "attention": "sdpa",
+    "precision": "bfloat16",
+    "libraries": {
+      "torch": "2.11.0+cu128",
+      "transformers": "4.57.6",
+      "tokenizers": "0.22.2"
+    },
+    "prompt_hash": "1c8bd17027db8c7b311649303578b42a4a6f4bfd34dbc5535598dca32d239ff8",
+    "parser_version": 1,
+    "validator_version": 3
+  },
+  "assets": 785,
+  "verified_keys": 719,
+  "archived_rejections": 231,
+  "archived_fallback_texts": 52,
+  "archived_fallback_assets": 73,
+  "cache_misses": 0
+}

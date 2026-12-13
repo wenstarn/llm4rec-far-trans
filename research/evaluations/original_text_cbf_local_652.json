@@ -1,0 +1,15 @@
+{
+  "method": "original_text_cbf",
+  "protocol_sha256": "6bd2b7ef52c4e213f82537c73247e8d920ffcaa8430bff7153015ec23ea764a9",
+  "predictions_sha256": "db3fd24de98699db29ce1113972db1bcf5e6f4ddba3d1ac910282115abd4fb71",
+  "excluded_rows": {
+    "reconstructed_initial_position_rows": 38019
+  },
+  "metrics": {
+    "users": 433,
+    "nonempty_truth_users": 433,
+    "empty_truth_users": 0,
+    "ndcg_at_10": 0.3502684579621311,
+    "ndcg_at_10_nonempty": 0.3502684579621311
+  }
+}

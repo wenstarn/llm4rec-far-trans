@@ -1,0 +1,31 @@
+{
+  "users": 433,
+  "methods": 33,
+  "metric_rows": 14289,
+  "difference_rows": 12990,
+  "aligned_pairs": 30,
+  "unique_pairs": 31,
+  "max_official_error": 4.440892098500626e-16,
+  "predictions_verified": 33,
+  "metric_n": {
+    "ndcg_at_10": 433,
+    "repeat_ndcg_contribution": 433,
+    "novel_ndcg_contribution": 433,
+    "recall_at_10": 433,
+    "mrr_at_10": 433,
+    "repeat_recall_at_10": 397,
+    "novel_recall_at_10": 316
+  },
+  "fallback_users": 375,
+  "identical_positions": 3750,
+  "max_additivity_error": 2.706168622523819e-16,
+  "additivity_checks": 1550000,
+  "reject_raw": 21,
+  "reject_holm": 16,
+  "reverse_verified": true,
+  "segment_rows": 342,
+  "development_10000_reproduced": true,
+  "tests": 15,
+  "sha256_unchanged": 102,
+  "with_reference": 98
+}

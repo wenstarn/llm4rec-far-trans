@@ -1,0 +1,30 @@
+[project]
+name = "far-trans-alexsandr"
+version = "0.0.0"
+requires-python = ">=3.11,<3.12"
+dependencies = ["numpy", "pandas", "scipy", "scikit-learn", "pyarrow", "catboost", "implicit", "matplotlib", "seaborn", "tqdm", "pyyaml", "psutil"]
+
+[dependency-groups]
+dev = ["pytest", "ruff", "ipykernel", "jupyterlab"]
+llm = ["torch==2.11.0", "transformers==4.57.6", "sentence-transformers", "accelerate", "safetensors", "huggingface-hub"]
+
+[tool.uv]
+package = false
+cache-dir = ".cache/uv"
+no-build = true
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu128" }
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

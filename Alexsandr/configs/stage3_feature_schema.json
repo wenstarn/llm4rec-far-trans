@@ -1,0 +1,26 @@
+{
+  "keys": ["user_id", "ISIN"],
+  "cutoff": "Matches the as-of score snapshot. The user and ISIN must be in its mappings.",
+  "per_source": {
+    "<source>_raw": "Unmodified model output for supported pairs, NaN otherwise. Signed values retained.",
+    "<source>_normalized": "Support-only per-user min-max; zero contribution for missing and constant signals.",
+    "<source>_supported": "Original model support, including supported zero and negative scores.",
+    "<source>_standalone_rank": "One-based full rank with the source model's original fallback."
+  },
+  "aggregates": {
+    "seen_item": "Eligible Buy strictly before cutoff.",
+    "models_with_support": "Number of sources with original pair support.",
+    "models_in_top_k": "Number of source standalone ranks within K, including fallback.",
+    "rank_agreement_std": "Population standard deviation of standalone ranks; lower means more agreement."
+  },
+  "fusions": {
+    "weighted_score": "Weighted normalized score before deterministic ranking and fallback.",
+    "weighted_rank": "One-based final rank, including fallback.",
+    "rrf_score": "Weighted reciprocal rank contributions.",
+    "rrf_rank": "One-based final RRF rank, including fallback.",
+    "personalized_fallback_score": "Raw recency in the seen tier, raw-normalized sequential plus popularity in the fallback tier.",
+    "personalized_fallback_rank": "One-based final rank, respecting the recency tier."
+  },
+  "defaults": "Predeclared weights in src.stage3_features. Custom weights require an explicit origin; development-selected weights are accepted for evaluation only."
+}
+
