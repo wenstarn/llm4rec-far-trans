@@ -1,0 +1,9 @@
+alpha,method,comparator,scope,users,changed_top10,changed_set,order_only,changed_ndcg
+0.025,maxsim_d5_a0.025,e29,all,2000,785,262,523,21
+0.025,maxsim_d5_a0.025,e29,nonempty,234,102,18,84,21
+0.025,maxsim_d5_a0.025,recent,all,2000,666,240,426,19
+0.025,maxsim_d5_a0.025,recent,nonempty,234,79,13,66,19
+0.2,maxsim_d5_a0.2,e29,all,2000,1945,1241,704,82
+0.2,maxsim_d5_a0.2,e29,nonempty,234,229,128,101,82
+0.2,maxsim_d5_a0.2,recent,all,2000,1899,1182,717,48
+0.2,maxsim_d5_a0.2,recent,nonempty,234,212,111,101,48
