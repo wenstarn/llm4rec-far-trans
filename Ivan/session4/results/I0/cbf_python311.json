@@ -1,0 +1,18 @@
+{
+  "python": "3.11.18",
+  "seed": 0,
+  "users": 2000,
+  "ndcg_at_10": 0.03304939294180189,
+  "fresh_stage0_reference": 0.03304939294180189,
+  "delta_vs_fresh": 0.0,
+  "alternate_reference": 0.03298392806501617,
+  "alternate_source": "stage0-reconfirmed",
+  "delta_vs_alternate": 6.54648767857216e-05,
+  "max_abs_cbf_score_difference": 4.440892098500626e-16,
+  "changed_top10_order": 61,
+  "changed_top50_order": 68,
+  "changed_top50_set": 5,
+  "changed_user_ndcg": 2,
+  "starter_sha256": "c19b21adeb824737d09835fb5b8818e2d310fee83e5af909eaf8897ea1705b24",
+  "seconds": 2.756384625001374
+}
