@@ -1,0 +1,237 @@
+{
+  "cohort": "dev_vladislav_2000",
+  "cutoff": "2021-06-01",
+  "end_exclusive": "2021-07-01",
+  "users": 2000,
+  "nonempty": 234,
+  "items": 767,
+  "seed": 42,
+  "source_sha256": {
+    "transactions.csv": "358871fa1311a802799df86e56c3d633513566965b01412d058e0f8fbe6cd54b",
+    "asset_information.csv": "33f9897b14087068fba53a0bc9e24a0031b096bd3ad3e977e534153f29b7a590",
+    "customer_information.csv": "c4ad52ebca90e32bf3df5eb64f362b7a3437b77d978b22627cc46927fe7064af",
+    "close_prices.csv": "6ba1fe8390b31dfb3ab4e3e824910f9e8da4684cb6074cdb82eb6422a323656d"
+  },
+  "users_sha256": "112844e721fdd71aaf08150199af36f9a2c5e64a336b9b86ce1e00a72615838a",
+  "eligible_items_sha256": "7a4d9b31858f39dbcaae5b279bc6d225e51a5d21c6f616d6f7f1260f2bbf6701",
+  "ground_truth_sha256": "f75241dbe15ed5e14dee03ac190ed9e80c2d40f1029d6a9beee6677d23923949",
+  "model": {
+    "schema": 1,
+    "model": "Qwen/Qwen3-Embedding-0.6B",
+    "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+    "features": [
+      [
+        "assetName",
+        "Asset name"
+      ],
+      [
+        "assetCategory",
+        "Category"
+      ],
+      [
+        "assetSubCategory",
+        "Subcategory"
+      ],
+      [
+        "sector",
+        "Sector"
+      ],
+      [
+        "industry",
+        "Industry"
+      ],
+      [
+        "marketID",
+        "Market"
+      ]
+    ],
+    "settings": {
+      "device": "mps",
+      "dtype": "float16",
+      "attn_implementation": "sdpa",
+      "batch_size": 8,
+      "torch_threads": 4,
+      "seed": 42,
+      "padding_side": "left",
+      "pooling": "last nonpadding token",
+      "normalization_dtype": "float32",
+      "embedding_dimensions": 1024,
+      "context_limit": 8192,
+      "instruction": null,
+      "chat_template": false,
+      "use_cache": false
+    },
+    "versions": {
+      "torch": "2.11.0",
+      "transformers": "4.57.6",
+      "tokenizers": "0.22.2"
+    },
+    "encoder_source_sha256": "d09f34c07e187893ed15e1263348a55cd08f74bd15116bed86c93951f27b4a17"
+  },
+  "embedding_catalog_sha256": "95f7deed27df701ed67a6530e16f9016e69558be874d10364bcfb74c64dd253e",
+  "embedding_cache_sha256": "3305fe52a324f6807db7e6fbfa23480d509b37c8a74d088c79cb26c6c37e6f4b",
+  "embedding_device": "mps",
+  "new_embeddings": 0,
+  "versions": {
+    "python": "3.12.14",
+    "numpy": "2.5.5",
+    "torch": "2.11.0"
+  },
+  "code_sha256": {
+    "Ivan/session4/i1.py": "53195a6e81cc57ddf8d5e56e3a90d920024b62ebd68c6f02ce2003de27b250a7",
+    "Ivan/session4/i1_stats.py": "20ef069cfdba647649f42f0f77348e5d207cc9202358829434e9facb8e675fb9",
+    "Ivan/session4/analyze.py": "cd35b2b2b30df8f4e7cd9c94152fb10d720ad3f25fbcb045f894164018072242",
+    "Ivan/session4/ivan.py": "e5b46d5a8b79e2d3bee823c7da3b0ab2c8f36cb8712b08ca636aa3a69adb154f",
+    "Ivan/session2/embedding_reranker.py": "a60a798f0c9f1c0c450af09429328eeca93b73c8cac4b7a9fb1938fe8f1448c5",
+    "Ivan/session2/experiments/benchmark_embeddings.py": "d09f34c07e187893ed15e1263348a55cd08f74bd15116bed86c93951f27b4a17",
+    "Ivan/session2/experiments/benchmark_mps.py": "94526c24a05c9f8c44f6d01bc035e19ba24013b0c0773cb669d338124870052c",
+    "shared/far-trans/starter.py": "c19b21adeb824737d09835fb5b8818e2d310fee83e5af909eaf8897ea1705b24"
+  },
+  "i0_diagnostics_sha256": "2be88159d81ca4f7c681a90bd2ca9b85a4356f83dace6ba391a947e2987f60e7",
+  "pools": {
+    "cbf": {
+      "input_i0_sha256": "b0c84f8b45868d26a9f90b7a0deddff5036b26f18177ef87a7e99e1b66bd47e8",
+      "ordered_input_sha256": "f90995c0743294b8068354e67aece2371573b3dfd93e814b234a7821ea32c403",
+      "permutations_per_arm": 2000,
+      "unchanged_input_per_arm": 2000,
+      "i0_reproductions": {
+        "original": {
+          "i0_method": "cbf",
+          "top10_matches": 2000,
+          "max_aggregate_abs_diff": 0.0
+        },
+        "maxsim": {
+          "i0_method": "maxsim",
+          "top10_matches": 2000,
+          "max_aggregate_abs_diff": 0.0
+        },
+        "meansim": {
+          "i0_method": "meansim",
+          "top10_matches": 2000,
+          "max_aggregate_abs_diff": 0.0
+        }
+      },
+      "single_history": {
+        "users": 847,
+        "raw_score_max_abs_diff": 2.384185791015625e-07,
+        "unequal_raw_scores": 12337,
+        "unequal_rounded_scores": 904,
+        "same_ordered_top10": 847,
+        "same_ordered_top50": 847,
+        "same_user_ndcg": 847
+      },
+      "timing": {
+        "semantic_case_prep_seconds": 0.1291146250005113,
+        "hw3_joint_seconds": 4.19701887500014,
+        "full_order_seconds": {
+          "maxsim": 0.029795458000080544,
+          "meansim": 0.02948958300112281
+        },
+        "cache": {
+          "unique_texts": 521,
+          "cache_hits": 521,
+          "cache_misses": 0,
+          "cache_entries": 703
+        }
+      },
+      "local_rankings_sha256": "e95f8a46421cc0ba524b30aa035735789bf20a934c4374bfc43fb3cdb7856582"
+    },
+    "e29_original": {
+      "input_i0_sha256": "d248b8da06b0a3ac994e5e3d00d880b6424116f4e299d55bf3d7399cc1b80cdf",
+      "ordered_input_sha256": "578b8798a09b505d1c364a94b801175a6886f3de2092d9b7fdbeaaebcac90c7b",
+      "permutations_per_arm": 2000,
+      "unchanged_input_per_arm": 2000,
+      "i0_reproductions": {
+        "original": {
+          "i0_method": "e29_original",
+          "top10_matches": 2000,
+          "max_aggregate_abs_diff": 0.0
+        }
+      },
+      "single_history": {
+        "users": 847,
+        "raw_score_max_abs_diff": 2.384185791015625e-07,
+        "unequal_raw_scores": 11908,
+        "unequal_rounded_scores": 397,
+        "same_ordered_top10": 847,
+        "same_ordered_top50": 847,
+        "same_user_ndcg": 847
+      },
+      "timing": {
+        "semantic_case_prep_seconds": 0.17628495899953123,
+        "hw3_joint_seconds": 3.7546839579990774,
+        "full_order_seconds": {
+          "maxsim": 0.02980270800071594,
+          "meansim": 0.030585333000999526
+        },
+        "cache": {
+          "unique_texts": 204,
+          "cache_hits": 204,
+          "cache_misses": 0,
+          "cache_entries": 703
+        }
+      },
+      "local_rankings_sha256": "ab44d4871bac78f9168036ba604ea483ad0397d8f0e236504f98f7ff34601c1e"
+    },
+    "e29_generated": {
+      "input_i0_sha256": "e7aab240b5415d085cf6b5520a6bb97b745b87bec70edb3beecfb0910451fc97",
+      "ordered_input_sha256": "2b65fa2419616fe23a56a3014045ee47de3f6c3e12924d9e46ca41e437e7d9d0",
+      "permutations_per_arm": 2000,
+      "unchanged_input_per_arm": 2000,
+      "i0_reproductions": {
+        "original": {
+          "i0_method": "e29_generated",
+          "top10_matches": 2000,
+          "max_aggregate_abs_diff": 0.0
+        }
+      },
+      "single_history": {
+        "users": 847,
+        "raw_score_max_abs_diff": 2.384185791015625e-07,
+        "unequal_raw_scores": 12636,
+        "unequal_rounded_scores": 170,
+        "same_ordered_top10": 847,
+        "same_ordered_top50": 847,
+        "same_user_ndcg": 847
+      },
+      "timing": {
+        "semantic_case_prep_seconds": 0.1433864579994406,
+        "hw3_joint_seconds": 4.170344665999437,
+        "full_order_seconds": {
+          "maxsim": 0.028363416999127367,
+          "meansim": 0.02935254200019699
+        },
+        "cache": {
+          "unique_texts": 201,
+          "cache_hits": 201,
+          "cache_misses": 0,
+          "cache_entries": 703
+        }
+      },
+      "local_rankings_sha256": "0ffffbc746057baf9ff74b3e4cf1143e29b603632bea4f82f111111ec4c2536d"
+    }
+  },
+  "bootstrap": {
+    "unit": "user",
+    "primary": "all",
+    "secondary": "nonempty",
+    "draws": 10000,
+    "seed": 42,
+    "method": "paired percentile 95%, linear",
+    "tie_tolerance": 1e-12
+  },
+  "metric_definitions": {
+    "primary": "binary nDCG@10, macro over all warm users, zero for empty truth",
+    "pool": "One frozen ordered I0 Top-50 input per generator for all four arms",
+    "oracle": "IDCG(min(10, |pool intersection truth|)) / IDCG(min(10, |truth|))",
+    "repeat": "eligible Buy before cutoff, any historical date",
+    "contribution": "discounted gain of hits of the given type / total user IDCG",
+    "micro": "sum of hits / sum of targets; each user-ISIN pair has equal weight",
+    "catalog_coverage": "distinct items recommended across users / eligible catalog size",
+    "recall": "macro over all users, zero for empty denominator; nonempty excludes zero denominators of the metric"
+  },
+  "rank_timing": "cached Original copy; stable partition for Repeat-first; semantic case prep + shared HW3 scoring + individual full ordering",
+  "preparation_seconds": 3.0507947919995786,
+  "total_seconds": 17.710877584000627,
+  "local_per_user_sha256": "5ab83fd0b22b75623d635c9c76fe05b8d4a3523b8ed4435321bca1cef0d7230b"
+}
