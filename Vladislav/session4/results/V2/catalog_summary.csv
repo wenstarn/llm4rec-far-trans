@@ -1,0 +1,4 @@
+fields,assets,distinct_tuples,singleton_groups,nonunique_assets,nonunique_asset_share,mean_group_size,median_group_size,mean_group_size_per_asset,largest_group
+four,767,143,66,701,0.9139504563233377,5.363636363636363,2,45.6857887874837,105
+four_plus_name,767,683,657,110,0.14341590612777053,1.1229868228404098,1,2.3455019556714474,22
+four_plus_name_market,767,703,677,90,0.11734028683181226,1.0910384068278804,1,1.7144719687092569,20

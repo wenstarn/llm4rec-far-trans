@@ -1,0 +1,5 @@
+cohort_users,method,two_isin_users,distinct_tuple_users,unequal_historical_scores,users_with_score_changes,max_abs_historical_score_gap,top10_order_changed_users,top10_membership_changed_users,top10_positions_changed,top10_assets_replaced,saved_scores_reproduced_exactly,ndcg_changed_users
+100,one_hot,16,14,0,0,0.0,0,0,0,0,True,0
+100,qwen3,16,14,14,14,2.55351295663786e-15,12,3,57,8,True,0
+2000,one_hot,341,295,0,0,0.0,0,0,0,0,True,0
+2000,qwen3,341,295,287,287,2.7755575615628914e-15,255,75,1337,209,True,10

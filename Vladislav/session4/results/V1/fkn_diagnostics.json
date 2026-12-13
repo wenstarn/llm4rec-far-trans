@@ -1,0 +1,25 @@
+{
+  "unique_tuples": 144,
+  "cache": {
+    "unique_texts": 144,
+    "cache_hits": 143,
+    "cache_misses": 1,
+    "cache_entries": 144
+  },
+  "metadata_nonmissing": {
+    "assetCategory": 785,
+    "assetSubCategory": 529,
+    "sector": 409,
+    "industry": 364
+  },
+  "verified_shared_vectors": 143,
+  "users": 433,
+  "eligible_assets": 785,
+  "excluded_rows": {
+    "reconstructed_initial_position_rows": 38019
+  },
+  "local_matches_evaluator": true,
+  "freeze_sha256": "a4eb2926e16f2920771337b8fb0694570498ea46ca248bb670003905713e1e2a",
+  "seconds_until_seal": 5.027029167000364,
+  "elapsed_seconds": 9.735506667000664
+}

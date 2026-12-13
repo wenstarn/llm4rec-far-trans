@@ -1,0 +1,8 @@
+{
+  "sealed_at_utc": "2026-12-13T16:16:05.881383+00:00",
+  "config_sha256": "a4eb2926e16f2920771337b8fb0694570498ea46ca248bb670003905713e1e2a",
+  "predictions_sha256": {
+    "one_hot": "180ecbe555f8e2062f1807e90a15d25595ca11a3825b6dd9c6e885af7c808361",
+    "qwen3": "e5a575217dc83e99bb70a5dab2defa78cb4c9f3a3a6e3f1760b0417dbc880e81"
+  }
+}

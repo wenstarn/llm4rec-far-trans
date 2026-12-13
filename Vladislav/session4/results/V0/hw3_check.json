@@ -1,0 +1,21 @@
+{
+  "original_hw3_entry_point": "Vladislav/session3/run_experiments.py::main_comparison",
+  "verified_prediction_rows_one_hot_and_qwen": {
+    "100": 2000,
+    "2000": 40000
+  },
+  "short_paired_statistics_match": true,
+  "pinned_snapshot_file_sha256": {
+    "model.safetensors": "0437e45c94563b09e13cb7a64478fc406947a93cb34a7e05870fc8dcd48e23fd",
+    "config.json": "b5bf1f51fc45be473a54718cef92448d90a1be001bf9b9a44b8c7f10a19feaa9",
+    "tokenizer.json": "def76fb086971c7867b829c23a26261e38d9d74e02139253b38aeb9df8b4b50a",
+    "tokenizer_config.json": "253153d0738ceb4c668d2eff957714dd2bea0b56de772a9fdccd96cbf517e6a0"
+  },
+  "cache_reuse": {
+    "unique_texts": 143,
+    "cache_hits": 143,
+    "cache_misses": 0,
+    "cache_entries": 143
+  },
+  "wall_seconds": 3.4873966249997466
+}

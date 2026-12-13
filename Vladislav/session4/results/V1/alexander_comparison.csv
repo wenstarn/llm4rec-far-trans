@@ -1,0 +1,21 @@
+protocol,group,users,method,metric,v1,alexander,v1_minus_alexander,reference_run,source
+development,all,2000,one_hot,ndcg_at_10,0.0387062932297533,0.0387062932297533,0.0,Alexander Stage 5,Alexsandr/experiments/review/stage5/replications.csv
+development,all,2000,qwen3,ndcg_at_10,0.03591605563481907,0.03515088133498751,0.0007651742998315558,Alexander Stage 5,Alexsandr/experiments/review/stage5/replications.csv
+development,all,2000,one_hot,ndcg_at_10,0.0387062932297533,0.0387062932297533,0.0,Alexander Stage 6.5.4A,research/stage654a_report.md
+development,all,2000,qwen3,ndcg_at_10,0.03591605563481907,0.03533191489818163,0.0005841407366374354,Alexander Stage 6.5.4B CUDA,research/stage654b_report.md
+fkn,all,433,one_hot,ndcg_at_10,0.2552397071099603,0.25497909477428155,0.00026061233567875597,Stage 6.5.4A,research/master_results.csv
+fkn,all,433,one_hot,recall_at_10,0.30513227322640496,0.30455490602086227,0.0005773672055426893,Stage 6.5.4A,research/master_results.csv
+fkn,all,433,one_hot,repeat_recall_at_10,0.41100038021644003,0.41100038021644,5.551115123125783e-17,Stage 6.5.4A,research/master_results.csv
+fkn,all,433,one_hot,novel_recall_at_10,0.06566592690010412,0.06461107457942901,0.0010548523206751065,Stage 6.5.4A,research/master_results.csv
+fkn,all,433,qwen3,ndcg_at_10,0.21146575568303208,0.21155038374590462,-8.462806287254376e-05,Stage 6.5.4B CUDA,research/master_results.csv
+fkn,all,433,qwen3,recall_at_10,0.23944877896786604,0.24102050080517678,-0.0015717218373107467,Stage 6.5.4B CUDA,research/master_results.csv
+fkn,all,433,qwen3,repeat_recall_at_10,0.316010296124093,0.3194996698905448,-0.0034893737664518087,Stage 6.5.4B CUDA,research/master_results.csv
+fkn,all,433,qwen3,novel_recall_at_10,0.06572483423749247,0.06527275467148884,0.000452079566003627,Stage 6.5.4B CUDA,research/master_results.csv
+fkn,1-5,56,one_hot,ndcg_at_10,0.39626410133800494,0.39626410133800494,0.0,Stage 6.5.4A,research/analysis/segments/segment_metrics.csv
+fkn,1-5,56,one_hot,recall_at_10,0.452125850340136,0.452125850340136,0.0,Stage 6.5.4A,research/analysis/segments/segment_metrics.csv
+fkn,1-5,56,one_hot,repeat_recall_at_10,0.8806306306306306,0.8806306306306305,1.1102230246251565e-16,Stage 6.5.4A,research/analysis/segments/segment_metrics.csv
+fkn,1-5,56,one_hot,novel_recall_at_10,0.1025925925925926,0.10259259259259258,1.3877787807814457e-17,Stage 6.5.4A,research/analysis/segments/segment_metrics.csv
+fkn,1-5,56,qwen3,ndcg_at_10,0.32941937826655304,0.33388709419264156,-0.004467715926088522,Stage 6.5.4B CUDA,research/analysis/segments/segment_metrics.csv
+fkn,1-5,56,qwen3,recall_at_10,0.351828231292517,0.35778061224489793,-0.005952380952380931,Stage 6.5.4B CUDA,research/analysis/segments/segment_metrics.csv
+fkn,1-5,56,qwen3,repeat_recall_at_10,0.6283783783783784,0.6554054054054054,-0.027027027027026973,Stage 6.5.4B CUDA,research/analysis/segments/segment_metrics.csv
+fkn,1-5,56,qwen3,novel_recall_at_10,0.15074074074074073,0.15074074074074073,0.0,Stage 6.5.4B CUDA,research/analysis/segments/segment_metrics.csv

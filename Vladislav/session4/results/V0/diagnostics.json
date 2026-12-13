@@ -1,0 +1,309 @@
+{
+  "cohorts": {
+    "100": {
+      "protocol_sha256": "50efd4aeb415ba6f0c66dd0793a7c2033cdc32a42b86b58eebbca3e81eaf3417",
+      "short_history_sizes": {
+        "1": 40,
+        "2": 16,
+        "3": 7
+      },
+      "rankings_checked": 600
+    },
+    "2000": {
+      "protocol_sha256": "3340b8ae5c87987afba9adaa93902159d7c7106734ed1ac9dd78e32995a4470c",
+      "short_history_sizes": {
+        "1": 847,
+        "2": 341,
+        "3": 190
+      },
+      "rankings_checked": 12000
+    }
+  },
+  "source_sha256": {
+    "transactions.csv": "358871fa1311a802799df86e56c3d633513566965b01412d058e0f8fbe6cd54b",
+    "asset_information.csv": "33f9897b14087068fba53a0bc9e24a0031b096bd3ad3e977e534153f29b7a590",
+    "customer_information.csv": "c4ad52ebca90e32bf3df5eb64f362b7a3437b77d978b22627cc46927fe7064af",
+    "close_prices.csv": "6ba1fe8390b31dfb3ab4e3e824910f9e8da4684cb6074cdb82eb6422a323656d"
+  },
+  "cutoff": "2021-06-01",
+  "end_exclusive": "2021-07-01",
+  "eligible_assets": 767,
+  "unique_metadata_tuples": 143,
+  "metadata_nonmissing_asset_counts": {
+    "assetCategory": 767,
+    "assetSubCategory": 514,
+    "sector": 401,
+    "industry": 356
+  },
+  "metadata_fields": [
+    "assetCategory",
+    "assetSubCategory",
+    "sector",
+    "industry"
+  ],
+  "text_template": "far-trans-four-fields-v1",
+  "missing_value": "[MISSING]",
+  "score_dtype": "float64 (four-field arms)",
+  "excluded_transactions": {
+    "reconstructed_initial_position_rows": 38019
+  },
+  "past_only_checks": {
+    "latest_asset_metadata": "2021-05-26",
+    "latest_profile": "2021-05-31",
+    "latest_retained_event": "2021-05-31",
+    "event_buy_counts_match_loader": true,
+    "repeat_allowed": true
+  },
+  "paired_qwen3_minus_one_hot": {
+    "100": {
+      "all": {
+        "users": 100,
+        "wins": 3,
+        "losses": 2,
+        "ties": 95,
+        "mean_paired_difference": 0.008464068409047414
+      },
+      "short_history": {
+        "users": 63,
+        "wins": 0,
+        "losses": 0,
+        "ties": 63,
+        "mean_paired_difference": 0.0
+      },
+      "short_history_nonempty": {
+        "users": 1,
+        "wins": 0,
+        "losses": 0,
+        "ties": 1,
+        "mean_paired_difference": 0.0
+      }
+    },
+    "2000": {
+      "all": {
+        "users": 2000,
+        "wins": 45,
+        "losses": 64,
+        "ties": 1891,
+        "mean_paired_difference": -0.002790237594934236
+      },
+      "short_history": {
+        "users": 1378,
+        "wins": 7,
+        "losses": 13,
+        "ties": 1358,
+        "mean_paired_difference": -0.001328474832208798
+      },
+      "short_history_nonempty": {
+        "users": 55,
+        "wins": 7,
+        "losses": 13,
+        "ties": 35,
+        "mean_paired_difference": -0.033284333068794976
+      }
+    }
+  },
+  "encoder": {
+    "cache": {
+      "unique_texts": 143,
+      "cache_hits": 0,
+      "cache_misses": 143,
+      "cache_entries": 143
+    },
+    "cache_file": "b01c6e903ae9f070569a920822e1cf0b393461b2d8ec1df173b050502c7b064e.pt",
+    "cache_metadata": {
+      "schema": 1,
+      "model": "Qwen/Qwen3-Embedding-0.6B",
+      "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+      "features": [
+        [
+          "assetCategory",
+          "Category"
+        ],
+        [
+          "assetSubCategory",
+          "Subcategory"
+        ],
+        [
+          "sector",
+          "Sector"
+        ],
+        [
+          "industry",
+          "Industry"
+        ]
+      ],
+      "settings": {
+        "device": "mps",
+        "dtype": "float16",
+        "attn_implementation": "sdpa",
+        "batch_size": 8,
+        "torch_threads": 4,
+        "seed": 42,
+        "padding_side": "left",
+        "pooling": "last nonpadding token",
+        "normalization_dtype": "float32",
+        "embedding_dimensions": 1024,
+        "context_limit": 8192,
+        "instruction": null,
+        "chat_template": false,
+        "use_cache": false
+      },
+      "versions": {
+        "torch": "2.11.0",
+        "transformers": "4.57.6",
+        "tokenizers": "0.22.2"
+      },
+      "encoder_source_sha256": "d09f34c07e187893ed15e1263348a55cd08f74bd15116bed86c93951f27b4a17",
+      "template": "far-trans-four-fields-v1"
+    },
+    "encoder": {
+      "model": "Qwen/Qwen3-Embedding-0.6B",
+      "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+      "model_loaded": true,
+      "load_seconds": 0.5841587089998939,
+      "encoding_calls": [
+        {
+          "unique_texts_encoded": 143,
+          "compute_seconds": 1.5497847079977873,
+          "end_to_end_seconds": 1.6169806669995523,
+          "batches": [
+            {
+              "assets": 8,
+              "padded_tokens": 30,
+              "compute_seconds": 0.181737541000075
+            },
+            {
+              "assets": 8,
+              "padded_tokens": 30,
+              "compute_seconds": 0.06682670899954246
+            },
+            {
+              "assets": 8,
+              "padded_tokens": 29,
+              "compute_seconds": 0.10301912500017352
+            },
+            {
+              "assets": 8,
+              "padded_tokens": 29,
+              "compute_seconds": 0.06589795899981254
+            },
+            {
+              "assets": 8,
+              "padded_tokens": 28,
+              "compute_seconds": 0.09677233399997931
+            },
+            {
+              "assets": 8,
+              "padded_tokens": 28,
+              "compute_seconds": 0.06279416600045806
+            },
+            {
+              "assets": 8,
+              "padded_tokens": 30,
+              "compute_seconds": 0.06676049999987299
+            },
+            {
+              "assets": 8,
+              "padded_tokens": 29,
+              "compute_seconds": 0.0664926249992277
+            },
+            {
+              "assets": 8,
+              "padded_tokens": 29,
+              "compute_seconds": 0.06811499999912485
+            },
+            {
+              "assets": 8,
+              "padded_tokens": 33,
+              "compute_seconds": 0.11357162500007689
+            },
+            {
+              "assets": 8,
+              "padded_tokens": 31,
+              "compute_seconds": 0.10305375000007189
+            },
+            {
+              "assets": 8,
+              "padded_tokens": 33,
+              "compute_seconds": 0.07587466699987999
+            },
+            {
+              "assets": 8,
+              "padded_tokens": 29,
+              "compute_seconds": 0.0723861249998663
+            },
+            {
+              "assets": 8,
+              "padded_tokens": 29,
+              "compute_seconds": 0.06685320800079353
+            },
+            {
+              "assets": 8,
+              "padded_tokens": 30,
+              "compute_seconds": 0.07862974999989092
+            },
+            {
+              "assets": 8,
+              "padded_tokens": 29,
+              "compute_seconds": 0.07103554100012843
+            },
+            {
+              "assets": 8,
+              "padded_tokens": 27,
+              "compute_seconds": 0.09825270799956343
+            },
+            {
+              "assets": 7,
+              "padded_tokens": 27,
+              "compute_seconds": 0.09171137499924953
+            }
+          ]
+        }
+      ],
+      "snapshot": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3"
+    }
+  },
+  "environment": {
+    "python": "3.12.14",
+    "arch": "arm64",
+    "macos": "15.1",
+    "numpy": "2.5.5",
+    "torch": "2.11.0",
+    "memory_gib": 48,
+    "pythonhashseed": "0"
+  },
+  "determinism": {
+    "compared_to_independent_run": true,
+    "sha256": {
+      "100/one_hot_scores.npy": "448ca9e0178eec1a5565fe2c442be2ba700c38633765f60c40357f751b500087",
+      "100/per_user.csv": "18d6a7bdb8ebbad23925ac0e892c0978fe44c76dda7034eeddb1243ae161f199",
+      "100/protocol.json": "df787347c013740822aeaa2ea17688e975fe46f608f14aea53235ac76fe58f99",
+      "100/qwen3_scores.npy": "703bccb06cec2b4ffcf2d96879ba3bcb77bcf2a695104a9c06dc293f5ab0f56c",
+      "100/rankings.csv": "876861bc137c9bb20596120ec41dc798881ebbbc1a6c5e96dd1d8b7677845618",
+      "2000/one_hot_scores.npy": "2677d4ec9deb16ce523afe51d3f845f1a21a2c19d5a952542154f13a01973bed",
+      "2000/per_user.csv": "643261030a04f865bf757ae01efcbeeb3b8dba0a85ad7adab15bc1f519496e42",
+      "2000/protocol.json": "9dc0411d8148d5ca2f0d00e126577e0c9de0da5e4828428a9f0637f1b64e8a5b",
+      "2000/qwen3_scores.npy": "7f0619c255bc3b5a1a601dce6f7c3c64e3ecb76ddb3d86275731eb5268b0bb8c",
+      "2000/rankings.csv": "a3ec1a73b08f6eb1baaa442a1f6b766f0ee8a5ce5ab043fcdbe2809c0cfb99e0",
+      "cbf.npy": "45aa87db12921a736f5d6077a47c1e707d8820599e5f10f1fb0c283b892cc17e",
+      "evaluation_inputs.json": "4fccf610d15a7c959fc957570d5e37870c9dd883016c306d20cfa7892bedb911",
+      "latest_buy.npy": "a4a5971c5890df6be30361a944c919177822b4ec238927d98fac9ba60bc47ead",
+      "latest_buy_or_sell.npy": "c6d023ffc46d611e3f4e0f6f4c32ba09bbfa8fad236148af59fe688fe8409de6",
+      "metadata.json": "bad6d5d5598c0e905ae31a67334b62c3957d490e50f6e025575704c6eb7f97bf",
+      "one_hot_vectors.npy": "88407f6541a136eec53a5bcb2050f5e4ea3a708cad2bbb16926b45f59eb731e5",
+      "popularity.npy": "015af406b537bd41d3748cca43a3f4e680dc5f06ca193f35eb337ae5093060df",
+      "qwen3_vectors.npy": "6f43d769562a0254d2698a0c1040f4802bb75f3df6ae57663a9103f7bfca3aad"
+    }
+  },
+  "timings_seconds": {
+    "load_hashes_roster_popularity_seconds": 1.4561102080006094,
+    "cbf_score_seconds": 1.06694916700053,
+    "both_recency_scores_seconds": 0.01811458300016966,
+    "qwen_cache_and_inference_seconds": 3.4040570830002252,
+    "100_one_hot_score_rank_export_seconds": 0.017348624999613094,
+    "100_qwen3_score_rank_export_seconds": 0.021480917000189947,
+    "2000_one_hot_score_rank_export_seconds": 0.34911620800085075,
+    "2000_qwen3_score_rank_export_seconds": 0.4023494170005506,
+    "pipeline_wall": 11.810403583999687
+  }
+}

@@ -1,0 +1,11 @@
+assetCategory,assetSubCategory,sector,industry,assets,catalog_share
+MTF,Equity,[MISSING],[MISSING],105,0.13689700130378096
+MTF,Bond,[MISSING],[MISSING],98,0.12777053455019557
+MTF,Other,[MISSING],[MISSING],70,0.09126466753585398
+Stock,[MISSING],[MISSING],[MISSING],56,0.07301173402868318
+Bond,Corporate,Corporate,Banks,54,0.07040417209908735
+Bond,Government,Sovereign,[MISSING],43,0.0560625814863103
+MTF,Money Market,[MISSING],[MISSING],14,0.018252933507170794
+Bond,Corporate,Corporate,Oil and Gas Extraction and Refining,12,0.01564537157757497
+Stock,[MISSING],Consumer Cyclical,Textile Manufacturing,11,0.014341590612777053
+Stock,[MISSING],Industrials,Marine Shipping,9,0.011734028683181226

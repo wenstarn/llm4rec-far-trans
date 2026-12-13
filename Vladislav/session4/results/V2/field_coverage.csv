@@ -1,0 +1,7 @@
+field,assets,filled,coverage,distinct_filled_values
+assetCategory,767,767,1.0,3
+assetSubCategory,767,514,0.6701434159061278,10
+sector,767,401,0.5228161668839635,15
+industry,767,356,0.4641460234680574,115
+assetName,767,744,0.970013037809648,676
+marketID,767,767,1.0,37

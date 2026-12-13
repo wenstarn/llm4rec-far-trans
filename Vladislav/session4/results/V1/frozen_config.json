@@ -1,0 +1,146 @@
+{
+  "frozen_at_utc": "2026-12-13T16:16:00.706657+00:00",
+  "configuration": {
+    "methods": [
+      "one_hot",
+      "qwen3"
+    ],
+    "variant": "V0 original",
+    "protocol": {
+      "cutoff": "2021-09-01",
+      "end_exclusive": "2021-10-31",
+      "horizon_days": 60,
+      "cohort": "warm",
+      "users_file": "users.txt",
+      "users_sha256": "eaf915bb84a1c9753164745544a62c3e555fbf45f992a9d002f6b4e84a8a000a",
+      "users": 433,
+      "eligible_assets": 785,
+      "nonempty_truth": 433,
+      "selection": "As-of customer metadata; at least one eligible Buy in the selection history window and at least three distinct eligible Buy ISINs in the evaluation window. No prefilter by another course roster.",
+      "repeat_allowed": true,
+      "k": 10,
+      "empty_truth": "zero in primary mean; none in the official list",
+      "source_sha256": {
+        "transactions.csv": "358871fa1311a802799df86e56c3d633513566965b01412d058e0f8fbe6cd54b",
+        "asset_information.csv": "33f9897b14087068fba53a0bc9e24a0031b096bd3ad3e977e534153f29b7a590",
+        "customer_information.csv": "c4ad52ebca90e32bf3df5eb64f362b7a3437b77d978b22627cc46927fe7064af",
+        "close_prices.csv": "6ba1fe8390b31dfb3ab4e3e824910f9e8da4684cb6074cdb82eb6422a323656d"
+      },
+      "protocol_id": "far-trans-gsb-fkn-final-433-v1",
+      "official_cohorts": [
+        "GSB",
+        "FKN"
+      ],
+      "selection_history_start": "2021-06-01",
+      "selection_min_distinct_eval_buys": 3,
+      "selection_result_sha256": "44ec5a854cea636a5ea6e02f95bdc65616ab42c515abd964cc96cfe73f8330f3"
+    },
+    "features": [
+      "assetCategory",
+      "assetSubCategory",
+      "sector",
+      "industry"
+    ],
+    "missing": "[MISSING]",
+    "template": "far-trans-four-fields-v1",
+    "encoder": {
+      "schema": 1,
+      "model": "Qwen/Qwen3-Embedding-0.6B",
+      "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+      "features": [
+        [
+          "assetCategory",
+          "Category"
+        ],
+        [
+          "assetSubCategory",
+          "Subcategory"
+        ],
+        [
+          "sector",
+          "Sector"
+        ],
+        [
+          "industry",
+          "Industry"
+        ]
+      ],
+      "settings": {
+        "device": "mps",
+        "dtype": "float16",
+        "attn_implementation": "sdpa",
+        "batch_size": 8,
+        "torch_threads": 4,
+        "seed": 42,
+        "padding_side": "left",
+        "pooling": "last nonpadding token",
+        "normalization_dtype": "float32",
+        "embedding_dimensions": 1024,
+        "context_limit": 8192,
+        "instruction": null,
+        "chat_template": false,
+        "use_cache": false
+      },
+      "versions": {
+        "torch": "2.11.0",
+        "transformers": "4.57.6",
+        "tokenizers": "0.22.2"
+      },
+      "encoder_source_sha256": "d09f34c07e187893ed15e1263348a55cd08f74bd15116bed86c93951f27b4a17",
+      "template": "far-trans-four-fields-v1"
+    },
+    "cache_file": "b01c6e903ae9f070569a920822e1cf0b393461b2d8ec1df173b050502c7b064e.pt",
+    "v0_input_sha256": {
+      "metadata.json": "bad6d5d5598c0e905ae31a67334b62c3957d490e50f6e025575704c6eb7f97bf",
+      "qwen3_vectors.npy": "6f43d769562a0254d2698a0c1040f4802bb75f3df6ae57663a9103f7bfca3aad"
+    },
+    "snapshot_sha256": {
+      "model.safetensors": "0437e45c94563b09e13cb7a64478fc406947a93cb34a7e05870fc8dcd48e23fd",
+      "config.json": "b5bf1f51fc45be473a54718cef92448d90a1be001bf9b9a44b8c7f10a19feaa9",
+      "tokenizer.json": "def76fb086971c7867b829c23a26261e38d9d74e02139253b38aeb9df8b4b50a",
+      "tokenizer_config.json": "253153d0738ceb4c668d2eff957714dd2bea0b56de772a9fdccd96cbf517e6a0"
+    },
+    "code_and_package_sha256": {
+      "Vladislav/session4/official_v1.py": "03bf19042fb24a5a2dbe4bd69e49dfda6e719a3e6febf48a636584beffc31577",
+      "Vladislav/session4/run.py": "f43881dd06f4fccac8ff9da3e36d107bf4279fa852538e16236ea67bb89aea73",
+      "Vladislav/session4/analyze.py": "cd1e7a0b609272cbf7f099652d9b7bc291ff9e19fa692f1be176717fe6c97e74",
+      "Vladislav/session2/run_embeddings.py": "0edc7e70d9170a06dd9bd24f3479cc6d0d07a92992297981bff53590262ce7fe",
+      "Ivan/session2/embedding_reranker.py": "a60a798f0c9f1c0c450af09429328eeca93b73c8cac4b7a9fb1938fe8f1448c5",
+      "Ivan/session2/experiments/benchmark_embeddings.py": "d09f34c07e187893ed15e1263348a55cd08f74bd15116bed86c93951f27b4a17",
+      "shared/FAR_Trans_GSB_FKN_Final_433_v2/fkn_final_evaluate.py": "f1d0db35c230da6630ed66a3005d1c8efd47f5bc0c5c2a2b41cbace205f76e1e",
+      "shared/FAR_Trans_GSB_FKN_Final_433_v2/far_trans_starter/starter.py": "c19b21adeb824737d09835fb5b8818e2d310fee83e5af909eaf8897ea1705b24",
+      "shared/FAR_Trans_GSB_FKN_Final_433_v2/protocol.json": "6bd2b7ef52c4e213f82537c73247e8d920ffcaa8430bff7153015ec23ea764a9",
+      "shared/FAR_Trans_GSB_FKN_Final_433_v2/users.txt": "eaf915bb84a1c9753164745544a62c3e555fbf45f992a9d002f6b4e84a8a000a"
+    },
+    "history": "all distinct eligible Buy ISINs strictly before cutoff; one vote per ISIN",
+    "catalog": "full, repeats allowed",
+    "ordering": "FP64 cosine desc, global past buyers desc, ISIN asc",
+    "cache_policy": "copy private June four-field cache; reuse exact text; encode only missing texts",
+    "primary": "paired mean nDCG@10 difference qwen3 minus one_hot for 1-3 distinct historical Buy ISINs",
+    "subgroups": [
+      "all",
+      "1-3",
+      "1",
+      "2",
+      "3"
+    ],
+    "truth_filters": [
+      "all",
+      "nonempty"
+    ],
+    "metrics": [
+      "nDCG@10",
+      "Recall@10",
+      "Repeat Recall@10 | repeat target",
+      "Novel Recall@10 | novel target"
+    ],
+    "bootstrap": {
+      "paired_unit": "user",
+      "resamples": 1000,
+      "seed": 42,
+      "interval": "95% percentile",
+      "order": "fixed protocol roster, filtered to group and metric denominator"
+    },
+    "sensitivity": "June development only"
+  }
+}

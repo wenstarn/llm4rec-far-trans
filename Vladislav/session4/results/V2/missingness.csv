@@ -1,0 +1,7 @@
+grouping,stratum,assets,distinct_tuples,singleton_groups,nonunique_assets,nonunique_asset_share,mean_group_size,median_group_size,mean_group_size_per_asset,largest_group
+completeness,complete,161,50,29,132,0.8198757763975155,3.22,1.0,21.024844720496894,54
+completeness,incomplete,606,93,37,569,0.9389438943894389,6.516129032258065,2,52.23762376237624,105
+missing_count,0,161,50,29,132,0.8198757763975155,3.22,1.0,21.024844720496894,54
+missing_count,1,238,80,34,204,0.8571428571428571,2.975,2.0,11.235294117647058,43
+missing_count,2,312,12,3,309,0.9903846153846154,26.0,5.5,82.83974358974359,105
+missing_count,3,56,1,0,56,1.0,56.0,56,56.0,56

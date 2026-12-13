@@ -1,0 +1,24 @@
+{
+  "variant": "two_isin_tie",
+  "v0_input_sha256": {
+    "100/one_hot_scores.npy": "448ca9e0178eec1a5565fe2c442be2ba700c38633765f60c40357f751b500087",
+    "100/per_user.csv": "18d6a7bdb8ebbad23925ac0e892c0978fe44c76dda7034eeddb1243ae161f199",
+    "100/protocol.json": "df787347c013740822aeaa2ea17688e975fe46f608f14aea53235ac76fe58f99",
+    "100/qwen3_scores.npy": "703bccb06cec2b4ffcf2d96879ba3bcb77bcf2a695104a9c06dc293f5ab0f56c",
+    "100/rankings.csv": "876861bc137c9bb20596120ec41dc798881ebbbc1a6c5e96dd1d8b7677845618",
+    "2000/one_hot_scores.npy": "2677d4ec9deb16ce523afe51d3f845f1a21a2c19d5a952542154f13a01973bed",
+    "2000/per_user.csv": "643261030a04f865bf757ae01efcbeeb3b8dba0a85ad7adab15bc1f519496e42",
+    "2000/protocol.json": "9dc0411d8148d5ca2f0d00e126577e0c9de0da5e4828428a9f0637f1b64e8a5b",
+    "2000/qwen3_scores.npy": "7f0619c255bc3b5a1a601dce6f7c3c64e3ecb76ddb3d86275731eb5268b0bb8c",
+    "2000/rankings.csv": "a3ec1a73b08f6eb1baaa442a1f6b766f0ee8a5ce5ab043fcdbe2809c0cfb99e0",
+    "cbf.npy": "45aa87db12921a736f5d6077a47c1e707d8820599e5f10f1fb0c283b892cc17e",
+    "evaluation_inputs.json": "4fccf610d15a7c959fc957570d5e37870c9dd883016c306d20cfa7892bedb911",
+    "latest_buy.npy": "a4a5971c5890df6be30361a944c919177822b4ec238927d98fac9ba60bc47ead",
+    "latest_buy_or_sell.npy": "c6d023ffc46d611e3f4e0f6f4c32ba09bbfa8fad236148af59fe688fe8409de6",
+    "metadata.json": "bad6d5d5598c0e905ae31a67334b62c3957d490e50f6e025575704c6eb7f97bf",
+    "one_hot_vectors.npy": "88407f6541a136eec53a5bcb2050f5e4ea3a708cad2bbb16926b45f59eb731e5",
+    "popularity.npy": "015af406b537bd41d3748cca43a3f4e680dc5f06ca193f35eb337ae5093060df",
+    "qwen3_vectors.npy": "6f43d769562a0254d2698a0c1040f4802bb75f3df6ae57663a9103f7bfca3aad"
+  },
+  "elapsed_seconds": 1.9335576670000592
+}

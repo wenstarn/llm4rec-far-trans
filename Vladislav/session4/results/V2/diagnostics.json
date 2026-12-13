@@ -1,0 +1,48 @@
+{
+  "protocol_hash": "3340b8ae5c87987afba9adaa93902159d7c7106734ed1ac9dd78e32995a4470c",
+  "cutoff": "2021-06-01",
+  "end_exclusive": "2021-07-01",
+  "cohorts": {
+    "all": 2000,
+    "nonempty": 234,
+    "short": 1378,
+    "short_nonempty": 55
+  },
+  "catalog_assets": 767,
+  "structurally_unreachable_assets": 373,
+  "structurally_unreachable_asset_share": 0.4863102998696219,
+  "eligible_target_pairs": 553,
+  "rankings_checked": 6000,
+  "method_target_pairs_classified": 1659,
+  "v0_inputs_sha256": {
+    "metadata.json": "bad6d5d5598c0e905ae31a67334b62c3957d490e50f6e025575704c6eb7f97bf",
+    "popularity.npy": "015af406b537bd41d3748cca43a3f4e680dc5f06ca193f35eb337ae5093060df",
+    "evaluation_inputs.json": "4fccf610d15a7c959fc957570d5e37870c9dd883016c306d20cfa7892bedb911",
+    "2000/protocol.json": "9dc0411d8148d5ca2f0d00e126577e0c9de0da5e4828428a9f0637f1b64e8a5b",
+    "2000/rankings.csv": "a3ec1a73b08f6eb1baaa442a1f6b766f0ee8a5ce5ab043fcdbe2809c0cfb99e0",
+    "2000/per_user.csv": "643261030a04f865bf757ae01efcbeeb3b8dba0a85ad7adab15bc1f519496e42",
+    "2000/one_hot_scores.npy": "2677d4ec9deb16ce523afe51d3f845f1a21a2c19d5a952542154f13a01973bed",
+    "2000/qwen3_scores.npy": "7f0619c255bc3b5a1a601dce6f7c3c64e3ecb76ddb3d86275731eb5268b0bb8c"
+  },
+  "asset_information_sha256": "33f9897b14087068fba53a0bc9e24a0031b096bd3ad3e977e534153f29b7a590",
+  "v01_inputs_sha256": {
+    "qwen3_scores.npy": "1d452c63f43377c13f6eca92a280f11a9c74f1faaeaa2feab6503c1b8fee00c4",
+    "rankings.csv": "63d623fa134345001ced872078441226741d45b6c1dd4d0de0121c742eeb0092",
+    "per_user.csv": "09047ff6420bc9c21f8723398356df4f62aa15ae3fbbd65a6ef07c196f814d91"
+  },
+  "previous_artifacts_unchanged": true,
+  "previous_stage_fingerprints": {
+    "V0": {
+      "files": 47,
+      "sha256": "d962d957ff09563f632c9042f77550b92d1a525884d1f719967506337ed62e6e"
+    },
+    "V0.1": {
+      "files": 14,
+      "sha256": "65d06708cb924449e9f52eea0d20bfb262156fc5c0c08ea50c03b76fc99f7d6b"
+    },
+    "V1": {
+      "files": 20,
+      "sha256": "1f8eebb65e904020cf39aff2eb8e53516ace6c5063cd7be09f044e5a3c633212"
+    }
+  }
+}
