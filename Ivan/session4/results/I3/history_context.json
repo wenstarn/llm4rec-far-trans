@@ -1,0 +1,50 @@
+{
+  "retained_pre_cutoff_buys": 25276,
+  "distinct_historical_pairs": 7570,
+  "users_with_equal_latest_dates": 507,
+  "eligible_relevant_pairs": 553,
+  "nonempty": 234,
+  "max_history_day": "2021-05-31",
+  "relevant_pairs_outside_top50": {
+    "e29_original": 78,
+    "e29_generated": 80
+  },
+  "constant_signal_rows": {
+    "e29_original": {
+      "e29": 0,
+      "maxsim_d1": 0,
+      "meansim_d1": 0,
+      "recent_d1": 8,
+      "maxsim_d3": 0,
+      "meansim_d3": 0,
+      "recent_d3": 5,
+      "maxsim_d5": 0,
+      "meansim_d5": 0,
+      "recent_d5": 5,
+      "maxsim_d10": 0,
+      "meansim_d10": 0,
+      "recent_d10": 5,
+      "maxsim_dall": 0,
+      "meansim_dall": 0,
+      "recent_dall": 5
+    },
+    "e29_generated": {
+      "e29": 0,
+      "maxsim_d1": 0,
+      "meansim_d1": 0,
+      "recent_d1": 9,
+      "maxsim_d3": 0,
+      "meansim_d3": 0,
+      "recent_d3": 5,
+      "maxsim_d5": 0,
+      "meansim_d5": 0,
+      "recent_d5": 5,
+      "maxsim_d10": 0,
+      "meansim_d10": 0,
+      "recent_d10": 5,
+      "maxsim_dall": 0,
+      "meansim_dall": 0,
+      "recent_dall": 5
+    }
+  }
+}

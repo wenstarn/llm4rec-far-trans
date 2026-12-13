@@ -1,0 +1,138 @@
+{
+  "stage": "I3",
+  "cutoff": "2021-06-01",
+  "end_exclusive": "2021-07-01",
+  "users": 2000,
+  "nonempty": 234,
+  "catalog": 767,
+  "seed": 42,
+  "alphas": [
+    0.025,
+    0.1,
+    1.0
+  ],
+  "depths": [
+    1,
+    3,
+    5,
+    10,
+    "all"
+  ],
+  "primary": null,
+  "pools": {
+    "e29_original": {
+      "i0_npz_sha256": "d248b8da06b0a3ac994e5e3d00d880b6424116f4e299d55bf3d7399cc1b80cdf",
+      "i1_npz_sha256": "ab44d4871bac78f9168036ba604ea483ad0397d8f0e236504f98f7ff34601c1e",
+      "input_order_sha256": "578b8798a09b505d1c364a94b801175a6886f3de2092d9b7fdbeaaebcac90c7b",
+      "constant_e29_users": 0,
+      "i0_endpoint_arms": 0,
+      "i1_endpoint_arms": 3,
+      "depth5_i2_exact_arms": 9,
+      "output_sha256": "cbb9c9463a81505604c01f9078b51005c516a9076d4448239fe01d7c3385f6fe",
+      "seconds": 14.5894383750001
+    },
+    "e29_generated": {
+      "i0_npz_sha256": "e7aab240b5415d085cf6b5520a6bb97b745b87bec70edb3beecfb0910451fc97",
+      "i1_npz_sha256": "0ffffbc746057baf9ff74b3e4cf1143e29b603632bea4f82f111111ec4c2536d",
+      "input_order_sha256": "2b65fa2419616fe23a56a3014045ee47de3f6c3e12924d9e46ca41e437e7d9d0",
+      "constant_e29_users": 0,
+      "i0_endpoint_arms": 0,
+      "i1_endpoint_arms": 3,
+      "depth5_i2_exact_arms": 9,
+      "output_sha256": "53a1ab3106e90270b53f5fa934263115e8011d07dbab2af7f39b525cbc414e50",
+      "seconds": 12.191832374999649
+    }
+  },
+  "source_sha256": {
+    "transactions.csv": "358871fa1311a802799df86e56c3d633513566965b01412d058e0f8fbe6cd54b",
+    "asset_information.csv": "33f9897b14087068fba53a0bc9e24a0031b096bd3ad3e977e534153f29b7a590",
+    "customer_information.csv": "c4ad52ebca90e32bf3df5eb64f362b7a3437b77d978b22627cc46927fe7064af",
+    "close_prices.csv": "6ba1fe8390b31dfb3ab4e3e824910f9e8da4684cb6074cdb82eb6422a323656d"
+  },
+  "users_sha256": "112844e721fdd71aaf08150199af36f9a2c5e64a336b9b86ce1e00a72615838a",
+  "truth_sha256": "f75241dbe15ed5e14dee03ac190ed9e80c2d40f1029d6a9beee6677d23923949",
+  "catalog_sha256": "7a4d9b31858f39dbcaae5b279bc6d225e51a5d21c6f616d6f7f1260f2bbf6701",
+  "embedding_sha256": "95f7deed27df701ed67a6530e16f9016e69558be874d10364bcfb74c64dd253e",
+  "model": {
+    "schema": 1,
+    "model": "Qwen/Qwen3-Embedding-0.6B",
+    "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+    "features": [
+      [
+        "assetName",
+        "Asset name"
+      ],
+      [
+        "assetCategory",
+        "Category"
+      ],
+      [
+        "assetSubCategory",
+        "Subcategory"
+      ],
+      [
+        "sector",
+        "Sector"
+      ],
+      [
+        "industry",
+        "Industry"
+      ],
+      [
+        "marketID",
+        "Market"
+      ]
+    ],
+    "settings": {
+      "device": "mps",
+      "dtype": "float16",
+      "attn_implementation": "sdpa",
+      "batch_size": 8,
+      "torch_threads": 4,
+      "seed": 42,
+      "padding_side": "left",
+      "pooling": "last nonpadding token",
+      "normalization_dtype": "float32",
+      "embedding_dimensions": 1024,
+      "context_limit": 8192,
+      "instruction": null,
+      "chat_template": false,
+      "use_cache": false
+    },
+    "versions": {
+      "torch": "2.11.0",
+      "transformers": "4.57.6",
+      "tokenizers": "0.22.2"
+    },
+    "encoder_source_sha256": "d09f34c07e187893ed15e1263348a55cd08f74bd15116bed86c93951f27b4a17"
+  },
+  "inputs": {
+    "I0": "2be88159d81ca4f7c681a90bd2ca9b85a4356f83dace6ba391a947e2987f60e7",
+    "I1": "21a0b28a762f9fbc53267acd09a23cf70de6573779c24c974f5b019461312bb3",
+    "I2": "38b0e9ce29a743e087f8df36b34a1c003f259956cced561d4129fdb548dde88b"
+  },
+  "code_sha256": {
+    "Ivan/session4/fusion.py": "120535c145bba69082758c726ad0329515753e5695ac015ee050744fca430c69",
+    "Ivan/session4/fusion_metrics.py": "7086d61473c96a7e3ccd9bff26a0f6258678f60b9412e5966f7adb9cfb03dbaf",
+    "Ivan/session4/i1.py": "53195a6e81cc57ddf8d5e56e3a90d920024b62ebd68c6f02ce2003de27b250a7",
+    "Ivan/session4/ivan.py": "e5b46d5a8b79e2d3bee823c7da3b0ab2c8f36cb8712b08ca636aa3a69adb154f",
+    "Ivan/session2/experiments/benchmark_embeddings.py": "d09f34c07e187893ed15e1263348a55cd08f74bd15116bed86c93951f27b4a17",
+    "Ivan/session2/experiments/benchmark_mps.py": "94526c24a05c9f8c44f6d01bc035e19ba24013b0c0773cb669d338124870052c",
+    "Ivan/session4/analyze.py": "cd35b2b2b30df8f4e7cd9c94152fb10d720ad3f25fbcb045f894164018072242"
+  },
+  "versions": {
+    "python": "3.12.14",
+    "numpy": "2.5.5",
+    "torch": "2.11.0"
+  },
+  "scoring": "raw FP64 within-user Top-50 minmax; constant=0.5; stable E29 tie order; at alpha=1 Python round(raw,6)",
+  "target_groups": [
+    "last5",
+    "older",
+    "novel"
+  ],
+  "new_embeddings": 0,
+  "catboost_fits": 0,
+  "bootstrap": "paired user nDCG delta, 10000 percentile resamples, seed 42, ties at 1e-12",
+  "runtime_seconds": 30.047017374999996
+}
