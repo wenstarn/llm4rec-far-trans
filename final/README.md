@@ -1,37 +1,50 @@
-# E29 · проверка и воспроизведение
+# Reproduce the E29 predictions
 
-Единственный файл для сдачи — [predictions.csv](predictions.csv), **E29-generated-tfidf**, 4 330 строк данных и один заголовок. Официальное среднее nDCG@10 равно **0.5321461468978652**. [Результат evaluator](evaluation.json) · [Результат контроля](matched_control_evaluation.json) · [Сравнение](comparison.csv) · [Настройки](run_config.json) · [Архивные измерения](runtime.json)
+[Submission commit `b83c431`](https://github.com/wenstarn/llm4rec-far-trans/tree/b83c43102ba378a37a7de44bbe8b351cd2457cd3) · [Python entry point](../Alexsandr/src/official_final.py) · [Run configuration](run_config.json) · [Locked dependencies](../Alexsandr/uv.lock)
 
-## Что входит в комплект
+The team's [predictions.csv](predictions.csv) contains only **E29-generated-tfidf**, with one header and 4,330 data rows for 433 users. The second model provides the original-text control for the paper.
 
-- Два сохранённых CatBoost PairLogit 1.2.10, [generated](models/E29-generated-tfidf/) и [original](models/E29-original-tfidf/), 76 и 58 деревьев. Для каждого сохранены веса, параметры и история обучения. Пути в метаданных приведены относительно репозитория, хеши этих JSON обновлены. Байты моделей сохранены.
-- [Пять исторических окон](windows.json) содержат нужные для сверки поля манифестов Stage 4 и хеши исходников. Пользовательские срезы и обучающие матрицы остаются локальными.
-- [719 описаний](descriptions.json) привязаны к SHA-256 исходных текстов as-of для 785 активов. Qwen/Qwen3-1.7B, ревизия `70d244cc86ccca08cf5af4e1e306ecf908b1ad5e`. При отклонении использовался один повтор, далее исходный текст. За всю историю кэша 231 отклонённая попытка, 52 возврата к оригиналу для 73 активов, 0 возвратов Top-10. Режим `--bundle` прекращает работу при расхождении ключей, настроек или хешей. Модель Qwen и CUDA для этого режима не нужны.
-- [Официальный пакет v2](../shared/FAR_Trans_GSB_FKN_Final_433_v2/) находится в `shared/FAR_Trans_GSB_FKN_Final_433_v2/`. Команда `--bundle` по умолчанию использует его протокол, список пользователей, starter и evaluator.
+| Method | Role | Official mean nDCG@10 | Evaluator output |
+| --- | --- | ---: | --- |
+| E29-generated-tfidf | Submitted method | 0.5321461468978652 | [evaluation.json](evaluation.json) |
+| E29-original-tfidf | Matched control | 0.5296890516355106 | [matched_control_evaluation.json](matched_control_evaluation.json) |
 
-**Level B подтверждён для компактного комплекта.** В изолированной копии на CPU обе выдачи E29 побайтово совпали с исходными CSV. Использованы сохранённые веса CatBoost и 719 описаний. GPU и новые вызовы LLM не требуются. Полное переобучение (Level C) не выполнялось.
+Use **Windows PowerShell, Git, Python 3.11 and uv**. Start in the repository root and run the steps in the same PowerShell session. Step 1 works without the dataset. Steps 2 and 3 regenerate and verify both prediction files on CPU.
 
-Проверка проходила в существующем окружении Windows с Python 3.11.9. Чистую установку зависимостей по инструкции ниже отдельно не проверяли. Время в `runtime.json` относится к [архивному запуску](../research/stage653_report.md).
+## 1. Set up the environment and check the saved files
 
-## Проверить комплект без датасета
-
-Из корня клона в PowerShell. Нужны Git, Python 3.11 и uv. Зависимости зафиксированы в [uv.lock](../Alexsandr/uv.lock). Для отдельного окружения используется `.venv-bundle`. Команды ниже выполняются в одной сессии.
+For the exact version used in the paper, use a fresh Git clone at `b83c43102ba378a37a7de44bbe8b351cd2457cd3`. The `git_commit` field in [run_config.json](run_config.json) records the environment of the earlier archived run.
 
 ```powershell
 $repo = (Get-Location).Path
-Set-Location (Join-Path $repo 'Alexsandr')
-$env:UV_PROJECT_ENVIRONMENT = (Join-Path $repo 'Alexsandr/.venv-bundle')
-uv sync --frozen --group dev
+$env:UV_PROJECT_ENVIRONMENT = Join-Path $repo 'Alexsandr/.venv-bundle'
 $python = Join-Path $env:UV_PROJECT_ENVIRONMENT 'Scripts/python.exe'
-& $python -B -m pytest -q tests/test_official_bundle.py
-Set-Location $repo
+Push-Location (Join-Path $repo 'Alexsandr')
+try {
+    uv sync --frozen --group dev
+    if ($LASTEXITCODE -ne 0) { throw 'Dependency installation failed' }
+    & $python -B -m pytest -q tests/test_official_bundle.py
+    if ($LASTEXITCODE -ne 0) { throw 'Bundle checks failed' }
+} finally {
+    Pop-Location
+}
 ```
 
-Тесты проверяют официальный roster, структуру и хеш предсказаний, загрузку обеих моделей, привязку к окнам и отказ при повреждении кэша. Файлы пакета v2 и записи контрольных сумм чувствительны к переводу строк.
+Expect **3 tests to pass**. They check the official user list, prediction format and checksum, both saved models, training and validation windows, and rejection of missing or corrupted cache entries.
 
-## Повторить расчёт на CPU
+## 2. Regenerate predictions on CPU
 
-Распакуйте [FAR-Trans](https://researchdata.gla.ac.uk/1658/) в `shared/data/FAR-Trans/`. Нужны неизменённые `transactions.csv`, `asset_information.csv`, `customer_information.csv` и `close_prices.csv`. Данные не входят в Git. Из корня клона с окружением предыдущего раздела выполните следующие команды.
+Download [FAR-Trans](https://researchdata.gla.ac.uk/1658/) separately. Place the four original files directly under `shared/data/FAR-Trans/` in the repository.
+
+```text
+shared/data/FAR-Trans/
+    transactions.csv
+    asset_information.csv
+    customer_information.csv
+    close_prices.csv
+```
+
+Keep the original file bytes, including line endings. The [official protocol](../shared/FAR_Trans_GSB_FKN_Final_433_v2/protocol.json) specifies their SHA-256 hashes.
 
 ```powershell
 $env:PYTHONHASHSEED = '0'
@@ -43,20 +56,44 @@ $env:HF_HUB_OFFLINE = '1'
 Push-Location (Join-Path $repo 'Alexsandr')
 try {
     & $python -B -X faulthandler -m src.official_final --bundle
-    if ($LASTEXITCODE -ne 0) { throw 'Ошибка запуска E29' }
+    if ($LASTEXITCODE -ne 0) { throw 'E29 replay failed' }
 } finally {
     Pop-Location
 }
-foreach ($name in 'evaluation.json','matched_control_evaluation.json') {
-    $expected = Get-Content -Raw "final/$name" | ConvertFrom-Json
-    $actual = Get-Content -Raw "outputs/bundle_replay/$name" | ConvertFrom-Json
-    if ($actual.predictions_sha256 -ne $expected.predictions_sha256) {
-        throw "Расхождение SHA-256 для $name"
+```
+
+The script rebuilds features for all 785 eligible assets, fits eight collaborative filtering models on pre-cutoff events, scores both E29 variants, and runs the [official evaluator](../shared/FAR_Trans_GSB_FKN_Final_433_v2/fkn_final_evaluate.py) on each CSV. The saved CatBoost weights and cached descriptions let it run without a GPU, CUDA or new Qwen calls.
+
+The default output directory is `outputs/bundle_replay/`. A repeat run overwrites the previous replay files. To keep runs separate, pass `--output-dir` with a fresh directory and update `$out` in step 3 accordingly. Keep `--bundle` enabled. The original generation mode requires additional local archives and the language model.
+
+## 3. Verify both CSV files
+
+Compare the SHA-256 of each new CSV with the value recorded in its archived evaluator output. The printed metrics should match the table above.
+
+```powershell
+$out = Join-Path $repo 'outputs/bundle_replay'
+foreach ($prefix in '', 'matched_control_') {
+    $name = "${prefix}evaluation.json"
+    $expected = Get-Content -Raw -LiteralPath (Join-Path $repo "final/$name") -ErrorAction Stop | ConvertFrom-Json
+    $report = Get-Content -Raw -LiteralPath (Join-Path $out $name) -ErrorAction Stop
+    $actual = $report | ConvertFrom-Json
+    $csv = Join-Path $out "${prefix}predictions.csv"
+    $hash = (Get-FileHash -LiteralPath $csv -Algorithm SHA256 -ErrorAction Stop).Hash
+    if ($hash -ne $expected.predictions_sha256 -or $hash -ne $actual.predictions_sha256) {
+        throw "SHA-256 mismatch for $csv"
     }
-    $actual.metrics
+    Write-Output $report
 }
 ```
 
-[Адаптер](../Alexsandr/src/official_final.py) заново строит признаки, обучает восемь CF-компонентов, использует сохранённые описания и веса CatBoost, формирует два CSV и вызывает официальный evaluator. Путь вывода по умолчанию — `outputs/bundle_replay/`. Повторный запуск в этот каталог перезапишет результаты повтора. Для отдельного запуска укажите новый `--output-dir`. Возможны численные различия между платформами. Без `--bundle` используется исходный режим с локальными архивами и генератором.
+The expected SHA-256 for the submitted CSV is `03f08d4e4334347b54088418802a9b8fc49ccbb8c549ae44175813ae012cbdb9`.
 
-Ожидаемый SHA-256 основного файла — `03f08d4e4334347b54088418802a9b8fc49ccbb8c549ae44175813ae012cbdb9`. Поле `git_commit` архивного запуска относится к историческому окружению и не идентифицирует будущий коммит сдачи.
+## What the replay verifies
+
+The CPU replay reproduced both CSV files byte for byte (Level B). We verified this in a clean clone of `b83c431` on Windows with Python 3.11.9. We installed the locked dependencies from the local uv package cache into a fresh environment. Numerical results can vary across platforms. Full CatBoost retraining and fresh generation of all descriptions (Level C) were outside this check.
+
+- **Rankers.** Each CatBoost 1.2.10 PairLogit model includes weights, parameters and training history. [Generated](models/E29-generated-tfidf/) has 76 trees and [Original](models/E29-original-tfidf/) has 58. The archive uses repository-relative paths and updated JSON checksums. The model bytes are unchanged.
+- **Training data.** [Five historical windows](windows.json) preserve the Stage 4 manifest fields and source hashes needed for verification. User-level snapshots and training matrices remain local.
+- **Text generation.** The [cache](descriptions.json) maps SHA-256 hashes of 719 distinct pre-cutoff source records to descriptions for 785 assets. The original run used `Qwen/Qwen3-1.7B` at revision `70d244cc86ccca08cf5af4e1e306ecf908b1ad5e`, with greedy decoding, thinking disabled and a limit of 128 new tokens.
+- **Fallback policy.** Generation retried a rejected response once, then kept the source text. The cache history records 231 rejected attempts, including retries. The fallback affected 52 distinct records covering 73 assets. No top-10 rankings required a fallback. Replay stops if cache keys, settings or checksums differ.
+- **Results and timing.** [Method comparison](comparison.csv) includes the official baselines. [Runtime measurements](runtime.json) describe the [archived run](../research/stage653_report.md). Each replay writes its own `runtime.json` in the output directory.

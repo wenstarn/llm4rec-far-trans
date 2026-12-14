@@ -1,3 +1,5 @@
-# Путь к датасету задаётся переменной FAR_TRANS_DATA_DIR.
-# Относительный путь отсчитывается от корня Alexsandr.
-# Автопоиск: ../data и ../data/FAR-Trans.
+# Dataset location
+
+Set `FAR_TRANS_DATA_DIR` to the directory containing the dataset. Relative paths start at the `Alexsandr/` project root.
+
+Automatic discovery checks `../data` and `../data/FAR-Trans`.

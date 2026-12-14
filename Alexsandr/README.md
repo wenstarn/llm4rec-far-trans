@@ -1,23 +1,21 @@
-# FAR-Trans · эксперименты Александра
+# FAR-Trans · Alexsandr's experiments
 
-[Этапы 0–6](experiments/README.md) · [Официальная оценка](../research/README.md) · [Воспроизведение E29](../final/README.md)
+[Stages 0–6](experiments/README.md) · [Official evaluation](../research/README.md) · [Reproduce E29](../final/README.md)
 
-Ниже приведены команды исходных экспериментов. Каталоги запусков создаются локально. Для просмотра результатов обучение не требуется.
+The commands below reproduce the original experiments and create run directories locally. You can review the saved results without training any models.
 
-## Stage 0
+## Stage 0 · Data and baselines
 
-Персональный uv-проект Александра. Stage 0 включает аудит, фиксацию трёх выборок,
-EDA, валидацию и оценку рекомендаций, четыре преподавательских baseline и два
-контрольных метода Владислава.
+This directory contains Alexsandr's uv project. Stage 0 covers the repository audit, three fixed cohorts, exploratory data analysis (EDA), recommendation validation and evaluation, four baselines from the instructor and two control methods from Vladislav.
 
-## Запуск Stage 0
+### Run Stage 0
 
-Из корня репозитория в PowerShell:
+Run these commands in PowerShell from the repository root.
 
 ```powershell
 Set-Location .\Alexsandr
 $env:UV_PYTHON_INSTALL_DIR = "$PWD/.cache/python"
-$env:UV_NO_SYNC = '1'  # Для уже настроенной .venv, включая её опциональные пакеты
+$env:UV_NO_SYNC = '1'  # Keep the existing .venv and its optional packages
 $env:PYTHONDONTWRITEBYTECODE = '1'
 uv run python -m src.stage0 prepare
 uv run python -m src.stage0 eda
@@ -26,39 +24,28 @@ uv run pytest -q
 uv run ruff check .
 ```
 
-Для одной когорты добавьте `--protocol dev_vladislav_2000`. Для новой папки
-с заданным именем добавьте `--run-id имя`. Базовая директория данных —
-`../shared/data/FAR-Trans`. Переопределение — `--data-dir` или `FAR_TRANS_DATA_DIR`.
-Параметры находятся в [configs/stage0.json](configs/stage0.json).
-Baseline запускает исходный CLI в отдельном процессе с `PYTHONHASHSEED=0` по
-умолчанию, чтобы зафиксировать порядок обхода множества токенов в CBF. Этот
-параметр не меняет SHA-256 sampling. Для сохранённого вывода
-этого CLI можно передать `--starter-output dev_vladislav_2000=artifacts/starter_reference_2000`
-вместе с `--protocol dev_vladislav_2000`. Такой результат маркируется как повторная
-оценка, без приписывания времени исходному запуску.
+To run a single cohort, add `--protocol dev_vladislav_2000`. To name a new run directory, add `--run-id name`. The default data directory is `../shared/data/FAR-Trans`. Override it with `--data-dir` or `FAR_TRANS_DATA_DIR`. See [configs/stage0.json](configs/stage0.json) for the settings.
 
-- [Аудит репозитория](experiments/review/stage0/repository_audit.md)
-- [EDA и словарь данных](experiments/review/stage0/eda_report.md)
-- [Протокол и проверки временных ограничений](experiments/review/stage0/evaluation_protocol.md)
-- [Воспроизведение baseline](experiments/review/stage0/baseline_reproduction.md)
+The baseline runner starts the original CLI in a separate process with `PYTHONHASHSEED=0` by default. This fixes the iteration order of the CBF token set and leaves SHA-256 sampling unchanged. To reuse saved CLI output, pass `--starter-output dev_vladislav_2000=artifacts/starter_reference_2000` together with `--protocol dev_vladislav_2000`. The runner labels this as a reevaluation and leaves the original runtime unspecified.
 
-Списки, eligibility и ground truth записываются в `artifacts/splits`. Таблицы EDA
-и изображения — в `artifacts/eda`. `experiments/stage0` хранит отдельные запуски с
-predictions и per-user metrics в Parquet. Сводные CSV находятся в `results`.
+- [Repository audit](experiments/review/stage0/repository_audit.md)
+- [EDA and data dictionary](experiments/review/stage0/eda_report.md)
+- [Evaluation protocol and time cutoff checks](experiments/review/stage0/evaluation_protocol.md)
+- [Baseline reproduction](experiments/review/stage0/baseline_reproduction.md)
 
-## Настройка окружения
+Stage 0 writes user lists, eligibility data and ground truth to `artifacts/splits` and EDA tables and figures to `artifacts/eda`. Each run under `experiments/stage0` stores predictions and per-user metrics in Parquet files. Summary CSV files are in `results`.
 
-Требования: Windows x64, Python 3.11.9 (uv загружает автоматически), uv 0.13.1,
-достаточно места для CUDA wheel (около 2.6 GiB загрузки плюс распаковка).
-Для GPU нужен совместимый NVIDIA Driver. Системный CUDA Toolkit не требуется.
+## Environment setup
 
-Установка uv официальным способом в PowerShell:
+Use Windows x64, Python 3.11.9 (downloaded automatically by uv) and uv 0.13.1. Allow space for the CUDA wheel download (about 2.6 GiB) and extraction. GPU runs require a compatible NVIDIA driver. The system CUDA Toolkit is optional.
+
+Install uv with the official PowerShell installer.
 
 ```powershell
 powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
 ```
 
-Из корня репозитория (все дальнейшие команды выполняются в Alexsandr):
+Start at the repository root. The first command switches to `Alexsandr/` for the remaining commands in this section.
 
 ```powershell
 Set-Location .\Alexsandr
@@ -71,14 +58,9 @@ uv run pytest -q
 uv run ruff check .
 ```
 
-Переменную UV_PYTHON_INSTALL_DIR задавайте в каждой новой PowerShell-сессии:
-она сохраняет управляемый Python внутри персональной директории. Кеш uv также
-локальный. Ручная активация .venv не нужна. Не задавайте UV_PROJECT_ENVIRONMENT
-на чужое окружение: скрипт проверяет фактическую изоляцию.
+Set `UV_PYTHON_INSTALL_DIR` in each new PowerShell session to keep the managed Python installation inside the project directory. The uv cache is also local. You can use `uv run` without activating `.venv` manually. Avoid pointing `UV_PROJECT_ENVIRONMENT` at another project's environment. The check script verifies environment isolation.
 
-Основные зависимости устанавливаются всегда; группа dev устанавливается по
-умолчанию. Для только классических вычислений: `uv sync --locked --no-dev`.
-Опциональная группа llm:
+uv always installs the core dependencies and includes the `dev` group by default. For classical methods alone, run `uv sync --locked --no-dev`. To include the optional `llm` group, use the following commands.
 
 ```powershell
 uv sync --locked --group llm
@@ -87,69 +69,42 @@ uv run --group llm pytest -q
 uv run --group llm ruff check .
 ```
 
-Указывайте `--group llm` при дальнейших запусках LLM-кода: обычный `uv run`
-может удалить пакеты опциональной группы при синхронизации. Зависимости всех
-групп зафиксированы в uv.lock. Сборка из исходников запрещена `no-build = true`.
-PyTorch 2.11.0 CUDA 12.8 использует отдельный explicit index, остальные пакеты — PyPI.
-Версии torch и transformers согласованы с преподавательским requirements.txt.
-Старые MPS-инструкции коллег относятся к macOS; здесь проверяется Windows/CUDA.
-NumPy выбран resolver для Python 3.11, версия коллег 2.5.5 не навязывается.
-PEFT, TRL, bitsandbytes не добавлены. Модели не скачиваются.
+Keep passing `--group llm` when running LLM code. A plain `uv run` may remove optional packages during synchronization. The `uv.lock` file pins all dependency groups. The setting `no-build = true` disables source builds. PyTorch 2.11.0 with CUDA 12.8 uses a dedicated explicit index. Other packages come from PyPI.
 
-Для альтернативного расположения существующего датасета задайте папку с
-transactions.csv, asset_information.csv, customer_information.csv, close_prices.csv:
+The `torch` and `transformers` versions match the instructor's `requirements.txt`. Earlier MPS instructions from teammates apply to macOS. These checks cover Windows and CUDA. The resolver selects a NumPy version compatible with Python 3.11 without pinning the team's 2.5.5 version. The environment excludes PEFT, TRL and bitsandbytes. Setup does not download any models.
+
+If you already have the dataset elsewhere, point `FAR_TRANS_DATA_DIR` to the directory containing `transactions.csv`, `asset_information.csv`, `customer_information.csv` and `close_prices.csv`.
 
 ```powershell
-$env:FAR_TRANS_DATA_DIR = 'D:\Данные проекта\FAR-Trans'
+$env:FAR_TRANS_DATA_DIR = 'D:\Project data\FAR-Trans'
 uv run python scripts/check_environment.py
 ```
 
-Абсолютный путь здесь лишь пример настройки. В коде абсолютных путей нет.
-Относительное значение переменной считается от Alexsandr. Проверка среды ищет данные
-в ../shared/data/FAR-Trans, ../data и ../data/FAR-Trans. Без данных она получает SKIP;
-неверный явно заданный путь получает FAIL. Это проверка доступности файлов,
-не EDA и не проверка содержимого датасета.
+The absolute path above is an example. The code has no hard-coded absolute paths. Relative paths start at `Alexsandr/`. The environment check looks in `../shared/data/FAR-Trans`, `../data` and `../data/FAR-Trans`. If automatic discovery finds no data, the check reports `SKIP`. An invalid path set explicitly produces `FAIL`. This check covers file availability only. Stage 0 handles data exploration and validation.
 
-PASS означает выполненную успешную проверку, FAIL — ошибку, SKIP — проверка
-не выполнялась. Любой FAIL приводит к ненулевому exit code. NVIDIA и CatBoost
-GPU проверяются явно; автоматического переключения на CPU нет. implicit
-использует CPU ALS; GPU ALS не требуется. Для CUDA выполняется матричное
-умножение с синхронизацией и сравнением с CPU. LLM-импорты не загружают модели.
+A check reports `PASS` on success, `FAIL` on error and `SKIP` if it did not run. Any failure produces a nonzero exit code. The script tests NVIDIA and CatBoost GPU support explicitly and never falls back to CPU automatically. The `implicit` package uses CPU ALS, so GPU ALS is optional. The CUDA check multiplies matrices, synchronizes the device and compares the result with the CPU output. Importing the LLM packages does not load model weights.
 
-Структура: src/, scripts/, tests/, configs/, notebooks/, experiments/, results/.
-Результаты коротких проверок сохраняются в results/ и могут версионироваться.
-Кеши, окружение, локальные данные, секреты и веса исключены из Git; крупные
-артефакты следует хранить в игнорируемых data/, weights/ или .cache/.
+The project directories are `src/`, `scripts/`, `tests/`, `configs/`, `notebooks/`, `experiments/` and `results/`. Short checks write results to `results/`, which can be versioned. Git excludes local caches, environments, data, secrets and weights. Keep large artifacts in the ignored `data/`, `weights/` or `.cache/` directories.
 
-Справочные источники:
+### References
+
 - https://docs.astral.sh/uv/guides/integration/pytorch/
 - https://pytorch.org/get-started/locally/
-- https://pypi.org/project/implicit/ (готовый cp311 Windows wheel)
+- https://pypi.org/project/implicit/ (prebuilt cp311 wheel for Windows)
 
-В исходном запуске песочница блокировала сеть и стандартный каталог uv.
-Установка выполнена с разрешённым расширенным доступом; локальные cache-dir и
-UV_PYTHON_INSTALL_DIR устраняют запись в общий кеш. Временные ошибки rename
-Windows uv успешно обработал повторными попытками.
+### Environment checks from the original run
 
+The sandbox initially blocked network access and the default uv directory. Installation succeeded with approved expanded access. Local `cache-dir` and `UV_PYTHON_INSTALL_DIR` settings kept writes out of the shared cache. On Windows, uv retried temporary file rename failures successfully.
 
-При проверке Python 3.11.17 импорт seaborn завершился TypeError в
-inspect.cleandoc. Окружение пересоздано на Python 3.11.9, версия закреплена
-через uv python pin; зависимости сохранены из того же uv.lock. Ошибка не
-подавляется, добавлен smoke test импортов всех основных зависимостей.
+During checks with Python 3.11.17, importing seaborn raised a `TypeError` in `inspect.cleandoc`. We recreated the environment with Python 3.11.9, pinned it with `uv python pin` and kept the same `uv.lock`. We added a smoke test that imports all core dependencies and lets errors surface.
 
-Дополнительная диагностика выявила нестабильность после CPU ALS с двумя
-латентными факторами (ошибки последующих импортов matplotlib/PyTorch).
-Smoke-проверка изменена на 16 факторов; это только синтетический тест окружения.
-Переход на Python 3.11.9 сам по себе не доказывает устранение причины.
+Additional diagnostics showed intermittent failures when importing matplotlib or PyTorch after running CPU ALS with two latent factors. We switched the synthetic environment check to 16 factors. The change to Python 3.11.9 alone does not establish that the underlying issue is resolved.
 
-Финальная проверка ALS использует CPU direct solver `use_cg=False`, 16 факторов,
-3 итерации. На этой конфигурации полный LLM check и 8 smoke tests прошли без
-предупреждений. Ранее наблюдалась нестабильность при CG на крошечной матрице;
-это рабочее ограничение smoke-проверки, точная причина нативных ошибок не установлена.
+The final ALS check uses the direct CPU solver (`use_cg=False`), 16 factors and 3 iterations. The full LLM check and all 8 smoke tests passed without warnings in this configuration. We previously observed instability with the conjugate gradient solver on a tiny matrix. The direct solver is a workaround for the smoke test. The cause of the native failures remains unknown.
 
-## Stage 1. Давность, частота и популярность
+## Stage 1 · Recency, frequency and popularity
 
-Запуск из `Alexsandr` в существующей `.venv`:
+Run these commands from `Alexsandr/` with the existing `.venv`.
 
 ```powershell
 $env:UV_NO_SYNC = '1'
@@ -167,13 +122,9 @@ uv run pytest -q
 uv run ruff check .
 ```
 
-`--checks` добавляет вложенные июньские выборки и пять исторических срезов из
-Stage 0. Для запуска только основного июньского перебора используйте
-`--experiment all`. `--experiment E04` повторяет зафиксированную сетку семейства,
-`--best-configs` повторяет лучшие июньские конфигурации с выбранным протоколом.
-`--config` принимает один JSON с параметрами модели. После прогона путь для
-`--reevaluate` берётся из строки нужной конфигурации в CSV и указывает на каталог,
-содержащий `predictions.parquet`, `candidates.parquet` и `run.json`.
+The `--checks` option adds the nested June cohorts and five historical windows from Stage 0. Use `--experiment all` for the main June grid search alone. Use `--experiment E04` to repeat the fixed grid for that family or `--best-configs` to rerun the best June configurations under the selected protocol. The `--config` option takes one JSON file with model parameters.
+
+After a run, find the relevant configuration in the CSV. Pass its directory to `--reevaluate`. The directory must contain `predictions.parquet`, `candidates.parquet` and `run.json`.
 
 ```powershell
 $run = 'experiments/stage1/stage1-reference-5'
@@ -183,24 +134,20 @@ uv run python -m src.stage1 --reevaluate "$run/dev_vladislav_2000/$winner"
 uv run python -m src.stage1 --report $run
 ```
 
-Отчёты и артефакты:
+### Reports and artifacts
 
-- [Результаты исследования](experiments/review/stage1/stage1_recency_frequency.md)
-- [Разбор изменений рейтинга](experiments/review/stage1/stage1_failure_analysis.md)
-- [Полная таблица измерений](results/stage1_results.csv)
-- [Зафиксированные гиперпараметры](results/stage1_best_configs.json)
+- [Study results](experiments/review/stage1/stage1_recency_frequency.md)
+- [Analysis of ranking changes](experiments/review/stage1/stage1_failure_analysis.md)
+- [All measurements](results/stage1_results.csv)
+- [Selected hyperparameters](results/stage1_best_configs.json)
 
-В каталоге выбранного запуска сохранены протоколы, Top‑10, Top‑100, per-user
-метрики, настройки и раздельные замеры времени. Для лучших представителей
-июньского перебора сохранены dense score, компоненты и mapping. Полный каталог
-упорядочивается внутри `Features.rank`. На первом месте используется большее
-значение score. У fallback при равном нулевом score следующий ключ — выбранная
-популярность, затем число исторических уникальных покупателей и ISIN.
-`--report --refresh-analysis` пересчитывает июньские диагностические таблицы
-из исходных транзакций и сохранённых per-user метрик.
-## Stage 2. Collaborative Filtering
+The selected run directory contains the protocols, top 10 and top 100 recommendations, per-user metrics, settings and separate timing measurements. For the best models in the June grid search, it also contains dense scores, score components and mappings.
 
-Команды PowerShell для текущего uv-окружения:
+`Features.rank` sorts the entire catalog by descending score. For fallback items tied at zero, it breaks ties by the selected popularity measure, then by the historical number of distinct buyers, then by ISIN. Use `--report --refresh-analysis` to rebuild the June diagnostic tables from the original transactions and saved per-user metrics.
+
+## Stage 2 · Collaborative filtering
+
+Start PowerShell at the repository root and use the existing uv environment.
 
 ```powershell
 Set-Location '.\Alexsandr'
@@ -220,32 +167,24 @@ uv run python -X faulthandler -m src.stage2 --resume --run-id cf-reproduction
 uv run python -m src.stage2 --report experiments/stage2/cf-reproduction
 ```
 
-По умолчанию поиск использует `dev_vladislav_2000`. Параметр `--cohorts` добавляет
-две вложенные выборки, `--historical` добавляет пять зафиксированных срезов.
-Август отсутствует среди поддерживаемых срезов. Для прямого запуска параметров
-одной модели передайте `--config путь.json` в формате объекта семейства из
-`best_configs.json`. Для оценки зафиксированных параметров передайте
-`--best-configs experiments/stage2/stage2-reference/best_configs.json`.
-При этом поиск гиперпараметров пропускается. Для повторной оценки передайте
-`--protocol <ID> --reevaluate <директория с run.json и predictions.parquet>`.
-Для нового запуска задайте свободный `--run-id`. Для продолжения существующего
-передайте его же с `--resume`.
+The search uses `dev_vladislav_2000` by default. Add `--cohorts` for two nested cohorts and `--historical` for five fixed historical windows. Stage 2 excludes August.
 
-Данные читаются из `../shared/data/FAR-Trans`. Пути для артефактов и моделей
-начинаются с `experiments/stage2/<run-id>`. У каждого cutoff свой `mapping.json`.
-Каталоги `models/<cutoff>/<digest>` содержат веса, конфигурацию и provenance.
-Каталоги с результатами содержат Top-10, per-user metrics и метрики конфигурации.
-Для июньских финалистов дополнительно сохранены Top-100, raw scores и support,
-bootstrap, разбор случаев и диагностика candidate union. Raw score и позиция
-доступны через `src.stage2_features.model_pair_features` для заданных user–ISIN.
+- To run a single model, use `--config path.json` with the same structure as a model family entry in `best_configs.json`.
+- To evaluate fixed parameters and skip the hyperparameter search, pass `--best-configs experiments/stage2/stage2-reference/best_configs.json`.
+- To reevaluate a run, pass `--protocol <ID> --reevaluate <directory>`. The directory must contain `run.json` and `predictions.parquet`.
+- Choose an unused `--run-id` for a new run. To continue an existing run, reuse its ID with `--resume`.
 
-- [Отчёт Stage 2](experiments/review/stage2/stage2_collaborative_filtering.md)
-- [Все оценки](results/stage2_results.csv)
-- [Фиксация параметров](experiments/review/stage2/best_configs.json)
+Stage 2 reads data from `../shared/data/FAR-Trans` and stores artifacts and models under `experiments/stage2/<run-id>`. Each cutoff has its own `mapping.json`. The `models/<cutoff>/<digest>` directories hold weights, configuration and provenance. Result directories contain top 10 recommendations, per-user metrics and metrics for each configuration.
 
-## Stage 3 Hybrid Scoring
+For the June finalists, the archive also includes the top 100 recommendations, raw scores, support, bootstrap results, case studies and diagnostics for the union of candidate sets. Use `src.stage2_features.model_pair_features` to retrieve the raw score and rank for a given user–ISIN pair.
 
-Из корня репозитория в PowerShell:
+- [Stage 2 report](experiments/review/stage2/stage2_collaborative_filtering.md)
+- [All scores](results/stage2_results.csv)
+- [Fixed parameters](experiments/review/stage2/best_configs.json)
+
+## Stage 3 · Hybrid scoring
+
+Run these commands in PowerShell from the repository root.
 
 ```powershell
 Set-Location .\Alexsandr
@@ -266,16 +205,14 @@ uv run python -X faulthandler -m src.stage3 --best-configs experiments/stage3/st
 uv run python -m src.stage3 --report experiments/stage3/stage3-local
 ```
 
-Для продолжения прерванного запуска используйте его исходный `--run-id`:
+To resume an interrupted run, reuse its original `--run-id`.
 
 ```powershell
 uv run python -X faulthandler -m src.stage3 --resume --run-id stage3-local
 uv run python -X faulthandler -m src.stage3 --resume --run-id stage3-local-validation
 ```
 
-`--experiment E14` можно заменить на E15, E16, E17, E18, E19, `fallback`
-или `history`. Для E18, E19 и `history` CLI строит необходимые июньские парные контроли.
-Запуск одной конфигурации принимает JSON с рецептом или с полем `config` из `run.json`:
+The `--experiment` option also accepts `E15`, `E16`, `E17`, `E18`, `E19`, `fallback` and `history` in place of `E14`. For `E18`, `E19` and `history`, the CLI builds the required paired controls for June. To run a single configuration, supply a JSON file containing either the recipe or the `config` field from `run.json`.
 
 ```powershell
 $best = Get-Content -Raw results/stage3_best_configs.json | ConvertFrom-Json
@@ -285,22 +222,18 @@ uv run python -X faulthandler -m src.stage3 --best-configs results/stage3_best_c
 uv run python -X faulthandler -m src.stage3 --best-configs results/stage3_best_configs.json --experiment ablation --run-id stage3-local-ablation
 ```
 
-Запуск записывает `request.json`, provenance источников, протокол и отдельный `run.json`
-после записи Top-10, Top-100 indices и per-user metrics. `--resume` сверяет fingerprint
-конфигурации и протокола и повторно использует готовые checkpoints. Для восстановления
-сохранённого рейтинга у финалиста достаточно `top100.parquet`, его рецепта и `sources.json`.
-В `experiments/stage3/stage3-reference` лежат июньский поиск и диагностики, в
-`experiments/stage3/stage3-validation` — фиксированная проверка двух вложенных и пяти
-исторических когорт. Сводные таблицы лежат в `results` и в каталогах запусков.
+The run records `request.json`, source provenance and the protocol. It writes a separate `run.json` after saving the top 10 recommendations, top 100 indices and per-user metrics. The `--resume` option checks the configuration and protocol fingerprint and reuses completed checkpoints. To reconstruct a finalist's saved ranking, use `top100.parquet`, the recipe and `sources.json`.
 
-- [Основной отчёт](experiments/review/stage3/stage3_hybrid_scoring.md)
-- [Разбор ошибок](experiments/review/stage3/stage3_failure_analysis.md)
-- [Проверки Stage 3](experiments/review/stage3/stage3_checks.md)
-- [Схема признаков для пар user–ISIN](configs/stage3_feature_schema.json)
+The `experiments/stage3/stage3-reference` directory contains the June search and diagnostics. The `experiments/stage3/stage3-validation` directory contains results for the fixed configurations on two nested and five historical cohorts. Summary tables are in `results` and the run directories.
 
-## Stage 4. CatBoostRanker
+- [Main report](experiments/review/stage3/stage3_hybrid_scoring.md)
+- [Failure analysis](experiments/review/stage3/stage3_failure_analysis.md)
+- [Stage 3 checks](experiments/review/stage3/stage3_checks.md)
+- [Feature schema for user–ISIN pairs](configs/stage3_feature_schema.json)
 
-Из корня репозитория запустите в PowerShell весь этап одной командой `uv run`:
+## Stage 4 · CatBoostRanker
+
+Start PowerShell at the repository root. After setting the environment variables, a single `uv run` command runs the entire stage.
 
 ```powershell
 Set-Location .\Alexsandr
@@ -315,121 +248,76 @@ $stage4Python = Join-Path $PWD '.cache\python\cpython-3.11.17-windows-x86_64-non
 uv run --no-project --python $stage4Python python -X faulthandler -m src.stage4 --experiment all --device auto --run-id stage4-reference --resume
 ```
 
-Повторите ту же команду после прерывания. Блокировки предотвращают два одновременных
-запуска с одним ID. Контрольные точки проверяют SHA-256 входных срезов, батчей,
-моделей и результатов оценки. Windows access violation возникала в этой установке
-Python 3.11.9 при обработке данных в длинном процессе. Команда использует уже
-установленный Python 3.11.17 с пакетами существующей `.venv` и системным allocator.
-Загрузка срезов и обучение изолированы в отдельных процессах.
+Repeat the same command after an interruption. Locks prevent simultaneous runs with the same ID. Checkpoints verify SHA-256 hashes for input snapshots, batches, models and evaluation results.
 
-Конфигурация [Stage 4](configs/stage4.json) задаёт максимум 27 обучений,
-400 деревьев на конфигурацию и 10 часов на фазу поиска за запуск. При нехватке
-ресурсов для полного train применяется фиксированная выборка отрицательных пар.
-Валидация и июньский development используют весь eligible каталог. Апрель выбирает
-objective, параметры, число деревьев и итоговый рецепт. Основная модель обучается
-заново с апрельскими группами и выбранным числом деревьев. Обе версии оцениваются
-в июне. Август не входит в список срезов Stage 4.
+On this Windows installation, a long-running Python 3.11.9 process encountered an access violation during data processing. The command above uses the existing Python 3.11.17 installation with packages from the current `.venv` and the system memory allocator. Loading snapshots and training run in separate processes.
 
-Лог `experiments/stage4/stage4-reference/logs/progress.log`. Отчёт
-`experiments/stage4/stage4-reference/stage4_catboost_ranker.md`. Конфигурации,
-модели CBM, Top-10, Top-100, scores и per-user metrics хранятся в папке того же
-запуска. Для восстановления отчёта из готовых результатов используйте:
+The [Stage 4 configuration](configs/stage4.json) limits each run to 27 training jobs, 400 trees per configuration and 10 hours for the search phase. If resources are insufficient for the full training set, the runner uses a fixed sample of negative pairs. Validation and June development use the entire eligible catalog.
+
+April validation determines the objective, parameters, tree count and final recipe. The runner retrains the main model with the April groups and the selected number of trees. It evaluates both versions in June. Stage 4 excludes August.
+
+Follow progress in `experiments/stage4/stage4-reference/logs/progress.log`. The report is in `experiments/stage4/stage4-reference/stage4_catboost_ranker.md`. The same run directory holds configurations, CBM models, top 10 and top 100 recommendations, scores and per-user metrics. Use the following commands to rebuild the report from saved results.
 
 ```powershell
 $env:PYTHONMALLOC = 'default'
 uv run --no-project --python $stage4Python python -m src.stage4 --report-only --run-id stage4-reference
 ```
 
-Диагностика доступна с `--checks` и `--smoke-test`; у них отдельные ID по
-умолчанию. `--prepare-features` готовит исторические батчи до начала поиска. Код
-признаков принимает только историю, датированные метаданные и цены. Для matched
-control схема, обучающие пары и метки сохраняются вместе с mapping каждого cutoff.
+The `--checks` and `--smoke-test` diagnostics have separate default run IDs. Use `--prepare-features` to prepare historical batches before the search. Feature generation accepts only transaction history, dated metadata and prices. For the matched control, the runner saves the schema, training pairs and labels alongside the mapping for each cutoff.
 
-[Результаты проверок и ориентиры ресурсов Stage 4](experiments/review/stage4/stage4_checks.md).
+[Stage 4 checks and resource estimates](experiments/review/stage4/stage4_checks.md)
 
-## Stage 5 — LLM Encoder Features
+## Stage 5 · LLM encoder features
 
-Одна команда PowerShell из корня репозитория запускает reference-эксперимент
-в существующей `.venv`. На первом запуске Hugging Face скачает около 5,3 ГБ
-в стандартный кеш или в каталог, заданный `HF_HOME`.
+Run this PowerShell command from the repository root to start the reference experiment in the existing `.venv`. On the first run, Hugging Face downloads about 5.3 GB to the default cache or the directory specified by `HF_HOME`.
 
 ```powershell
 Set-Location '.\Alexsandr'; $env:PYTHONHASHSEED='0'; $env:PYTHONMALLOC='malloc'; $env:PYTHONDONTWRITEBYTECODE='1'; uv run --no-sync python -X faulthandler -m src.stage5 --experiment all --device auto --run-id stage5-reference --resume
 ```
 
-Для возобновления повторите ту же команду с тем же `run-id`. `PYTHONMALLOC=malloc`
-сохраняет обход нативных сбоев Windows, проверенный в Stage 4. Stage 5 читает
-архивные модели и выборки Stage 4 и сохраняет расширенные батчи в собственной
-директории. Для каждого батча проверяются исходные строки и значения признаков.
+To resume, repeat the command with the same `--run-id`. The `PYTHONMALLOC=malloc` setting retains the workaround for native Windows failures tested in Stage 4. Stage 5 reads the archived Stage 4 models and cohorts and writes batches with additional features to its own directory. It verifies the original rows and feature values for each batch.
 
-Основное сравнение — фиксированные E25 и E30 до refit. E25 использует полный
-набор E24. Поиск параметров использует апрельский validation. Июнь используется
-для оценки, августовский holdout остаётся закрыт. Запланированы 34 обучения
-CatBoost, включая E25–E30, matched controls, поиск, seeds, refit и абляции.
-Флаг `--embedding-4b` добавляет 35-е обучение и загрузку около 8,1 ГБ при
-отсутствии весов. Его результат хранится вместе с результатом фиксированной
-модели E30 на 0.6B.
+The main comparison uses the fixed E25 and E30 models before refitting. E25 uses the full E24 feature set. The search uses April validation data to select parameters. Evaluation uses June data, and the August holdout remains untouched.
 
-- [Настройки эксперимента](configs/stage5.json)
-- [Ревизии и параметры обязательных моделей](configs/stage5_models.json)
-- [Проверки и оценка ресурсов](experiments/review/stage5/stage5_checks.md)
-- Прогресс — `experiments/stage5/stage5-reference/logs/progress.log`
-- Итоговый отчёт — `experiments/stage5/stage5-reference/stage5_llm_encoder.md`
-- Predictions, CBM, метрики, графики и checkpoints — `experiments/stage5/stage5-reference`
+The plan covers 34 CatBoost training runs across E25–E30, matched controls, parameter search, random seeds, refitting and ablations. The `--embedding-4b` flag adds a 35th run and downloads about 8.1 GB if the weights are missing. The runner stores that result alongside the fixed E30 result for the 0.6B model.
 
-Диагностика из `Alexsandr`: `uv run --no-sync python -m src.stage5 --checks`.
-Флаги `--smoke-test`, `--prepare-embeddings`, `--prepare-features`,
-`--experiment E30` и `--report-only --run-id stage5-reference` доступны через
-тот же модуль. Smoke использует замороженную уменьшенную выборку. Если модели
-есть в локальном кеше, он дополнительно запускает короткую реальную проверку;
-учебные CatBoost-модели smoke используют синтетические векторы. При обычном
-reference-запуске используется только реальный Qwen inference.
+- [Experiment settings](configs/stage5.json)
+- [Required model revisions and parameters](configs/stage5_models.json)
+- [Checks and resource estimates](experiments/review/stage5/stage5_checks.md)
+- Progress log — `experiments/stage5/stage5-reference/logs/progress.log`
+- Final report — `experiments/stage5/stage5-reference/stage5_llm_encoder.md`
+- Predictions, CBM models, metrics, plots and checkpoints — `experiments/stage5/stage5-reference`
 
-## Stage 6 · LLM Reranker
+From `Alexsandr/`, run `uv run --no-sync python -m src.stage5 --checks` for diagnostics. The same module supports `--smoke-test`, `--prepare-embeddings`, `--prepare-features`, `--experiment E30` and `--report-only --run-id stage5-reference`.
 
-Один запуск готовит фиксированные пулы, выполняет реальный inference, выбирает
-настройки на апрельской когорте и оценивает их на июньских 2 000 пользователях.
-Основной пул строит сохранённая модель E24-coarse-0 до refit. В апрельскую
-выборку входят первые 500 warm users по хешу Stage 0, а в pilot — её первые 100.
+The smoke test uses a small fixed sample and synthetic vectors for its CatBoost training runs. When models are available in the local cache, it also runs a short inference check with those models. The standard reference run uses real Qwen inference throughout.
+
+## Stage 6 · LLM reranking
+
+A single run prepares fixed candidate pools, runs model inference, selects settings on the April cohort and evaluates them on 2,000 June users. The saved E24-coarse-0 model generates the main pool before refitting. The April cohort consists of the first 500 warm users ordered by their Stage 0 hashes. The pilot uses the first 100 of those users.
 
 ```powershell
 Set-Location '.\Alexsandr'; $env:PYTHONHASHSEED='0'; $env:PYTHONMALLOC='malloc'; $env:PYTHONDONTWRITEBYTECODE='1'; uv run --no-sync python -X faulthandler -m src.stage6 --experiment all --device auto --run-id stage6-reference --resume
 ```
 
-Этот же запуск скачивает отсутствующие веса согласно [манифесту](configs/stage6_models.json).
-На RTX 4080 Laptop ожидается около 9,3 ГБ загрузок для E31 и E33 при пустом
-кеше этих двух моделей. E32 пропускается из-за объёма BF16 весов и отсутствия
-проверенного Windows-бэкенда 4-bit. Репликация LLMRank ограничена 30 из исходных 500
-пользователей и использует сохранённый Qwen3-1.7B. Вариант E31 с K=50 просит
-только Top-10 и дополняет хвост исходным порядком.
+The same command downloads missing weights according to the [model manifest](configs/stage6_models.json). On an RTX 4080 Laptop GPU, expect about 9.3 GB of downloads if neither E31 nor E33 is cached. The runner skips E32 because of the size of the BF16 weights and the lack of a tested 4-bit backend for Windows. The LLMRank replication uses the saved Qwen3-1.7B model for 30 of the original 500 users. At K=50, E31 requests only the top 10 items and keeps the remaining items in their original order.
 
-Бюджет одной сессии — 6 часов. `benchmark.json` сохраняет первичный замер.
-При прогнозе выше 85% бюджета применяется компактная сетка с K=20 для обоих
-ранжировщиков. Размер основной когорты остаётся 2 000. Повторите ту же команду
-после паузы или прерывания. SQLite фиксирует pointwise батчи и каждый завершённый
-listwise запрос в транзакции. `PYTHONMALLOC=malloc` и перезапуск worker при native
-Windows сбое повторяют политику Stage 5.
+Each session has a 6-hour budget. The runner records the initial timing in `benchmark.json`. If the estimated runtime exceeds 85% of the budget, both rankers switch to a smaller grid with K=20. The main cohort still contains 2,000 users.
 
-- [Настройки](configs/stage6.json)
-- Прогресс — `experiments/stage6/stage6-reference/logs/progress.log`
-- Отчёт — `experiments/stage6/stage6-reference/stage6_report.md`
-- Кеш и checkpoint — `experiments/stage6/stage6-reference/inference.sqlite3`
-- Проверка одного примера — `experiments/stage6/stage6-reference/personal_verification.json`
+Repeat the command after a pause or interruption. SQLite transactions save pointwise batches and each completed listwise request. As in Stage 5, the runner uses `PYTHONMALLOC=malloc` and restarts the worker after a native Windows failure.
 
-После native Windows сбоя в Python 3.11.9 можно продолжить из корня репозитория
-в Git Bash с уже установленным Python 3.11.17. Пакеты берутся из текущей
-`.venv`, а `--run-id` сохраняет прежний checkpoint.
+- [Settings](configs/stage6.json)
+- Progress log — `experiments/stage6/stage6-reference/logs/progress.log`
+- Report — `experiments/stage6/stage6-reference/stage6_report.md`
+- Cache and checkpoint — `experiments/stage6/stage6-reference/inference.sqlite3`
+- Single-example check — `experiments/stage6/stage6-reference/personal_verification.json`
+
+If Python 3.11.9 encounters a native Windows failure, you can resume from the repository root in Git Bash using the existing Python 3.11.17 installation. The command loads packages from the current `.venv` and reuses the checkpoint identified by `--run-id`.
 
 ```bash
 PYTHONPATH="$(cygpath -aw "$PWD/Alexsandr/.venv/Lib/site-packages")" PYTHONHASHSEED=0 PYTHONMALLOC=default PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 uv run --directory ./Alexsandr --no-project --python ./.cache/python/cpython-3.11.17-windows-x86_64-none/python.exe python -X faulthandler -m src.stage6 --experiment all --device auto --run-id stage6-reference --resume
 ```
 
-Флаги `--checks`, `--prepare-candidates`, `--offline-smoke`, `--smoke-test` и
-`--report-only` доступны через тот же модуль. Диагностическим запускам задавайте
-отдельный `--run-id`. `--experiment E31` и `--experiment E33` выполняют
-апрельский pilot, `--experiment E34` выполняет апрельский подбор fusion.
-Для проверки именно существующей контрольной точки можно добавить
-`--resume-check` к команде с её `--run-id`. Если апрельский подбор завершён,
-проверка загрузит зафиксированные параметры и оценит E33 на трёх июньских
-пользователях. До завершения подбора она проверяет первые три апрельских
-запроса каждого ранжировщика.
+The same module supports `--checks`, `--prepare-candidates`, `--offline-smoke`, `--smoke-test` and `--report-only`. Use a separate `--run-id` for diagnostic runs. The `--experiment E31` and `--experiment E33` options run the April pilot. Use `--experiment E34` to tune score fusion on April data.
+
+To check an existing checkpoint, add `--resume-check` to the command with its `--run-id`. If April tuning is complete, the check loads the fixed parameters and evaluates E33 on three June users. While tuning is incomplete, it checks the first three April requests for each ranker.

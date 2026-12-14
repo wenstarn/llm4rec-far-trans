@@ -1,31 +1,44 @@
-# VibeCoding Team 7
+# FAR-Trans · VibeCoding Team 7
 
-Members: Ivan, Vladislav, Alexsandr.
+Ivan Nikulin, Vladislav Neklyudov and Alexsandr Golomazov
 
-## FAR-Trans · результаты команды
+## Reproduce the final submission
 
-**E29-generated-tfidf** получил **0.5321461468978652** по mean nDCG@10 на 433 покупателях. В сравнении с Latest Buy выигрыш составил 0.030414. При замене исходных описаний на сгенерированные внутри E29 выигрыш 0.002457 статистически не подтверждён. Наибольшее наблюдаемое среднее у E24-coarse-0 (0.539922). Выбор финала сделан по июньскому срезу.
+**[Step-by-step instructions](final/README.md)** · [Source code](Alexsandr/src/official_final.py) · [Run configuration](final/run_config.json) · [Submission commit `b83c431`](https://github.com/wenstarn/llm4rec-far-trans/tree/b83c43102ba378a37a7de44bbe8b351cd2457cd3)
 
-| Что посмотреть | С чего начать |
-|---|---|
-| Как менялись модели Александра | [Путеводитель по этапам 0–6](Alexsandr/experiments/README.md) и [1 321 запись экспериментов](Alexsandr/results/README.md) |
-| Какой результат у каждого метода | [Итоговый отчёт](research/final_benchmark_report.md) и [33 набора предсказаний](research/master_results.csv) |
-| Какие выводы подтверждены | [Графики, ошибки, 31 сравнение и 47 утверждений](research/README.md) |
-| Как проверить результат | [Инструкция для E29](final/README.md), [файл для сдачи](final/predictions.csv) и [ответ evaluator](final/evaluation.json) |
+**E29-generated-tfidf** scored **0.5321461468978652** mean nDCG@10 across all 433 official users. The [submitted predictions](final/predictions.csv) contain 10 recommendations per user, or 4,330 data rows. The [official evaluator output](final/evaluation.json) records the score and the file's SHA-256 hash.
 
-Для чтения отчётов достаточно GitHub. Повторный запуск требует [исходных данных FAR-Trans](https://researchdata.gla.ac.uk/1658/) в `shared/data/FAR-Trans/`. Исторические кэши, пользовательские срезы и промежуточные расчёты хранятся локально. Ниже сохранены исходные гипотезы участников.
+After setting up Python 3.11 and the [FAR-Trans dataset](https://researchdata.gla.ac.uk/1658/) as described in the guide, run this command from `Alexsandr/` with the project environment active.
 
-## Research hypotheses
+```powershell
+python -B -X faulthandler -m src.official_final --bundle
+```
 
-Based on [Vladislav's Session 1 report](Vladislav/session1/session1_neklyudov_vladislav_report.pdf):
+The CPU run rebuilds features and evaluates both E29 variants using saved CatBoost models and cached Qwen descriptions. It writes the results to `outputs/bundle_replay/`. No GPU or new LLM calls are required.
 
-- **Vladislav:** Frozen Qwen3 embeddings improve nDCG@10 over one-hot metadata for users with 1–3 distinct previously purchased assets, keeping the cosine ranker fixed.
-- **Ivan:** LLM reranking based on individual past purchases improves nDCG@10 over the original candidate ranking, potentially preserving interests lost through embedding averaging.
-- **Alexsandr:** One-hot metadata can remain competitive with LLM embeddings due to coarse asset categories and the concentration of purchases in popular assets.
+## Does rewriting asset descriptions improve ranking?
 
-## Project structure
+We selected E29 Generated on the June development cohort. On the official test cohort, it scored **0.002457** above E29 Original. The paired 95% bootstrap interval [−0.002836, +0.007797] includes zero, so the evidence for a benefit from rewriting is inconclusive.
 
-- `shared/` — instructor's starter, LLM baselines and documentation from [RecSys-LLMs](https://github.com/dryjins/RecSys-LLMs). [Version and license](shared/UPSTREAM.md).
-- [Официальный пакет v2](shared/FAR_Trans_GSB_FKN_Final_433_v2/) — протокол, список 433 пользователей, evaluator и референсные результаты.
-- `shared/data/FAR-Trans/` — local [FAR-Trans dataset](https://researchdata.gla.ac.uk/1658/), excluded from Git.
-- `Ivan/`, `Vladislav/`, `Alexsandr/` — individual session folders (`session1/`, `session2/`, etc.).
+The **0.030414** gain over Latest Buy measures the whole system. E24-coarse-0 had the highest observed test score (0.539922) among the 33 archived results. We kept the method selected in June.
+
+| Explore the results | Where to start |
+| --- | --- |
+| Compare the methods | [Benchmark report](research/final_benchmark_report.md) and [scores for all 33 prediction sets](research/master_results.csv) |
+| Check the evidence | [Paired comparisons](research/statistics/primary_comparisons.csv) and [figures, failure cases and 47 research claims](research/README.md) |
+| Follow Alexsandr's experiments | [Stages 0–6](Alexsandr/experiments/README.md) and [1,321 experiment records](Alexsandr/results/README.md) |
+
+## Original research hypotheses
+
+These hypotheses draw on [Vladislav's Session 1 report](Vladislav/session1/session1_neklyudov_vladislav_report.pdf).
+
+- **Vladislav** hypothesized that frozen Qwen3 embeddings would outperform one-hot metadata on nDCG@10 for users who previously bought one to three distinct assets, with the cosine ranker held fixed.
+- **Ivan** hypothesized that an LLM reranking candidates using individual past purchases would improve nDCG@10 over the initial order by preserving interests lost when averaging embeddings.
+- **Alexsandr** hypothesized that one-hot metadata could remain competitive with LLM embeddings because asset categories are broad and purchases concentrate on popular assets.
+
+## Repository layout
+
+- [Official evaluation package v2](shared/FAR_Trans_GSB_FKN_Final_433_v2/) contains the protocol, the 433 user IDs, the evaluator and reference scores.
+- [Shared code](shared/) includes the instructor's starter and LLM baselines from [RecSys-LLMs](https://github.com/dryjins/RecSys-LLMs). See [version and license](shared/UPSTREAM.md).
+- `shared/data/FAR-Trans/` holds the local dataset. Raw data, historical training caches and user-level intermediate files stay outside Git.
+- [Ivan](Ivan/), [Vladislav](Vladislav/) and [Alexsandr](Alexsandr/) maintain their individual experiments in separate directories.
